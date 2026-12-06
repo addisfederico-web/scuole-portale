@@ -1,0 +1,2 @@
+Carica qui i CSV scaricati dal portale open data del Ministero dell'Università (dati-ustat.mur.gov.it).
+Il workflow "Importa università" li copia in dati/universita/ (UTF-8) e li toglie da questa cartella.
