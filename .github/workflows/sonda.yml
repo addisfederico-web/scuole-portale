@@ -1,0 +1,11 @@
+name: Sonda fonti (temporanea)
+on:
+  push:
+    paths: [".github/sonda/**", ".github/workflows/sonda.yml"]
+  workflow_dispatch:
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python3 .github/sonda/sonda.py
