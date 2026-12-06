@@ -15,11 +15,3 @@ Comprende le scuole delle province autonome di Trento e Bolzano e della Valle d'
 ## Aggiornamento
 
 Il workflow gira ogni mese il giorno 15 e scarica solo gli anni scolastici nuovi o ripubblicati. Fonte: Ministero dell'Istruzione e del Merito, licenza IODL 2.0.
-
-## Università
-
-| File | Contenuto |
-|---|---|
-| `dati/universita/*.csv` | Iscritti per ateneo (serie dal 2000/01), iscritti per provenienza (stessa regione / fuori regione), iscritti internazionali, tabella degli atenei: utili a misurare la domanda di affitti per studenti |
-
-Fonte: Ministero dell'Università e della Ricerca, portale open data USTAT (dati-ustat.mur.gov.it). Il portale non risponde ai server di GitHub: i CSV si scaricano una volta all'anno e si caricano nella cartella `importa/universita/`; il workflow `universita.yml` li copia in `dati/universita/`.
