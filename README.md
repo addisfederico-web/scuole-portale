@@ -1,4 +1,4 @@
-# scuole-portale-immobiliare
+# scuole-portale
 
 Anagrafe delle scuole italiane statali e paritarie (Ministero dell'Istruzione e del Merito, Portale Unico dei Dati della Scuola), per anno scolastico, con il codice Istat del comune.
 
