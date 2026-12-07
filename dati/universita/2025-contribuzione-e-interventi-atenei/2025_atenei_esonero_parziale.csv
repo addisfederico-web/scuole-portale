@@ -1,0 +1,370 @@
+ANNO_ACCADEMICO,COD_ATENEO,NOME_ATENEO,CODICE_ESONERO_PARZIALE,DESCRIZIONE_ESONERO_PARZIALE,ESONERO_PARZIALE_LAUREA,ESONERO_PARZIALE_DOTTORATO,ESONERO_PARZIALE_SPECIALIZZAZIONE,ESONERO_PARZIALE_MASTER
+2024-2025,00101,Torino - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",125,0,0,
+2024-2025,00101,Torino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,538,1,0,51
+2024-2025,00101,Torino - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,00101,Torino - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),6000,0,0,
+2024-2025,00102,Torino - Politecnico,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,00102,Torino - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,113,0,0,0
+2024-2025,00102,Torino - Politecnico,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,00102,Torino - Politecnico,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1913,0,0,
+2024-2025,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",83,0,0,
+2024-2025,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",15 ,Altre tipologie non comprese nelle precedenti voci,20,1,2,0
+2024-2025,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),27,0,0,
+2024-2025,00401,Bra (CN) - Università di Scienze Gastronomiche,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,00401,Bra (CN) - Università di Scienze Gastronomiche,15 ,Altre tipologie non comprese nelle precedenti voci,40,0,0,1
+2024-2025,00401,Bra (CN) - Università di Scienze Gastronomiche,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,00701,Aosta - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",N,0,0,
+2024-2025,00701,Aosta - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,38,0,0,0
+2024-2025,00701,Aosta - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01001,Genova - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",43,0,0,
+2024-2025,01001,Genova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1665,0,0,29
+2024-2025,01001,Genova - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01001,Genova - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),2009,0,0,
+2024-2025,01201,"Castellanza - Università ""Carlo Cattaneo""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,01201,"Castellanza - Università ""Carlo Cattaneo""",15 ,Altre tipologie non comprese nelle precedenti voci,12,0,0,71
+2024-2025,01201,"Castellanza - Università ""Carlo Cattaneo""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01202,Varese - Università dell' Insubria,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,01202,Varese - Università dell' Insubria,15 ,Altre tipologie non comprese nelle precedenti voci,117,0,0,0
+2024-2025,01202,Varese - Università dell' Insubria,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01202,Varese - Università dell' Insubria,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),930,0,0,
+2024-2025,01301,"Novedrate (CO) - Università telematica ""e-Campus""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",5,0,0,
+2024-2025,01301,"Novedrate (CO) - Università telematica ""e-Campus""",15 ,Altre tipologie non comprese nelle precedenti voci,37,0,0,0
+2024-2025,01301,"Novedrate (CO) - Università telematica ""e-Campus""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01501,Milano - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",8,0,0,
+2024-2025,01501,Milano - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,6236,0,0,70
+2024-2025,01501,Milano - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01501,Milano - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),373,0,0,
+2024-2025,01502,Milano - Politecnico,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,01502,Milano - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,4989,0,0,0
+2024-2025,01502,Milano - Politecnico,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01502,Milano - Politecnico,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),3919,0,0,
+2024-2025,01503,"Milano - Università commerciale ""Luigi Bocconi""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,01503,"Milano - Università commerciale ""Luigi Bocconi""",15 ,Altre tipologie non comprese nelle precedenti voci,875,0,0,527
+2024-2025,01503,"Milano - Università commerciale ""Luigi Bocconi""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01504,"Milano - Università Cattolica del ""Sacro Cuore""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,01504,"Milano - Università Cattolica del ""Sacro Cuore""",15 ,Altre tipologie non comprese nelle precedenti voci,3361,0,0,33
+2024-2025,01504,"Milano - Università Cattolica del ""Sacro Cuore""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),15 ,Altre tipologie non comprese nelle precedenti voci,236,0,0,10
+2024-2025,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01508,Milano - Università Vita-Salute San Raffaele,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,01508,Milano - Università Vita-Salute San Raffaele,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,01508,Milano - Università Vita-Salute San Raffaele,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),7,0,0,0
+2024-2025,01509,Milano-Bicocca - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",6,0,0,
+2024-2025,01509,Milano-Bicocca - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,350,0,0,0
+2024-2025,01509,Milano-Bicocca - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01509,Milano-Bicocca - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1315,0,0,
+2024-2025,01510,Rozzano (MI) - Humanitas University,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,01510,Rozzano (MI) - Humanitas University,15 ,Altre tipologie non comprese nelle precedenti voci,58,0,0,0
+2024-2025,01510,Rozzano (MI) - Humanitas University,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01601,Bergamo - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",8,0,0,
+2024-2025,01601,Bergamo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,632,0,0,25
+2024-2025,01601,Bergamo - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,N
+2024-2025,01601,Bergamo - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1158,0,0,
+2024-2025,01701,Brescia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",13,0,0,
+2024-2025,01701,Brescia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1256,0,0,0
+2024-2025,01701,Brescia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01701,Brescia - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),3209,0,0,
+2024-2025,01801,Pavia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,01801,Pavia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,171,0,0,73
+2024-2025,01801,Pavia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01801,Pavia - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),3583,0,0,
+2024-2025,01802,Pavia - Istituto universitario di studi superiori,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,01802,Pavia - Istituto universitario di studi superiori,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,01802,Pavia - Istituto universitario di studi superiori,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,01802,Pavia - Istituto universitario di studi superiori,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),0,0,0,
+2024-2025,02101,Bolzano - Libera Università,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",3,0,0,
+2024-2025,02101,Bolzano - Libera Università,15 ,Altre tipologie non comprese nelle precedenti voci,12,0,0,0
+2024-2025,02101,Bolzano - Libera Università,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,02201,Trento - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,02201,Trento - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,43,0,0,7
+2024-2025,02201,Trento - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,02201,Trento - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),356,0,0,
+2024-2025,02301,Verona - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",22,0,N,
+2024-2025,02301,Verona - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,3822,36,0,91
+2024-2025,02301,Verona - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,02301,Verona - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),555,0,0,
+2024-2025,02701,Venezia - Università Ca' Foscari Venezia,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",11,0,0,
+2024-2025,02701,Venezia - Università Ca' Foscari Venezia,15 ,Altre tipologie non comprese nelle precedenti voci,678,0,0,89
+2024-2025,02701,Venezia - Università Ca' Foscari Venezia,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,02701,Venezia - Università Ca' Foscari Venezia,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),2663,0,0,
+2024-2025,02702,Venezia - Università IUAV,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",5,0,0,
+2024-2025,02702,Venezia - Università IUAV,15 ,Altre tipologie non comprese nelle precedenti voci,72,0,0,0
+2024-2025,02702,Venezia - Università IUAV,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,02702,Venezia - Università IUAV,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),676,0,0,
+2024-2025,02801,Padova - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",13,0,0,
+2024-2025,02801,Padova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,5980,0,0,407
+2024-2025,02801,Padova - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,02801,Padova - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),0,0,0,
+2024-2025,03001,Udine - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,03001,Udine - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,228,0,0,0
+2024-2025,03001,Udine - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,03001,Udine - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),333,0,0,
+2024-2025,03201,Trieste - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",23,0,N,
+2024-2025,03201,Trieste - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2328,1,37,27
+2024-2025,03201,Trieste - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),381,N,N,0
+2024-2025,03201,Trieste - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),0,0,0,
+2024-2025,03202,Trieste - Scuola internazionale superiore di studi avanzati,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,03202,Trieste - Scuola internazionale superiore di studi avanzati,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,03202,Trieste - Scuola internazionale superiore di studi avanzati,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,03202,Trieste - Scuola internazionale superiore di studi avanzati,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),0,0,0,
+2024-2025,03401,Parma - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,03401,Parma - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2409,0,0,206
+2024-2025,03401,Parma - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,03401,Parma - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),652,0,0,
+2024-2025,03601,Modena e Reggio Emilia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",17,0,N,
+2024-2025,03601,Modena e Reggio Emilia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,296,0,1,0
+2024-2025,03601,Modena e Reggio Emilia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,03601,Modena e Reggio Emilia - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),751,0,0,
+2024-2025,03701,Bologna - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,03701,Bologna - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,17,0,6,2
+2024-2025,03701,Bologna - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,03701,Bologna - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),2389,0,0,
+2024-2025,03801,Ferrara - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",36,0,N,
+2024-2025,03801,Ferrara - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,12840,82,0,41
+2024-2025,03801,Ferrara - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,03801,Ferrara - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1306,0,0,
+2024-2025,04101,"Urbino - Università degli studi ""Carlo Bo""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",34,0,0,
+2024-2025,04101,"Urbino - Università degli studi ""Carlo Bo""",15 ,Altre tipologie non comprese nelle precedenti voci,93,0,0,170
+2024-2025,04101,"Urbino - Università degli studi ""Carlo Bo""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,04101,"Urbino - Università degli studi ""Carlo Bo""",24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),255,0,0,
+2024-2025,04201,Ancona - Università Politecnica delle Marche,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",32,0,0,
+2024-2025,04201,Ancona - Università Politecnica delle Marche,15 ,Altre tipologie non comprese nelle precedenti voci,1194,0,0,0
+2024-2025,04201,Ancona - Università Politecnica delle Marche,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,04201,Ancona - Università Politecnica delle Marche,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),181,0,0,
+2024-2025,04301,Macerata - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",5,0,0,
+2024-2025,04301,Macerata - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1855,1,3,48
+2024-2025,04301,Macerata - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,04301,Macerata - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),363,0,0,
+2024-2025,04302,Camerino - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",16,0,0,
+2024-2025,04302,Camerino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,523,0,9,159
+2024-2025,04302,Camerino - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,N
+2024-2025,04302,Camerino - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),318,0,0,
+2024-2025,04601,Lucca - Scuola IMT Alti Studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,04601,Lucca - Scuola IMT Alti Studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,04601,Lucca - Scuola IMT Alti Studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,04601,Lucca - Scuola IMT Alti Studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),0,0,0,
+2024-2025,04801,Firenze - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",60,0,4,
+2024-2025,04801,Firenze - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,299,0,2,9
+2024-2025,04801,Firenze - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,04801,Firenze - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),3943,0,0,
+2024-2025,04804,"Firenze - Università telematica ""Italian University line""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,04804,"Firenze - Università telematica ""Italian University line""",15 ,Altre tipologie non comprese nelle precedenti voci,1782,0,0,0
+2024-2025,04804,"Firenze - Università telematica ""Italian University line""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),43,0,0,0
+2024-2025,05001,Pisa - Università,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",42,0,0,
+2024-2025,05001,Pisa - Università,15 ,Altre tipologie non comprese nelle precedenti voci,2097,0,0,288
+2024-2025,05001,Pisa - Università,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),305,0,0,0
+2024-2025,05001,Pisa - Università,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),9212,0,0,
+2024-2025,05002,Pisa - Scuola normale superiore,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",N,0,0,
+2024-2025,05002,Pisa - Scuola normale superiore,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,05002,Pisa - Scuola normale superiore,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05002,Pisa - Scuola normale superiore,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),0,0,0,
+2024-2025,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,2
+2024-2025,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),0,0,0,
+2024-2025,05201,Siena - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",5,0,0,
+2024-2025,05201,Siena - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,891,0,11,34
+2024-2025,05201,Siena - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),13,0,0,0
+2024-2025,05201,Siena - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1048,0,0,
+2024-2025,05202,Siena - Università per stranieri,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05202,Siena - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,579,0,23,13
+2024-2025,05202,Siena - Università per stranieri,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05202,Siena - Università per stranieri,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),79,0,0,
+2024-2025,05401,Perugia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05401,Perugia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,3152,0,0,25
+2024-2025,05401,Perugia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05401,Perugia - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1806,0,0,
+2024-2025,05403,Perugia - Università per stranieri,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05403,Perugia - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,99,0,0,0
+2024-2025,05403,Perugia - Università per stranieri,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05403,Perugia - Università per stranieri,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),26,0,0,
+2024-2025,05601,Viterbo - Università della Tuscia,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",23,0,0,
+2024-2025,05601,Viterbo - Università della Tuscia,15 ,Altre tipologie non comprese nelle precedenti voci,1210,0,0,0
+2024-2025,05601,Viterbo - Università della Tuscia,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05601,Viterbo - Università della Tuscia,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),2422,0,0,
+2024-2025,05801,"Roma - Università degli studi ""La Sapienza""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05801,"Roma - Università degli studi ""La Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,2560,6,6,336
+2024-2025,05801,"Roma - Università degli studi ""La Sapienza""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,77
+2024-2025,05801,"Roma - Università degli studi ""La Sapienza""",24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),6013,0,0,
+2024-2025,05802,"Roma - Università degli studi di ""Tor Vergata""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",41,0,0,
+2024-2025,05802,"Roma - Università degli studi di ""Tor Vergata""",15 ,Altre tipologie non comprese nelle precedenti voci,1385,0,0,40
+2024-2025,05802,"Roma - Università degli studi di ""Tor Vergata""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05802,"Roma - Università degli studi di ""Tor Vergata""",24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1530,0,0,
+2024-2025,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),15 ,Altre tipologie non comprese nelle precedenti voci,1620,0,0,486
+2024-2025,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05805,Roma - Luiss Libera Università internazionale degli studi sociali Guido Carli,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05805,Roma - Luiss Libera Università internazionale degli studi sociali Guido Carli,15 ,Altre tipologie non comprese nelle precedenti voci,599,0,0,135
+2024-2025,05805,Roma - Luiss Libera Università internazionale degli studi sociali Guido Carli,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05806,"Roma - Università degli studi del ""Foro Italico""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",3,0,0,
+2024-2025,05806,"Roma - Università degli studi del ""Foro Italico""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,05806,"Roma - Università degli studi del ""Foro Italico""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05806,"Roma - Università degli studi del ""Foro Italico""",24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),264,0,0,
+2024-2025,05807,Roma - III Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05807,Roma - III Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,72,0,0,97
+2024-2025,05807,Roma - III Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05807,Roma - III Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),3427,0,0,
+2024-2025,05808,"Roma - Università ""Campus Bio-Medico""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05808,"Roma - Università ""Campus Bio-Medico""",15 ,Altre tipologie non comprese nelle precedenti voci,150,0,0,93
+2024-2025,05808,"Roma - Università ""Campus Bio-Medico""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05809,Roma - Università degli Studi Internazionali – UNINT,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05809,Roma - Università degli Studi Internazionali – UNINT,15 ,Altre tipologie non comprese nelle precedenti voci,285,0,0,174
+2024-2025,05809,Roma - Università degli Studi Internazionali – UNINT,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05810,"Roma - Università telematica ""Guglielmo Marconi""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05810,"Roma - Università telematica ""Guglielmo Marconi""",15 ,Altre tipologie non comprese nelle precedenti voci,14355,0,0,265
+2024-2025,05810,"Roma - Università telematica ""Guglielmo Marconi""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05811,"Roma - Università telematica ""Unitelma Sapienza""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",4,0,0,
+2024-2025,05811,"Roma - Università telematica ""Unitelma Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,5482,0,0,1743
+2024-2025,05811,"Roma - Università telematica ""Unitelma Sapienza""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),31,0,0,0
+2024-2025,05812,Roma - Università Europea,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05812,Roma - Università Europea,15 ,Altre tipologie non comprese nelle precedenti voci,610,0,0,18
+2024-2025,05812,Roma - Università Europea,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05814,Roma - Universitas telematica Mercatorum,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",1370,0,0,
+2024-2025,05814,Roma - Universitas telematica Mercatorum,15 ,Altre tipologie non comprese nelle precedenti voci,58,0,0,0
+2024-2025,05814,Roma - Universitas telematica Mercatorum,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),365,0,0,0
+2024-2025,05815,Roma - Università telematica Niccolò Cusano (già UNISU),09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05815,Roma - Università telematica Niccolò Cusano (già UNISU),15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,05815,Roma - Università telematica Niccolò Cusano (già UNISU),19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",15 ,Altre tipologie non comprese nelle precedenti voci,777,0,0,0
+2024-2025,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05817,Roma - Link Campus University,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05817,Roma - Link Campus University,15 ,Altre tipologie non comprese nelle precedenti voci,0,4,0,0
+2024-2025,05817,Roma - Link Campus University,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05818,Roma - Saint Camillus International,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05818,Roma - Saint Camillus International,15 ,Altre tipologie non comprese nelle precedenti voci,16,0,0,54
+2024-2025,05818,Roma - Saint Camillus International,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05819,Roma - CASD - Centro Alti Studi per la Difesa,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,05819,Roma - CASD - Centro Alti Studi per la Difesa,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,05819,Roma - CASD - Centro Alti Studi per la Difesa,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,05819,Roma - CASD - Centro Alti Studi per la Difesa,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),0,0,0,
+2024-2025,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1032,0,0,
+2024-2025,06201,Benevento - Università degli studi del Sannio,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",4,0,0,
+2024-2025,06201,Benevento - Università degli studi del Sannio,15 ,Altre tipologie non comprese nelle precedenti voci,396,0,0,51
+2024-2025,06201,Benevento - Università degli studi del Sannio,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06201,Benevento - Università degli studi del Sannio,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),54,0,0,
+2024-2025,06202,"Benevento - Università telematica ""Giustino Fortunato""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,06202,"Benevento - Università telematica ""Giustino Fortunato""",15 ,Altre tipologie non comprese nelle precedenti voci,580,0,0,115
+2024-2025,06202,"Benevento - Università telematica ""Giustino Fortunato""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06301,"Napoli - Università degli studi ""Federico II""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",105,0,0,
+2024-2025,06301,"Napoli - Università degli studi ""Federico II""",15 ,Altre tipologie non comprese nelle precedenti voci,15398,29,3,0
+2024-2025,06301,"Napoli - Università degli studi ""Federico II""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06301,"Napoli - Università degli studi ""Federico II""",24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),8083,0,0,
+2024-2025,06302,"Napoli - Università degli studi ""Parthenope""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",9,0,0,
+2024-2025,06302,"Napoli - Università degli studi ""Parthenope""",15 ,Altre tipologie non comprese nelle precedenti voci,157,0,0,145
+2024-2025,06302,"Napoli - Università degli studi ""Parthenope""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06302,"Napoli - Università degli studi ""Parthenope""",24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),170,0,0,
+2024-2025,06303,"Napoli - Università degli studi ""L' Orientale""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",17,0,0,
+2024-2025,06303,"Napoli - Università degli studi ""L' Orientale""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,06303,"Napoli - Università degli studi ""L' Orientale""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06303,"Napoli - Università degli studi ""L' Orientale""",24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),538,0,0,
+2024-2025,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",15 ,Altre tipologie non comprese nelle precedenti voci,726,0,6,425
+2024-2025,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",87,0,0,
+2024-2025,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",15 ,Altre tipologie non comprese nelle precedenti voci,6,0,0,0
+2024-2025,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),856,0,0,
+2024-2025,06307,"Napoli - Università telematica ""Pegaso""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",2210,0,0,
+2024-2025,06307,"Napoli - Università telematica ""Pegaso""",15 ,Altre tipologie non comprese nelle precedenti voci,356,0,0,0
+2024-2025,06307,"Napoli - Università telematica ""Pegaso""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),694,0,0,0
+2024-2025,06308,Napoli - Scuola Superiore Meridionale,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,06308,Napoli - Scuola Superiore Meridionale,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,06308,Napoli - Scuola Superiore Meridionale,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06308,Napoli - Scuola Superiore Meridionale,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),0,0,0,
+2024-2025,06501,Salerno - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,06501,Salerno - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1058,0,0,35
+2024-2025,06501,Salerno - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06501,Salerno - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),0,0,0,
+2024-2025,06601,L'Aquila - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",41,0,0,
+2024-2025,06601,L'Aquila - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,293,0,0,50
+2024-2025,06601,L'Aquila - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06601,L'Aquila - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1093,0,0,
+2024-2025,06603,L'Aquila - Gran Sasso Science Institute,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,06603,L'Aquila - Gran Sasso Science Institute,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,06603,L'Aquila - Gran Sasso Science Institute,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06603,L'Aquila - Gran Sasso Science Institute,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),0,0,0,
+2024-2025,06701,Teramo - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,06701,Teramo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,730,0,0,0
+2024-2025,06701,Teramo - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06701,Teramo - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),329,0,0,
+2024-2025,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",55,0,3,
+2024-2025,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,15 ,Altre tipologie non comprese nelle precedenti voci,1211,0,0,1
+2024-2025,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1617,0,0,
+2024-2025,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",15 ,Altre tipologie non comprese nelle precedenti voci,233,0,0,334
+2024-2025,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),9,0,0,0
+2024-2025,07001,Campobasso - Università degli studi del Molise,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,07001,Campobasso - Università degli studi del Molise,15 ,Altre tipologie non comprese nelle precedenti voci,233,0,0,68
+2024-2025,07001,Campobasso - Università degli studi del Molise,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,07001,Campobasso - Università degli studi del Molise,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),519,0,0,
+2024-2025,07101,Foggia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",117,0,0,
+2024-2025,07101,Foggia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,61,0,0
+2024-2025,07101,Foggia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,07101,Foggia - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),3319,0,0,
+2024-2025,07201,Bari - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",107,0,4,
+2024-2025,07201,Bari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1961,5,21,32
+2024-2025,07201,Bari - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,07201,Bari - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1962,0,0,
+2024-2025,07202,Bari - Politecnico,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",N,0,0,
+2024-2025,07202,Bari - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,775,0,0,0
+2024-2025,07202,Bari - Politecnico,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,07202,Bari - Politecnico,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),502,0,0,
+2024-2025,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",15 ,Altre tipologie non comprese nelle precedenti voci,196,0,0,305
+2024-2025,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,07501,Lecce - Università del Salento,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",45,0,0,
+2024-2025,07501,Lecce - Università del Salento,15 ,Altre tipologie non comprese nelle precedenti voci,185,0,0,1
+2024-2025,07501,Lecce - Università del Salento,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,07501,Lecce - Università del Salento,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),974,0,0,
+2024-2025,07601,Potenza - Università degli studi della Basilicata,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",6,0,0,
+2024-2025,07601,Potenza - Università degli studi della Basilicata,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,07601,Potenza - Università degli studi della Basilicata,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,07601,Potenza - Università degli studi della Basilicata,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1492,0,0,
+2024-2025,07801,Arcavacata di Rende - Università della Calabria,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",22,0,0,
+2024-2025,07801,Arcavacata di Rende - Università della Calabria,15 ,Altre tipologie non comprese nelle precedenti voci,2012,0,1,53
+2024-2025,07801,Arcavacata di Rende - Università della Calabria,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),4,0,0,0
+2024-2025,07801,Arcavacata di Rende - Università della Calabria,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1712,0,0,
+2024-2025,07901,"Catanzaro - Università degli studi ""Magna Grecia""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,07901,"Catanzaro - Università degli studi ""Magna Grecia""",15 ,Altre tipologie non comprese nelle precedenti voci,34,215,10,0
+2024-2025,07901,"Catanzaro - Università degli studi ""Magna Grecia""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,07901,"Catanzaro - Università degli studi ""Magna Grecia""",24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),137,0,0,
+2024-2025,08001,Reggio Calabria - Università degli studi Mediterranea,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,08001,Reggio Calabria - Università degli studi Mediterranea,15 ,Altre tipologie non comprese nelle precedenti voci,103,1,0,0
+2024-2025,08001,Reggio Calabria - Università degli studi Mediterranea,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,08001,Reggio Calabria - Università degli studi Mediterranea,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),125,0,0,
+2024-2025,08003,Reggio Calabria - Università per Stranieri,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",9,0,0,
+2024-2025,08003,Reggio Calabria - Università per Stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2024-2025,08003,Reggio Calabria - Università per Stranieri,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),31,0,0,0
+2024-2025,08201,Palermo - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,08201,Palermo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2978,941,0,0
+2024-2025,08201,Palermo - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,08201,Palermo - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),3426,0,0,
+2024-2025,08301,Messina - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",46,0,3,
+2024-2025,08301,Messina - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1541,24,0,4
+2024-2025,08301,Messina - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,08301,Messina - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),1110,0,0,
+2024-2025,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",15 ,Altre tipologie non comprese nelle precedenti voci,136,0,0,8
+2024-2025,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,08701,Catania - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2024-2025,08701,Catania - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,22,0,32,0
+2024-2025,08701,Catania - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,08701,Catania - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),6387,0,0,
+2024-2025,09001,Sassari - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",63,0,0,
+2024-2025,09001,Sassari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,93,0,0,0
+2024-2025,09001,Sassari - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),321,0,0,0
+2024-2025,09001,Sassari - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),605,0,0,
+2024-2025,09201,Cagliari - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",25,0,0,
+2024-2025,09201,Cagliari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,269,0,1,15
+2024-2025,09201,Cagliari - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2024-2025,09201,Cagliari - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse (normativa vigente),848,0,0,

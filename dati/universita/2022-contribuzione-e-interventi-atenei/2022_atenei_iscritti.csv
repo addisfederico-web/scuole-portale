@@ -1,0 +1,393 @@
+ANNO_ACCADEMICO,COD_ATENEO,NOME_ATENEO,CODICE_ISCRIZIONE,DESCRIZIONE_ISCRIZIONE,ISCRITTI_LAUREA,ISCRITTI_DOTTORATO,ISCRITTI_SPECIALIZZAZIONE,ISCRITTI_MASTER
+2021-2022,00101,Torino - Università degli studi,T1 ,Totale iscritti,75428,1049,2198,1637
+2021-2022,00101,Torino - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,920,,
+2021-2022,00101,Torino - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,00101,Torino - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,4916,,,
+2021-2022,00102,Torino - Politecnico,T1 ,Totale iscritti,34549,1086,0,106
+2021-2022,00102,Torino - Politecnico,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,996,,
+2021-2022,00102,Torino - Politecnico,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,00102,Torino - Politecnico,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,2973,,,
+2021-2022,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",T1 ,Totale iscritti,13692,242,621,276
+2021-2022,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,201,,
+2021-2022,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,372,,,
+2021-2022,00401,Bra (CN) - Università di Scienze Gastronomiche,T1 ,Totale iscritti,297,0,0,38
+2021-2022,00401,Bra (CN) - Università di Scienze Gastronomiche,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2021-2022,00401,Bra (CN) - Università di Scienze Gastronomiche,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,00401,Bra (CN) - Università di Scienze Gastronomiche,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,00701,Aosta - Università degli studi,T1 ,Totale iscritti,989,0,0,0
+2021-2022,00701,Aosta - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2021-2022,00701,Aosta - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,00701,Aosta - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,01001,Genova - Università degli studi,T1 ,Totale iscritti,31928,1000,1140,415
+2021-2022,01001,Genova - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,905,,
+2021-2022,01001,Genova - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01001,Genova - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1363,,,
+2021-2022,01201,"Castellanza - Università ""Carlo Cattaneo""",T1 ,Totale iscritti,2816,23,0,94
+2021-2022,01201,"Castellanza - Università ""Carlo Cattaneo""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,22,,
+2021-2022,01201,"Castellanza - Università ""Carlo Cattaneo""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01201,"Castellanza - Università ""Carlo Cattaneo""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,01202,Varese - Università dell' Insubria,T1 ,Totale iscritti,11603,216,520,100
+2021-2022,01202,Varese - Università dell' Insubria,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,185,,
+2021-2022,01202,Varese - Università dell' Insubria,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01202,Varese - Università dell' Insubria,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,381,,,
+2021-2022,01301,"Novedrate (CO) - Università telematica ""e-Campus""",T1 ,Totale iscritti,30177,27,0,12704
+2021-2022,01301,"Novedrate (CO) - Università telematica ""e-Campus""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,20,,
+2021-2022,01301,"Novedrate (CO) - Università telematica ""e-Campus""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01301,"Novedrate (CO) - Università telematica ""e-Campus""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,2434,,,
+2021-2022,01501,Milano - Università degli studi,T1 ,Totale iscritti,61859,1101,3676,484
+2021-2022,01501,Milano - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,1026,,
+2021-2022,01501,Milano - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01501,Milano - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1537,,,
+2021-2022,01502,Milano - Politecnico,T1 ,Totale iscritti,47942,1909,14,2225
+2021-2022,01502,Milano - Politecnico,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,1761,,
+2021-2022,01502,Milano - Politecnico,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01502,Milano - Politecnico,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,8575,,,
+2021-2022,01503,"Milano - Università commerciale ""Luigi Bocconi""",T1 ,Totale iscritti,13680,165,0,1080
+2021-2022,01503,"Milano - Università commerciale ""Luigi Bocconi""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,152,,
+2021-2022,01503,"Milano - Università commerciale ""Luigi Bocconi""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,11
+2021-2022,01503,"Milano - Università commerciale ""Luigi Bocconi""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,01504,"Milano - Università Cattolica del ""Sacro Cuore""",T1 ,Totale iscritti,42130,607,1359,3150
+2021-2022,01504,"Milano - Università Cattolica del ""Sacro Cuore""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,481,,
+2021-2022,01504,"Milano - Università Cattolica del ""Sacro Cuore""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01504,"Milano - Università Cattolica del ""Sacro Cuore""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,124,,,
+2021-2022,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),T1 ,Totale iscritti,7520,45,0,404
+2021-2022,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,40,,
+2021-2022,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,12
+2021-2022,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,26,,,
+2021-2022,01508,Milano - Università Vita-Salute San Raffaele,T1 ,Totale iscritti,3901,150,694,86
+2021-2022,01508,Milano - Università Vita-Salute San Raffaele,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,129,,
+2021-2022,01508,Milano - Università Vita-Salute San Raffaele,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01508,Milano - Università Vita-Salute San Raffaele,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,01509,Milano-Bicocca - Università degli studi,T1 ,Totale iscritti,34850,686,1112,658
+2021-2022,01509,Milano-Bicocca - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,629,,
+2021-2022,01509,Milano-Bicocca - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01509,Milano-Bicocca - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,112,,,
+2021-2022,01510,Rozzano (MI) - Humanitas University,T1 ,Totale iscritti,1633,57,429,0
+2021-2022,01510,Rozzano (MI) - Humanitas University,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,54,,
+2021-2022,01510,Rozzano (MI) - Humanitas University,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01510,Rozzano (MI) - Humanitas University,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,6,,,
+2021-2022,01601,Bergamo - Università degli studi,T1 ,Totale iscritti,20172,153,0,214
+2021-2022,01601,Bergamo - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,130,,
+2021-2022,01601,Bergamo - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,8
+2021-2022,01601,Bergamo - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,509,,,
+2021-2022,01701,Brescia - Università degli studi,T1 ,Totale iscritti,15272,283,1005,109
+2021-2022,01701,Brescia - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,236,,
+2021-2022,01701,Brescia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01701,Brescia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,222,,,
+2021-2022,01801,Pavia - Università degli studi,T1 ,Totale iscritti,24051,608,1291,1052
+2021-2022,01801,Pavia - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,521,,
+2021-2022,01801,Pavia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01801,Pavia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,200,,,
+2021-2022,01802,Pavia - Istituto universitario di studi superiori,T1 ,Totale iscritti,0,173,0,0
+2021-2022,01802,Pavia - Istituto universitario di studi superiori,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,173,,
+2021-2022,01802,Pavia - Istituto universitario di studi superiori,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,01802,Pavia - Istituto universitario di studi superiori,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,02101,Bolzano - Libera Università,T1 ,Totale iscritti,3964,218,0,0
+2021-2022,02101,Bolzano - Libera Università,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,201,,
+2021-2022,02101,Bolzano - Libera Università,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,02101,Bolzano - Libera Università,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,02201,Trento - Università degli studi,T1 ,Totale iscritti,16565,747,35,45
+2021-2022,02201,Trento - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,711,,
+2021-2022,02201,Trento - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,35,0,0,0
+2021-2022,02201,Trento - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,158,,,
+2021-2022,02301,Verona - Università degli studi,T1 ,Totale iscritti,22944,438,1880,961
+2021-2022,02301,Verona - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,376,,
+2021-2022,02301,Verona - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,02301,Verona - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,811,,,
+2021-2022,02701,Venezia - Università Ca' Foscari Venezia,T1 ,Totale iscritti,19532,346,0,276
+2021-2022,02701,Venezia - Università Ca' Foscari Venezia,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,326,,
+2021-2022,02701,Venezia - Università Ca' Foscari Venezia,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,02701,Venezia - Università Ca' Foscari Venezia,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,234,,,
+2021-2022,02702,Venezia - Università IUAV,T1 ,Totale iscritti,4108,115,29,168
+2021-2022,02702,Venezia - Università IUAV,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,99,,
+2021-2022,02702,Venezia - Università IUAV,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,02702,Venezia - Università IUAV,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,02801,Padova - Università degli studi,T1 ,Totale iscritti,67878,1633,2812,1845
+2021-2022,02801,Padova - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,1556,,
+2021-2022,02801,Padova - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,31
+2021-2022,02801,Padova - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,702,,,
+2021-2022,03001,Udine - Università degli studi,T1 ,Totale iscritti,14123,254,518,404
+2021-2022,03001,Udine - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,237,,
+2021-2022,03001,Udine - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,03001,Udine - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,221,,,
+2021-2022,03201,Trieste - Università degli studi,T1 ,Totale iscritti,15753,433,737,229
+2021-2022,03201,Trieste - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,400,,
+2021-2022,03201,Trieste - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,03201,Trieste - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,14,,,
+2021-2022,03202,Trieste - Scuola internazionale superiore di studi avanzati,T1 ,Totale iscritti,0,283,0,0
+2021-2022,03202,Trieste - Scuola internazionale superiore di studi avanzati,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,283,,
+2021-2022,03202,Trieste - Scuola internazionale superiore di studi avanzati,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,03202,Trieste - Scuola internazionale superiore di studi avanzati,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,03401,Parma - Università degli studi,T1 ,Totale iscritti,28406,497,930,709
+2021-2022,03401,Parma - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,472,,
+2021-2022,03401,Parma - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,26
+2021-2022,03401,Parma - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,439,,,
+2021-2022,03601,Modena e Reggio Emilia - Università degli studi,T1 ,Totale iscritti,26581,508,1440,563
+2021-2022,03601,Modena e Reggio Emilia - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,422,,
+2021-2022,03601,Modena e Reggio Emilia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,03601,Modena e Reggio Emilia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,454,,,
+2021-2022,03701,Bologna - Università degli studi,T1 ,Totale iscritti,83775,2070,2308,1895
+2021-2022,03701,Bologna - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,2005,,
+2021-2022,03701,Bologna - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,03701,Bologna - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1691,,,
+2021-2022,03801,Ferrara - Università degli studi,T1 ,Totale iscritti,26150,406,844,581
+2021-2022,03801,Ferrara - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,358,,
+2021-2022,03801,Ferrara - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,1,0,0,24
+2021-2022,03801,Ferrara - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,229,,,
+2021-2022,04101,"Urbino - Università degli studi ""Carlo Bo""",T1 ,Totale iscritti,14377,150,0,295
+2021-2022,04101,"Urbino - Università degli studi ""Carlo Bo""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,121,,
+2021-2022,04101,"Urbino - Università degli studi ""Carlo Bo""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,04101,"Urbino - Università degli studi ""Carlo Bo""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,43,,,
+2021-2022,04201,Ancona - Università Politecnica delle Marche,T1 ,Totale iscritti,14112,351,821,154
+2021-2022,04201,Ancona - Università Politecnica delle Marche,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,298,,
+2021-2022,04201,Ancona - Università Politecnica delle Marche,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,04201,Ancona - Università Politecnica delle Marche,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,185,,,
+2021-2022,04301,Macerata - Università degli studi,T1 ,Totale iscritti,9602,101,103,128
+2021-2022,04301,Macerata - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,90,,
+2021-2022,04301,Macerata - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,04301,Macerata - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,983,,,
+2021-2022,04302,Camerino - Università degli studi,T1 ,Totale iscritti,5618,211,166,375
+2021-2022,04302,Camerino - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,184,,
+2021-2022,04302,Camerino - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,04302,Camerino - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,514,,,
+2021-2022,04601,Lucca - Scuola IMT Alti Studi,T1 ,Totale iscritti,0,178,0,0
+2021-2022,04601,Lucca - Scuola IMT Alti Studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,104,,
+2021-2022,04601,Lucca - Scuola IMT Alti Studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,04601,Lucca - Scuola IMT Alti Studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,04801,Firenze - Università degli studi,T1 ,Totale iscritti,51958,1000,1846,566
+2021-2022,04801,Firenze - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,878,,
+2021-2022,04801,Firenze - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,04801,Firenze - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1467,,,
+2021-2022,04804,"Firenze - Università telematica ""Italian University line""",T1 ,Totale iscritti,1066,0,0,378
+2021-2022,04804,"Firenze - Università telematica ""Italian University line""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2021-2022,04804,"Firenze - Università telematica ""Italian University line""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,2,0,0,0
+2021-2022,04804,"Firenze - Università telematica ""Italian University line""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,77,,,
+2021-2022,05001,Pisa - Università degli studi,T1 ,Totale iscritti,44249,994,1356,1257
+2021-2022,05001,Pisa - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,835,,
+2021-2022,05001,Pisa - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,13,0,0,56
+2021-2022,05001,Pisa - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,171,,,
+2021-2022,05002,Pisa - Scuola normale superiore,T1 ,Totale iscritti,0,303,0,0
+2021-2022,05002,Pisa - Scuola normale superiore,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,303,,
+2021-2022,05002,Pisa - Scuola normale superiore,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05002,Pisa - Scuola normale superiore,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",T1 ,Totale iscritti,0,302,0,143
+2021-2022,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,299,,
+2021-2022,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,8
+2021-2022,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,05201,Siena - Università degli studi,T1 ,Totale iscritti,15469,501,185,354
+2021-2022,05201,Siena - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,424,,
+2021-2022,05201,Siena - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,20
+2021-2022,05201,Siena - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,277,,,
+2021-2022,05202,Siena - Università per stranieri,T1 ,Totale iscritti,1889,41,28,43
+2021-2022,05202,Siena - Università per stranieri,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,35,,
+2021-2022,05202,Siena - Università per stranieri,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05202,Siena - Università per stranieri,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,13,,,
+2021-2022,05401,Perugia - Università degli studi,T1 ,Totale iscritti,26834,454,609,21
+2021-2022,05401,Perugia - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,382,,
+2021-2022,05401,Perugia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,1
+2021-2022,05401,Perugia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,74,,,
+2021-2022,05403,Perugia - Università per stranieri,T1 ,Totale iscritti,970,17,0,0
+2021-2022,05403,Perugia - Università per stranieri,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,15,,
+2021-2022,05403,Perugia - Università per stranieri,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05403,Perugia - Università per stranieri,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,05601,Viterbo - Università della Tuscia,T1 ,Totale iscritti,7561,232,0,22
+2021-2022,05601,Viterbo - Università della Tuscia,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,208,,
+2021-2022,05601,Viterbo - Università della Tuscia,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,1099,0,0,0
+2021-2022,05601,Viterbo - Università della Tuscia,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,50,,,
+2021-2022,05801,"Roma - Università degli studi ""La Sapienza""",T1 ,Totale iscritti,108071,3252,2545,2233
+2021-2022,05801,"Roma - Università degli studi ""La Sapienza""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,2724,,
+2021-2022,05801,"Roma - Università degli studi ""La Sapienza""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05801,"Roma - Università degli studi ""La Sapienza""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1528,,,
+2021-2022,05802,"Roma - Università degli studi di ""Tor Vergata""",T1 ,Totale iscritti,27493,1285,855,837
+2021-2022,05802,"Roma - Università degli studi di ""Tor Vergata""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,964,,
+2021-2022,05802,"Roma - Università degli studi di ""Tor Vergata""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05802,"Roma - Università degli studi di ""Tor Vergata""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,445,,,
+2021-2022,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),T1 ,Totale iscritti,7619,78,16,1104
+2021-2022,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,68,,
+2021-2022,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,19,1,0,44
+2021-2022,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,18,,,
+2021-2022,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,T1 ,Totale iscritti,10007,106,0,1617
+2021-2022,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,101,,
+2021-2022,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,05806,"Roma - Università degli studi del ""Foro Italico""",T1 ,Totale iscritti,2170,37,0,0
+2021-2022,05806,"Roma - Università degli studi del ""Foro Italico""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,31,,
+2021-2022,05806,"Roma - Università degli studi del ""Foro Italico""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05806,"Roma - Università degli studi del ""Foro Italico""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,7,,,
+2021-2022,05807,Roma - III Università degli studi,T1 ,Totale iscritti,31320,521,0,0
+2021-2022,05807,Roma - III Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,456,,
+2021-2022,05807,Roma - III Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05807,Roma - III Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1100,,,
+2021-2022,05808,"Roma - Università ""Campus Bio-Medico""",T1 ,Totale iscritti,2455,155,473,150
+2021-2022,05808,"Roma - Università ""Campus Bio-Medico""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,132,,
+2021-2022,05808,"Roma - Università ""Campus Bio-Medico""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05808,"Roma - Università ""Campus Bio-Medico""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,05809,Roma - Università degli Studi Internazionali – UNINT,T1 ,Totale iscritti,1828,15,0,420
+2021-2022,05809,Roma - Università degli Studi Internazionali – UNINT,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,13,,
+2021-2022,05809,Roma - Università degli Studi Internazionali – UNINT,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05809,Roma - Università degli Studi Internazionali – UNINT,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,18,,,
+2021-2022,05810,"Roma - Università telematica ""Guglielmo Marconi""",T1 ,Totale iscritti,11127,109,132,408
+2021-2022,05810,"Roma - Università telematica ""Guglielmo Marconi""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,31,,
+2021-2022,05810,"Roma - Università telematica ""Guglielmo Marconi""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05810,"Roma - Università telematica ""Guglielmo Marconi""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,660,,,
+2021-2022,05811,"Roma - Università telematica ""Unitelma Sapienza""",T1 ,Totale iscritti,3914,0,0,6159
+2021-2022,05811,"Roma - Università telematica ""Unitelma Sapienza""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2021-2022,05811,"Roma - Università telematica ""Unitelma Sapienza""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05811,"Roma - Università telematica ""Unitelma Sapienza""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,05812,Roma - Università Europea,T1 ,Totale iscritti,2097,25,0,117
+2021-2022,05812,Roma - Università Europea,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,18,,
+2021-2022,05812,Roma - Università Europea,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05812,Roma - Università Europea,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",T1 ,Totale iscritti,9934,33,0,435
+2021-2022,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,16,,
+2021-2022,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,05814,Roma - Universitas telematica Mercatorum,T1 ,Totale iscritti,17864,0,0,0
+2021-2022,05814,Roma - Universitas telematica Mercatorum,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2021-2022,05814,Roma - Universitas telematica Mercatorum,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05814,Roma - Universitas telematica Mercatorum,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,05815,Roma - Università telematica Niccolò Cusano (già UNISU),T1 ,Totale iscritti,23483,38,0,3648
+2021-2022,05815,Roma - Università telematica Niccolò Cusano (già UNISU),T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,27,,
+2021-2022,05815,Roma - Università telematica Niccolò Cusano (già UNISU),T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05815,Roma - Università telematica Niccolò Cusano (già UNISU),T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",T1 ,Totale iscritti,7867,0,0,62
+2021-2022,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2021-2022,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,5,0,0,0
+2021-2022,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,05817,Roma - Link Campus University,T1 ,Totale iscritti,502,6,0,336
+2021-2022,05817,Roma - Link Campus University,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,5,,
+2021-2022,05817,Roma - Link Campus University,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05817,Roma - Link Campus University,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,05818,Roma - Saint Camillus International,T1 ,Totale iscritti,1844,0,0,4466
+2021-2022,05818,Roma - Saint Camillus International,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2021-2022,05818,Roma - Saint Camillus International,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,05818,Roma - Saint Camillus International,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,7,,,
+2021-2022,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,T1 ,Totale iscritti,6844,120,0,1562
+2021-2022,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,96,,
+2021-2022,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,776,,,
+2021-2022,06201,Benevento - Università degli studi del Sannio,T1 ,Totale iscritti,3811,114,0,15
+2021-2022,06201,Benevento - Università degli studi del Sannio,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,93,,
+2021-2022,06201,Benevento - Università degli studi del Sannio,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06201,Benevento - Università degli studi del Sannio,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,8,,,
+2021-2022,06202,"Benevento - Università telematica ""Giustino Fortunato""",T1 ,Totale iscritti,1729,0,0,912
+2021-2022,06202,"Benevento - Università telematica ""Giustino Fortunato""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2021-2022,06202,"Benevento - Università telematica ""Giustino Fortunato""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,21,0,0,0
+2021-2022,06202,"Benevento - Università telematica ""Giustino Fortunato""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,06301,"Napoli - Università degli studi ""Federico II""",T1 ,Totale iscritti,75508,1454,2177,562
+2021-2022,06301,"Napoli - Università degli studi ""Federico II""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,1214,,
+2021-2022,06301,"Napoli - Università degli studi ""Federico II""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06301,"Napoli - Università degli studi ""Federico II""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,06302,"Napoli - Università degli studi ""Parthenope""",T1 ,Totale iscritti,10991,243,12,16
+2021-2022,06302,"Napoli - Università degli studi ""Parthenope""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,214,,
+2021-2022,06302,"Napoli - Università degli studi ""Parthenope""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06302,"Napoli - Università degli studi ""Parthenope""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,99,,,
+2021-2022,06303,"Napoli - Università degli studi ""L' Orientale""",T1 ,Totale iscritti,10891,105,0,40
+2021-2022,06303,"Napoli - Università degli studi ""L' Orientale""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,93,,
+2021-2022,06303,"Napoli - Università degli studi ""L' Orientale""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06303,"Napoli - Università degli studi ""L' Orientale""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,17,,,
+2021-2022,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",T1 ,Totale iscritti,8515,21,110,1098
+2021-2022,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,20,,
+2021-2022,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",T1 ,Totale iscritti,21450,694,1437,59
+2021-2022,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,550,,
+2021-2022,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,88,,,
+2021-2022,06307,"Napoli - Università telematica ""Pegaso""",T1 ,Totale iscritti,33166,0,0,0
+2021-2022,06307,"Napoli - Università telematica ""Pegaso""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2021-2022,06307,"Napoli - Università telematica ""Pegaso""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06307,"Napoli - Università telematica ""Pegaso""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,06501,Salerno - Università degli studi,T1 ,Totale iscritti,33332,552,498,52
+2021-2022,06501,Salerno - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,427,,
+2021-2022,06501,Salerno - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06501,Salerno - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,116,,,
+2021-2022,06601,L'Aquila - Università degli studi,T1 ,Totale iscritti,14670,251,560,254
+2021-2022,06601,L'Aquila - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,197,,
+2021-2022,06601,L'Aquila - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06601,L'Aquila - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,122,,,
+2021-2022,06603,L'Aquila - Gran Sasso Science Institute,T1 ,Totale iscritti,0,119,0,0
+2021-2022,06603,L'Aquila - Gran Sasso Science Institute,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,119,,
+2021-2022,06603,L'Aquila - Gran Sasso Science Institute,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06603,L'Aquila - Gran Sasso Science Institute,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,06701,Teramo - Università degli studi,T1 ,Totale iscritti,5045,181,209,371
+2021-2022,06701,Teramo - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,162,,
+2021-2022,06701,Teramo - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06701,Teramo - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,279,,,
+2021-2022,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,T1 ,Totale iscritti,21178,334,471,156
+2021-2022,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,319,,
+2021-2022,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,234,,,
+2021-2022,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",T1 ,Totale iscritti,43,0,0,76
+2021-2022,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2021-2022,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,07001,Campobasso - Università degli studi del Molise,T1 ,Totale iscritti,6181,131,62,97
+2021-2022,07001,Campobasso - Università degli studi del Molise,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,113,,
+2021-2022,07001,Campobasso - Università degli studi del Molise,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,07001,Campobasso - Università degli studi del Molise,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,91,,,
+2021-2022,07101,Foggia - Università degli studi,T1 ,Totale iscritti,11327,152,477,0
+2021-2022,07101,Foggia - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,123,,
+2021-2022,07101,Foggia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,07101,Foggia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,75,,,
+2021-2022,07201,Bari - Università degli studi,T1 ,Totale iscritti,39217,743,1913,116
+2021-2022,07201,Bari - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,708,,
+2021-2022,07201,Bari - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,07201,Bari - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,196,,,
+2021-2022,07202,Bari - Politecnico,T1 ,Totale iscritti,9553,258,5,5
+2021-2022,07202,Bari - Politecnico,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,217,,
+2021-2022,07202,Bari - Politecnico,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,07202,Bari - Politecnico,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,271,,,
+2021-2022,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",T1 ,Totale iscritti,1594,32,0,420
+2021-2022,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,28,,
+2021-2022,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,07501,Lecce - Università del Salento,T1 ,Totale iscritti,17352,295,73,156
+2021-2022,07501,Lecce - Università del Salento,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,264,,
+2021-2022,07501,Lecce - Università del Salento,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,07501,Lecce - Università del Salento,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,30,,,
+2021-2022,07601,Potenza - Università degli studi della Basilicata,T1 ,Totale iscritti,5346,126,34,0
+2021-2022,07601,Potenza - Università degli studi della Basilicata,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,105,,
+2021-2022,07601,Potenza - Università degli studi della Basilicata,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,07601,Potenza - Università degli studi della Basilicata,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,50,,,
+2021-2022,07801,Arcavacata di Rende - Università della Calabria,T1 ,Totale iscritti,23487,285,24,255
+2021-2022,07801,Arcavacata di Rende - Università della Calabria,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,265,,
+2021-2022,07801,Arcavacata di Rende - Università della Calabria,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,07801,Arcavacata di Rende - Università della Calabria,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,44,,,
+2021-2022,07901,"Catanzaro - Università degli studi ""Magna Grecia""",T1 ,Totale iscritti,10726,189,647,133
+2021-2022,07901,"Catanzaro - Università degli studi ""Magna Grecia""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,165,,
+2021-2022,07901,"Catanzaro - Università degli studi ""Magna Grecia""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,07901,"Catanzaro - Università degli studi ""Magna Grecia""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,08001,Reggio Calabria - Università degli studi Mediterranea,T1 ,Totale iscritti,4667,95,25,40
+2021-2022,08001,Reggio Calabria - Università degli studi Mediterranea,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,78,,
+2021-2022,08001,Reggio Calabria - Università degli studi Mediterranea,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,08001,Reggio Calabria - Università degli studi Mediterranea,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,6,,,
+2021-2022,08003,Reggio Calabria - Università per Stranieri,T1 ,Totale iscritti,460,16,0,2968
+2021-2022,08003,Reggio Calabria - Università per Stranieri,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,15,,
+2021-2022,08003,Reggio Calabria - Università per Stranieri,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,08003,Reggio Calabria - Università per Stranieri,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2021-2022,08201,Palermo - Università degli studi,T1 ,Totale iscritti,42495,741,1318,138
+2021-2022,08201,Palermo - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,690,,
+2021-2022,08201,Palermo - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,08201,Palermo - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,2866,,,
+2021-2022,08301,Messina - Università degli studi,T1 ,Totale iscritti,22552,440,1250,99
+2021-2022,08301,Messina - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,354,,
+2021-2022,08301,Messina - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,08301,Messina - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,80,,,
+2021-2022,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",T1 ,Totale iscritti,4626,76,3,0
+2021-2022,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,63,,
+2021-2022,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,9,,,
+2021-2022,08701,Catania - Università degli studi,T1 ,Totale iscritti,38344,562,1314,227
+2021-2022,08701,Catania - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,502,,
+2021-2022,08701,Catania - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,08701,Catania - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,758,,,
+2021-2022,09001,Sassari - Università degli studi,T1 ,Totale iscritti,12589,246,42,0
+2021-2022,09001,Sassari - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,226,,
+2021-2022,09001,Sassari - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,09001,Sassari - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,664,,,
+2021-2022,09201,Cagliari - Università degli studi,T1 ,Totale iscritti,23270,313,862,59
+2021-2022,09201,Cagliari - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,261,,
+2021-2022,09201,Cagliari - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2021-2022,09201,Cagliari - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1376,,,

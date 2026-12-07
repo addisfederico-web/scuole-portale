@@ -1,0 +1,481 @@
+ANNO_ACCADEMICO,COD_ATENEO,NOME_ATENEO,CODICE_ESONERO_TOTALE,DESCRIZIONE_ESONERO_TOTALE,ESONERO_TOTALE_LAUREA,ESONERO_TOTALE_DOTTORATO,ESONERO_TOTALE_SPECIALIZZAZIONE,ESONERO_TOTALE_MASTER
+2015-2016,00101,Torino - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",3259,2,4,
+2015-2016,00101,Torino - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",437,0,4,
+2015-2016,00101,Torino - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",437,3,N,
+2015-2016,00101,Torino - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,00101,Torino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,475,107,0,56
+2015-2016,00102,Torino - Politecnico,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1847,11,6,
+2015-2016,00102,Torino - Politecnico,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",1192,0,0,
+2015-2016,00102,Torino - Politecnico,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",85,N,0,
+2015-2016,00102,Torino - Politecnico,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,00102,Torino - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,1005,578,0,72
+2015-2016,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",479,0,0,
+2015-2016,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",101,0,0,
+2015-2016,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",15 ,Altre tipologie non comprese nelle precedenti voci,85,0,0,9
+2015-2016,00401,Bra (CN) - Università di Scienze Gastronomiche,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,00401,Bra (CN) - Università di Scienze Gastronomiche,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,00401,Bra (CN) - Università di Scienze Gastronomiche,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,00401,Bra (CN) - Università di Scienze Gastronomiche,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,00401,Bra (CN) - Università di Scienze Gastronomiche,15 ,Altre tipologie non comprese nelle precedenti voci,39,0,0,0
+2015-2016,00701,Aosta - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",104,0,0,
+2015-2016,00701,Aosta - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,00701,Aosta - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",14,0,0,
+2015-2016,00701,Aosta - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,00701,Aosta - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,13,0,0,0
+2015-2016,01001,Genova - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",2132,17,0,
+2015-2016,01001,Genova - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",1,0,0,
+2015-2016,01001,Genova - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",299,3,5,
+2015-2016,01001,Genova - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,3,
+2015-2016,01001,Genova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,115,700,0,0
+2015-2016,01201,"Castellanza - Università ""Carlo Cattaneo""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",49,0,0,
+2015-2016,01201,"Castellanza - Università ""Carlo Cattaneo""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01201,"Castellanza - Università ""Carlo Cattaneo""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",8,0,0,
+2015-2016,01201,"Castellanza - Università ""Carlo Cattaneo""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01201,"Castellanza - Università ""Carlo Cattaneo""",15 ,Altre tipologie non comprese nelle precedenti voci,0,23,0,0
+2015-2016,01202,Varese - Università dell' Insubria,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",164,0,0,
+2015-2016,01202,Varese - Università dell' Insubria,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01202,Varese - Università dell' Insubria,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",86,0,0,
+2015-2016,01202,Varese - Università dell' Insubria,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01202,Varese - Università dell' Insubria,15 ,Altre tipologie non comprese nelle precedenti voci,5,157,0,0
+2015-2016,01301,"Novedrate (CO) - Università telematica ""e-Campus""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01301,"Novedrate (CO) - Università telematica ""e-Campus""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01301,"Novedrate (CO) - Università telematica ""e-Campus""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",369,0,0,
+2015-2016,01301,"Novedrate (CO) - Università telematica ""e-Campus""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01301,"Novedrate (CO) - Università telematica ""e-Campus""",15 ,Altre tipologie non comprese nelle precedenti voci,30,0,0,0
+2015-2016,01501,Milano - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",2257,1,10,
+2015-2016,01501,Milano - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01501,Milano - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",457,0,3,
+2015-2016,01501,Milano - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01501,Milano - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,700,904,0,0
+2015-2016,01502,Milano - Politecnico,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",2382,122,1,
+2015-2016,01502,Milano - Politecnico,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01502,Milano - Politecnico,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",127,0,0,
+2015-2016,01502,Milano - Politecnico,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01502,Milano - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,962,647,0,74
+2015-2016,01503,"Milano - Università commerciale ""Luigi Bocconi""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",780,3,0,
+2015-2016,01503,"Milano - Università commerciale ""Luigi Bocconi""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01503,"Milano - Università commerciale ""Luigi Bocconi""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",55,0,0,
+2015-2016,01503,"Milano - Università commerciale ""Luigi Bocconi""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01503,"Milano - Università commerciale ""Luigi Bocconi""",15 ,Altre tipologie non comprese nelle precedenti voci,262,140,0,6
+2015-2016,01504,"Milano - Università Cattolica del ""Sacro Cuore""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",2341,2,13,
+2015-2016,01504,"Milano - Università Cattolica del ""Sacro Cuore""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",-4,0,0,
+2015-2016,01504,"Milano - Università Cattolica del ""Sacro Cuore""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",336,0,0,
+2015-2016,01504,"Milano - Università Cattolica del ""Sacro Cuore""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01504,"Milano - Università Cattolica del ""Sacro Cuore""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",230,0,0,
+2015-2016,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",33,0,0,
+2015-2016,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),15 ,Altre tipologie non comprese nelle precedenti voci,0,23,0,0
+2015-2016,01508,Milano - Università Vita-Salute San Raffaele,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",54,0,1,
+2015-2016,01508,Milano - Università Vita-Salute San Raffaele,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",3,0,0,
+2015-2016,01508,Milano - Università Vita-Salute San Raffaele,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01508,Milano - Università Vita-Salute San Raffaele,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01508,Milano - Università Vita-Salute San Raffaele,15 ,Altre tipologie non comprese nelle precedenti voci,10,0,0,0
+2015-2016,01509,Milano-Bicocca - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",2325,5,0,
+2015-2016,01509,Milano-Bicocca - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01509,Milano-Bicocca - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",172,0,N,
+2015-2016,01509,Milano-Bicocca - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01509,Milano-Bicocca - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,62,142,2,1
+2015-2016,01510,Rozzano (MI) Humanitas University,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1,0,0,
+2015-2016,01510,Rozzano (MI) Humanitas University,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01510,Rozzano (MI) Humanitas University,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01510,Rozzano (MI) Humanitas University,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01510,Rozzano (MI) Humanitas University,15 ,Altre tipologie non comprese nelle precedenti voci,1,0,0,0
+2015-2016,01601,Bergamo - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",875,0,0,
+2015-2016,01601,Bergamo - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01601,Bergamo - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",115,0,0,
+2015-2016,01601,Bergamo - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",5,0,0,
+2015-2016,01601,Bergamo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,505,0,0,0
+2015-2016,01701,Brescia - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",903,1,5,
+2015-2016,01701,Brescia - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01701,Brescia - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",56,0,0,
+2015-2016,01701,Brescia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01701,Brescia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,22,0,0,0
+2015-2016,01801,Pavia - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1358,0,2,
+2015-2016,01801,Pavia - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01801,Pavia - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",108,0,N,
+2015-2016,01801,Pavia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01801,Pavia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,96,0,0,0
+2015-2016,01802,Pavia - Istituto universitario di studi superiori,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01802,Pavia - Istituto universitario di studi superiori,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01802,Pavia - Istituto universitario di studi superiori,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,01802,Pavia - Istituto universitario di studi superiori,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01802,Pavia - Istituto universitario di studi superiori,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,39
+2015-2016,02101,Bolzano - Libera Università,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",813,0,0,
+2015-2016,02101,Bolzano - Libera Università,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",-4,0,0,
+2015-2016,02101,Bolzano - Libera Università,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",16,0,0,
+2015-2016,02101,Bolzano - Libera Università,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",218,0,0,
+2015-2016,02101,Bolzano - Libera Università,15 ,Altre tipologie non comprese nelle precedenti voci,25,0,0,11
+2015-2016,02201,Trento - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",2646,0,0,
+2015-2016,02201,Trento - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,02201,Trento - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",113,0,0,
+2015-2016,02201,Trento - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,02201,Trento - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,136,0,0,0
+2015-2016,02301,Verona - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1688,1,5,
+2015-2016,02301,Verona - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,02301,Verona - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",125,N,N,
+2015-2016,02301,Verona - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,02301,Verona - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,28,0,0,0
+2015-2016,02701,"Venezia - Università degli studi ""Cà Foscari""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1877,10,0,
+2015-2016,02701,"Venezia - Università degli studi ""Cà Foscari""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",42,0,0,
+2015-2016,02701,"Venezia - Università degli studi ""Cà Foscari""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,02701,"Venezia - Università degli studi ""Cà Foscari""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,02701,"Venezia - Università degli studi ""Cà Foscari""",15 ,Altre tipologie non comprese nelle precedenti voci,120,1,0,21
+2015-2016,02702,Venezia - Università IUAV,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",215,8,0,
+2015-2016,02702,Venezia - Università IUAV,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",175,0,0,
+2015-2016,02702,Venezia - Università IUAV,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",17,0,0,
+2015-2016,02702,Venezia - Università IUAV,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,02702,Venezia - Università IUAV,15 ,Altre tipologie non comprese nelle precedenti voci,2,86,0,1
+2015-2016,02801,Padova - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",4469,0,0,
+2015-2016,02801,Padova - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",20,0,0,
+2015-2016,02801,Padova - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",66,N,3,
+2015-2016,02801,Padova - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,02801,Padova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,20,0,0,0
+2015-2016,03001,Udine - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1634,0,1,
+2015-2016,03001,Udine - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,03001,Udine - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",116,0,N,
+2015-2016,03001,Udine - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03001,Udine - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2,0,0,0
+2015-2016,03201,Trieste - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1688,3,7,
+2015-2016,03201,Trieste - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,03201,Trieste - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",132,N,N,
+2015-2016,03201,Trieste - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03201,Trieste - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,91,0,0
+2015-2016,03202,Trieste - Scuola internazionale superiore di studi avanzati,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,03202,Trieste - Scuola internazionale superiore di studi avanzati,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,03202,Trieste - Scuola internazionale superiore di studi avanzati,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,03202,Trieste - Scuola internazionale superiore di studi avanzati,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03202,Trieste - Scuola internazionale superiore di studi avanzati,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,03401,Parma - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1710,0,3,
+2015-2016,03401,Parma - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,03401,Parma - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",187,N,N,
+2015-2016,03401,Parma - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03401,Parma - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,59,193,0,5
+2015-2016,03601,Modena e Reggio Emilia - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1957,0,0,
+2015-2016,03601,Modena e Reggio Emilia - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,03601,Modena e Reggio Emilia - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",105,0,N,
+2015-2016,03601,Modena e Reggio Emilia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03601,Modena e Reggio Emilia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,164,222,0,0
+2015-2016,03701,Bologna - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",8447,0,0,
+2015-2016,03701,Bologna - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",-4,0,0,
+2015-2016,03701,Bologna - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",526,0,0,
+2015-2016,03701,Bologna - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03701,Bologna - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,791,389,31,14
+2015-2016,03801,Ferrara - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1153,0,0,
+2015-2016,03801,Ferrara - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",-4,0,0,
+2015-2016,03801,Ferrara - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",116,0,0,
+2015-2016,03801,Ferrara - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03801,Ferrara - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,110,0,0,0
+2015-2016,04101,"Urbino - Università degli studi ""Carlo Bo""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1296,2,0,
+2015-2016,04101,"Urbino - Università degli studi ""Carlo Bo""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,04101,"Urbino - Università degli studi ""Carlo Bo""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",147,0,0,
+2015-2016,04101,"Urbino - Università degli studi ""Carlo Bo""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04101,"Urbino - Università degli studi ""Carlo Bo""",15 ,Altre tipologie non comprese nelle precedenti voci,28,106,0,0
+2015-2016,04201,Ancona - Università Politecnica delle Marche,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",965,0,0,
+2015-2016,04201,Ancona - Università Politecnica delle Marche,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,04201,Ancona - Università Politecnica delle Marche,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",106,N,0,
+2015-2016,04201,Ancona - Università Politecnica delle Marche,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04201,Ancona - Università Politecnica delle Marche,15 ,Altre tipologie non comprese nelle precedenti voci,151,324,0,0
+2015-2016,04301,Macerata - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",818,0,0,
+2015-2016,04301,Macerata - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,04301,Macerata - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",131,0,0,
+2015-2016,04301,Macerata - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04301,Macerata - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,132,50,0,1
+2015-2016,04302,Camerino - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",580,0,5,
+2015-2016,04302,Camerino - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",-4,0,0,
+2015-2016,04302,Camerino - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",88,0,N,
+2015-2016,04302,Camerino - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04302,Camerino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,210,12,0,31
+2015-2016,04601,Lucca - Scuola IMT Alti Studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,04601,Lucca - Scuola IMT Alti Studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,04601,Lucca - Scuola IMT Alti Studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,04601,Lucca - Scuola IMT Alti Studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04601,Lucca - Scuola IMT Alti Studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,04801,Firenze - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",3283,7,21,
+2015-2016,04801,Firenze - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,04801,Firenze - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",336,N,N,
+2015-2016,04801,Firenze - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04801,Firenze - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,175,709,0,26
+2015-2016,04804,"Firenze - Università telematica ""Italian University line""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,04804,"Firenze - Università telematica ""Italian University line""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,04804,"Firenze - Università telematica ""Italian University line""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,04804,"Firenze - Università telematica ""Italian University line""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04804,"Firenze - Università telematica ""Italian University line""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,05001,Pisa - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",4566,13,29,
+2015-2016,05001,Pisa - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05001,Pisa - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",567,6,7,
+2015-2016,05001,Pisa - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05001,Pisa - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,646,420,33,90
+2015-2016,05002,Pisa - Scuola normale superiore,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05002,Pisa - Scuola normale superiore,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05002,Pisa - Scuola normale superiore,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05002,Pisa - Scuola normale superiore,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05002,Pisa - Scuola normale superiore,15 ,Altre tipologie non comprese nelle precedenti voci,292,246,0,0
+2015-2016,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,4
+2015-2016,05201,Siena - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1829,3,5,
+2015-2016,05201,Siena - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05201,Siena - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",135,N,N,
+2015-2016,05201,Siena - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05201,Siena - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,1
+2015-2016,05202,Siena - Università per stranieri,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",380,0,6,
+2015-2016,05202,Siena - Università per stranieri,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05202,Siena - Università per stranieri,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,N,
+2015-2016,05202,Siena - Università per stranieri,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05202,Siena - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,8,6,0,0
+2015-2016,05401,Perugia - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",2198,0,0,
+2015-2016,05401,Perugia - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",-4,0,0,
+2015-2016,05401,Perugia - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",218,0,N,
+2015-2016,05401,Perugia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05401,Perugia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,47,0,0,0
+2015-2016,05403,Perugia - Università per stranieri,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",191,0,0,
+2015-2016,05403,Perugia - Università per stranieri,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",-4,0,0,
+2015-2016,05403,Perugia - Università per stranieri,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05403,Perugia - Università per stranieri,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05403,Perugia - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,0,16,0,0
+2015-2016,05601,Viterbo - Università della Tuscia,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",399,0,0,
+2015-2016,05601,Viterbo - Università della Tuscia,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",41,0,0,
+2015-2016,05601,Viterbo - Università della Tuscia,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",78,0,0,
+2015-2016,05601,Viterbo - Università della Tuscia,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05601,Viterbo - Università della Tuscia,15 ,Altre tipologie non comprese nelle precedenti voci,176,128,0,1
+2015-2016,05801,"Roma - Università degli studi ""La Sapienza""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",6823,0,0,
+2015-2016,05801,"Roma - Università degli studi ""La Sapienza""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",-4,0,0,
+2015-2016,05801,"Roma - Università degli studi ""La Sapienza""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",966,7,9,
+2015-2016,05801,"Roma - Università degli studi ""La Sapienza""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05801,"Roma - Università degli studi ""La Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,1956,2705,60,0
+2015-2016,05802,"Roma - Università degli studi di ""Tor Vergata""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1867,26,12,
+2015-2016,05802,"Roma - Università degli studi di ""Tor Vergata""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05802,"Roma - Università degli studi di ""Tor Vergata""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",251,0,0,
+2015-2016,05802,"Roma - Università degli studi di ""Tor Vergata""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05802,"Roma - Università degli studi di ""Tor Vergata""",15 ,Altre tipologie non comprese nelle precedenti voci,40,0,0,0
+2015-2016,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",256,16,0,
+2015-2016,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",24,0,0,
+2015-2016,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",96,0,0,
+2015-2016,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),15 ,Altre tipologie non comprese nelle precedenti voci,14,0,0,0
+2015-2016,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",267,1,6,
+2015-2016,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",-4,0,0,
+2015-2016,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",31,0,0,
+2015-2016,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),15 ,Altre tipologie non comprese nelle precedenti voci,45,0,0,35
+2015-2016,05806,"Roma - Università degli studi del ""Foro Italico""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",126,0,0,
+2015-2016,05806,"Roma - Università degli studi del ""Foro Italico""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05806,"Roma - Università degli studi del ""Foro Italico""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",34,0,0,
+2015-2016,05806,"Roma - Università degli studi del ""Foro Italico""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05806,"Roma - Università degli studi del ""Foro Italico""",15 ,Altre tipologie non comprese nelle precedenti voci,5,0,0,0
+2015-2016,05807,Roma - III Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1480,0,0,
+2015-2016,05807,Roma - III Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,4,
+2015-2016,05807,Roma - III Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",376,N,0,
+2015-2016,05807,Roma - III Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05807,Roma - III Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,127,0,0,52
+2015-2016,05808,"Roma - Università ""Campus Bio-Medico""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",52,0,0,
+2015-2016,05808,"Roma - Università ""Campus Bio-Medico""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",-4,0,0,
+2015-2016,05808,"Roma - Università ""Campus Bio-Medico""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",5,0,0,
+2015-2016,05808,"Roma - Università ""Campus Bio-Medico""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05808,"Roma - Università ""Campus Bio-Medico""",15 ,Altre tipologie non comprese nelle precedenti voci,1,0,0,8
+2015-2016,05809,Roma - Università degli Studi Internazionali – UNINT,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",102,0,0,
+2015-2016,05809,Roma - Università degli Studi Internazionali – UNINT,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",2,0,0,
+2015-2016,05809,Roma - Università degli Studi Internazionali – UNINT,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",15,0,0,
+2015-2016,05809,Roma - Università degli Studi Internazionali – UNINT,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05809,Roma - Università degli Studi Internazionali – UNINT,15 ,Altre tipologie non comprese nelle precedenti voci,3,0,0,4
+2015-2016,05810,"Roma - Università telematica ""Guglielmo Marconi""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05810,"Roma - Università telematica ""Guglielmo Marconi""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05810,"Roma - Università telematica ""Guglielmo Marconi""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05810,"Roma - Università telematica ""Guglielmo Marconi""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05810,"Roma - Università telematica ""Guglielmo Marconi""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,1
+2015-2016,05811,"Roma - Università telematica ""Unitelma Sapienza""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05811,"Roma - Università telematica ""Unitelma Sapienza""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05811,"Roma - Università telematica ""Unitelma Sapienza""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05811,"Roma - Università telematica ""Unitelma Sapienza""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05811,"Roma - Università telematica ""Unitelma Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,05812,Roma - Università Europea,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",2,0,0,
+2015-2016,05812,Roma - Università Europea,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05812,Roma - Università Europea,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",7,0,0,
+2015-2016,05812,Roma - Università Europea,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05812,Roma - Università Europea,15 ,Altre tipologie non comprese nelle precedenti voci,3,6,0,0
+2015-2016,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",391,0,0,
+2015-2016,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,05814,Roma - Universitas Mercatorum,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05814,Roma - Universitas Mercatorum,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05814,Roma - Universitas Mercatorum,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05814,Roma - Universitas Mercatorum,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05814,Roma - Universitas Mercatorum,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,05815,Roma - Università telematica Niccolò Cusano (già UNISU),01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05815,Roma - Università telematica Niccolò Cusano (già UNISU),02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05815,Roma - Università telematica Niccolò Cusano (già UNISU),03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05815,Roma - Università telematica Niccolò Cusano (già UNISU),10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05815,Roma - Università telematica Niccolò Cusano (già UNISU),15 ,Altre tipologie non comprese nelle precedenti voci,431,18,0,119
+2015-2016,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",15 ,Altre tipologie non comprese nelle precedenti voci,8,0,0,0
+2015-2016,05817,Roma - Link Campus University,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05817,Roma - Link Campus University,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05817,Roma - Link Campus University,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,05817,Roma - Link Campus University,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05817,Roma - Link Campus University,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",968,0,0,
+2015-2016,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",314,0,0,
+2015-2016,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",90,0,0,
+2015-2016,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,15 ,Altre tipologie non comprese nelle precedenti voci,2,106,0,0
+2015-2016,06201,Benevento - Università degli studi del Sannio,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",347,0,0,
+2015-2016,06201,Benevento - Università degli studi del Sannio,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",8,0,0,
+2015-2016,06201,Benevento - Università degli studi del Sannio,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",56,0,0,
+2015-2016,06201,Benevento - Università degli studi del Sannio,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06201,Benevento - Università degli studi del Sannio,15 ,Altre tipologie non comprese nelle precedenti voci,11,121,0,0
+2015-2016,06202,"Benevento - Università telematica ""Giustino Fortunato""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,06202,"Benevento - Università telematica ""Giustino Fortunato""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,06202,"Benevento - Università telematica ""Giustino Fortunato""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,06202,"Benevento - Università telematica ""Giustino Fortunato""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06202,"Benevento - Università telematica ""Giustino Fortunato""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,06301,"Napoli - Università degli studi ""Federico II""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",3316,0,0,
+2015-2016,06301,"Napoli - Università degli studi ""Federico II""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",-4,0,0,
+2015-2016,06301,"Napoli - Università degli studi ""Federico II""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",619,0,0,
+2015-2016,06301,"Napoli - Università degli studi ""Federico II""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06301,"Napoli - Università degli studi ""Federico II""",15 ,Altre tipologie non comprese nelle precedenti voci,541,730,0,0
+2015-2016,06302,"Napoli - Università degli studi ""Parthenope""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",590,2,0,
+2015-2016,06302,"Napoli - Università degli studi ""Parthenope""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,06302,"Napoli - Università degli studi ""Parthenope""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",90,N,0,
+2015-2016,06302,"Napoli - Università degli studi ""Parthenope""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06302,"Napoli - Università degli studi ""Parthenope""",15 ,Altre tipologie non comprese nelle precedenti voci,16,179,0,0
+2015-2016,06303,"Napoli - Università degli studi ""L' Orientale""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1064,0,0,
+2015-2016,06303,"Napoli - Università degli studi ""L' Orientale""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,06303,"Napoli - Università degli studi ""L' Orientale""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",79,0,0,
+2015-2016,06303,"Napoli - Università degli studi ""L' Orientale""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06303,"Napoli - Università degli studi ""L' Orientale""",15 ,Altre tipologie non comprese nelle precedenti voci,0,103,0,0
+2015-2016,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",332,0,0,
+2015-2016,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",176,0,0,
+2015-2016,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",156,0,0,
+2015-2016,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,06306,Napoli - Seconda Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1716,0,0,
+2015-2016,06306,Napoli - Seconda Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,06306,Napoli - Seconda Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",156,0,0,
+2015-2016,06306,Napoli - Seconda Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06306,Napoli - Seconda Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,24,0,0,0
+2015-2016,06307,"Napoli - Università telematica ""Pegaso""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,-3,-3,
+2015-2016,06307,"Napoli - Università telematica ""Pegaso""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,-3,-3,
+2015-2016,06307,"Napoli - Università telematica ""Pegaso""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,-3,-3,
+2015-2016,06307,"Napoli - Università telematica ""Pegaso""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,-3,-3,
+2015-2016,06307,"Napoli - Università telematica ""Pegaso""",15 ,Altre tipologie non comprese nelle precedenti voci,0,-3,-3,-3
+2015-2016,06501,Salerno - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1240,12,0,
+2015-2016,06501,Salerno - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",1708,0,0,
+2015-2016,06501,Salerno - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",288,0,7,
+2015-2016,06501,Salerno - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06501,Salerno - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,172,300,0,0
+2015-2016,06601,L'Aquila - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",996,0,0,
+2015-2016,06601,L'Aquila - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,06601,L'Aquila - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",124,N,0,
+2015-2016,06601,L'Aquila - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06601,L'Aquila - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,150,0,0
+2015-2016,06701,Teramo - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",276,0,12,
+2015-2016,06701,Teramo - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",135,0,0,
+2015-2016,06701,Teramo - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",75,0,N,
+2015-2016,06701,Teramo - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06701,Teramo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,99,0,0
+2015-2016,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",2176,1,0,
+2015-2016,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",219,N,0,
+2015-2016,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",48,0,0,
+2015-2016,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,15 ,Altre tipologie non comprese nelle precedenti voci,114,0,0,0
+2015-2016,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",6,0,0,
+2015-2016,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,07001,Campobasso - Università degli studi del Molise,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",431,0,3,
+2015-2016,07001,Campobasso - Università degli studi del Molise,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",222,0,0,
+2015-2016,07001,Campobasso - Università degli studi del Molise,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",77,N,0,
+2015-2016,07001,Campobasso - Università degli studi del Molise,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07001,Campobasso - Università degli studi del Molise,15 ,Altre tipologie non comprese nelle precedenti voci,8,0,0,0
+2015-2016,07101,Foggia - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1185,0,8,
+2015-2016,07101,Foggia - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,07101,Foggia - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",93,0,0,
+2015-2016,07101,Foggia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07101,Foggia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,128,55,0,0
+2015-2016,07201,Bari - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",3126,1,29,
+2015-2016,07201,Bari - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",1982,0,0,
+2015-2016,07201,Bari - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",513,N,5,
+2015-2016,07201,Bari - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07201,Bari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,803,17,0,11
+2015-2016,07202,Bari - Politecnico,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",842,0,0,
+2015-2016,07202,Bari - Politecnico,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,2,0,
+2015-2016,07202,Bari - Politecnico,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",78,0,0,
+2015-2016,07202,Bari - Politecnico,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07202,Bari - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,0,76,0,0
+2015-2016,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",28,0,0,
+2015-2016,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",27,0,2,
+2015-2016,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,N,
+2015-2016,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",15 ,Altre tipologie non comprese nelle precedenti voci,0,13,0,80
+2015-2016,07501,Lecce - Università del Salento,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1516,0,21,
+2015-2016,07501,Lecce - Università del Salento,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",624,2,0,
+2015-2016,07501,Lecce - Università del Salento,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",259,0,4,
+2015-2016,07501,Lecce - Università del Salento,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07501,Lecce - Università del Salento,15 ,Altre tipologie non comprese nelle precedenti voci,294,13,0,6
+2015-2016,07601,Potenza - Università degli studi della Basilicata,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",872,0,0,
+2015-2016,07601,Potenza - Università degli studi della Basilicata,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,07601,Potenza - Università degli studi della Basilicata,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",65,N,0,
+2015-2016,07601,Potenza - Università degli studi della Basilicata,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",13,0,0,
+2015-2016,07601,Potenza - Università degli studi della Basilicata,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,07801,Arcavacata di Rende - Università della Calabria,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",2350,3,0,
+2015-2016,07801,Arcavacata di Rende - Università della Calabria,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",1793,2,0,
+2015-2016,07801,Arcavacata di Rende - Università della Calabria,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",17,0,0,
+2015-2016,07801,Arcavacata di Rende - Università della Calabria,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07801,Arcavacata di Rende - Università della Calabria,15 ,Altre tipologie non comprese nelle precedenti voci,206,0,5,17
+2015-2016,07901,"Catanzaro - Università degli studi ""Magna Grecia""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",974,0,12,
+2015-2016,07901,"Catanzaro - Università degli studi ""Magna Grecia""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",642,0,7,
+2015-2016,07901,"Catanzaro - Università degli studi ""Magna Grecia""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",13,0,N,
+2015-2016,07901,"Catanzaro - Università degli studi ""Magna Grecia""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07901,"Catanzaro - Università degli studi ""Magna Grecia""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,08001,Reggio Calabria - Università degli studi Mediterranea,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",397,0,13,
+2015-2016,08001,Reggio Calabria - Università degli studi Mediterranea,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",1,0,0,
+2015-2016,08001,Reggio Calabria - Università degli studi Mediterranea,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",45,0,0,
+2015-2016,08001,Reggio Calabria - Università degli studi Mediterranea,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,08001,Reggio Calabria - Università degli studi Mediterranea,15 ,Altre tipologie non comprese nelle precedenti voci,14,80,4,3
+2015-2016,08003,Reggio Calabria - Università per Stranieri,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",20,0,0,
+2015-2016,08003,Reggio Calabria - Università per Stranieri,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",33,0,0,
+2015-2016,08003,Reggio Calabria - Università per Stranieri,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",12,0,0,
+2015-2016,08003,Reggio Calabria - Università per Stranieri,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,08003,Reggio Calabria - Università per Stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,46,0,0,0
+2015-2016,08201,Palermo - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1168,0,0,
+2015-2016,08201,Palermo - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",783,0,0,
+2015-2016,08201,Palermo - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",389,0,0,
+2015-2016,08201,Palermo - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,08201,Palermo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,106,306,0,25
+2015-2016,08301,Messina - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,08301,Messina - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,08301,Messina - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",223,0,3,
+2015-2016,08301,Messina - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,08301,Messina - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,44,0,0,0
+2015-2016,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",15 ,Altre tipologie non comprese nelle precedenti voci,0,18,0,0
+2015-2016,08701,Catania - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",3134,0,22,
+2015-2016,08701,Catania - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",706,0,4,
+2015-2016,08701,Catania - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",415,7,3,
+2015-2016,08701,Catania - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,08701,Catania - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,412,0,0,13
+2015-2016,09001,Sassari - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",1533,1,15,
+2015-2016,09001,Sassari - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",1,0,0,
+2015-2016,09001,Sassari - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",294,0,N,
+2015-2016,09001,Sassari - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,09001,Sassari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,1,0,0
+2015-2016,09201,Cagliari - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore (d.lgs. 68/12 art. 9, c. 2)",3638,3,13,
+2015-2016,09201,Cagliari - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2015-2016,09201,Cagliari - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",431,0,0,
+2015-2016,09201,Cagliari - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,09201,Cagliari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,342,287,0,0

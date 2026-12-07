@@ -1,0 +1,481 @@
+ANNO_ACCADEMICO,COD_Ateneo,Nome,COD_ESONERI,TIPO_ESONERI,ESONERO_TOTALE_LAUREA,ESONERO_TOTALE_DOTTORATO,ESONERO_TOTALE_SPECIALIZZAZIONE,ESONERO_TOTALE_MASTER
+2013-2014,00101,Torino - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",2154,8,13,0
+2013-2014,00101,Torino - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",2116,2,3,0
+2013-2014,00101,Torino - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",495,3,6,0
+2013-2014,00101,Torino - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,2
+2013-2014,00101,Torino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,240,97,0,0
+2013-2014,00102,Torino - Politecnico,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1863,4,8,0
+2013-2014,00102,Torino - Politecnico,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",1546,3,0,0
+2013-2014,00102,Torino - Politecnico,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",66,N,0,0
+2013-2014,00102,Torino - Politecnico,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,00102,Torino - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,1698,393,1,18
+2013-2014,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",582,2,0,0
+2013-2014,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,3,0,0
+2013-2014,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",89,0,0,0
+2013-2014,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",43,1,0,0
+2013-2014,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,00401,Bra (CN) - Università di Scienze Gastronomiche,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,00401,Bra (CN) - Università di Scienze Gastronomiche,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,00401,Bra (CN) - Università di Scienze Gastronomiche,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,00401,Bra (CN) - Università di Scienze Gastronomiche,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,00401,Bra (CN) - Università di Scienze Gastronomiche,15 ,Altre tipologie non comprese nelle precedenti voci,32,0,0,3
+2013-2014,00701,Aosta - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",134,0,0,0
+2013-2014,00701,Aosta - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,00701,Aosta - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",19,0,0,0
+2013-2014,00701,Aosta - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,00701,Aosta - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,15,0,0,0
+2013-2014,01001,Genova - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1656,22,11,0
+2013-2014,01001,Genova - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",1062,0,0,0
+2013-2014,01001,Genova - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",323,0,4,0
+2013-2014,01001,Genova - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01001,Genova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,46,681,0,0
+2013-2014,01201,"Castellanza - Università ""Carlo Cattaneo""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",55,0,0,0
+2013-2014,01201,"Castellanza - Università ""Carlo Cattaneo""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",8,0,0,0
+2013-2014,01201,"Castellanza - Università ""Carlo Cattaneo""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",5,0,0,0
+2013-2014,01201,"Castellanza - Università ""Carlo Cattaneo""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01201,"Castellanza - Università ""Carlo Cattaneo""",15 ,Altre tipologie non comprese nelle precedenti voci,0,12,0,1
+2013-2014,01202,Varese - Università dell' Insubria,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",127,1,0,0
+2013-2014,01202,Varese - Università dell' Insubria,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,01202,Varese - Università dell' Insubria,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",83,0,0,0
+2013-2014,01202,Varese - Università dell' Insubria,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01202,Varese - Università dell' Insubria,15 ,Altre tipologie non comprese nelle precedenti voci,31,139,0,0
+2013-2014,01301,"Novedrate (CO) - Università telematica ""e-Campus""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,01301,"Novedrate (CO) - Università telematica ""e-Campus""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,01301,"Novedrate (CO) - Università telematica ""e-Campus""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",168,0,0,N
+2013-2014,01301,"Novedrate (CO) - Università telematica ""e-Campus""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01301,"Novedrate (CO) - Università telematica ""e-Campus""",15 ,Altre tipologie non comprese nelle precedenti voci,4,0,0,0
+2013-2014,01501,Milano - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",110,1,2,0
+2013-2014,01501,Milano - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",1816,3,15,0
+2013-2014,01501,Milano - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",394,0,N,0
+2013-2014,01501,Milano - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01501,Milano - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,428,855,0,0
+2013-2014,01502,Milano - Politecnico,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",2627,48,0,0
+2013-2014,01502,Milano - Politecnico,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",2,0,0,0
+2013-2014,01502,Milano - Politecnico,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",3,0,0,0
+2013-2014,01502,Milano - Politecnico,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",113,0,0,0
+2013-2014,01502,Milano - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,34,724,0,4
+2013-2014,01503,"Milano - Università commerciale ""Luigi Bocconi""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",856,1,0,0
+2013-2014,01503,"Milano - Università commerciale ""Luigi Bocconi""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",229,0,0,0
+2013-2014,01503,"Milano - Università commerciale ""Luigi Bocconi""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",32,0,0,0
+2013-2014,01503,"Milano - Università commerciale ""Luigi Bocconi""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01503,"Milano - Università commerciale ""Luigi Bocconi""",15 ,Altre tipologie non comprese nelle precedenti voci,204,105,0,6
+2013-2014,01504,"Milano - Università Cattolica del ""Sacro Cuore""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",2707,0,25,0
+2013-2014,01504,"Milano - Università Cattolica del ""Sacro Cuore""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",249,0,3,0
+2013-2014,01504,"Milano - Università Cattolica del ""Sacro Cuore""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",301,0,6,0
+2013-2014,01504,"Milano - Università Cattolica del ""Sacro Cuore""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01504,"Milano - Università Cattolica del ""Sacro Cuore""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",153,0,0,0
+2013-2014,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",17,0,0,0
+2013-2014,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",20,0,0,0
+2013-2014,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),15 ,Altre tipologie non comprese nelle precedenti voci,1,0,0,0
+2013-2014,01508,Milano - Università Vita-Salute San Raffaele,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",62,1,0,0
+2013-2014,01508,Milano - Università Vita-Salute San Raffaele,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",12,0,0,0
+2013-2014,01508,Milano - Università Vita-Salute San Raffaele,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",4,0,0,0
+2013-2014,01508,Milano - Università Vita-Salute San Raffaele,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01508,Milano - Università Vita-Salute San Raffaele,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,01509,Milano-Bicocca - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1186,0,1,0
+2013-2014,01509,Milano-Bicocca - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,01509,Milano-Bicocca - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",172,0,0,0
+2013-2014,01509,Milano-Bicocca - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01509,Milano-Bicocca - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,9,407,0,1
+2013-2014,01601,Bergamo - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",973,0,0,0
+2013-2014,01601,Bergamo - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,01601,Bergamo - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",104,0,0,0
+2013-2014,01601,Bergamo - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",3,0,0,0
+2013-2014,01601,Bergamo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,68,0,0,0
+2013-2014,01701,Brescia - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1110,2,6,0
+2013-2014,01701,Brescia - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,01701,Brescia - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",48,0,0,0
+2013-2014,01701,Brescia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01701,Brescia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,01801,Pavia - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1618,7,3,0
+2013-2014,01801,Pavia - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",83,0,2,0
+2013-2014,01801,Pavia - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",135,0,0,0
+2013-2014,01801,Pavia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01801,Pavia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,73,23,0,0
+2013-2014,01802,Pavia - Istituto universitario di studi superiori,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,01802,Pavia - Istituto universitario di studi superiori,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,01802,Pavia - Istituto universitario di studi superiori,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,01802,Pavia - Istituto universitario di studi superiori,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,01802,Pavia - Istituto universitario di studi superiori,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,23
+2013-2014,02101,Bolzano - Libera Università,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",652,0,0,0
+2013-2014,02101,Bolzano - Libera Università,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,02101,Bolzano - Libera Università,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",12,0,0,0
+2013-2014,02101,Bolzano - Libera Università,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",242,0,0,0
+2013-2014,02101,Bolzano - Libera Università,15 ,Altre tipologie non comprese nelle precedenti voci,6,0,0,2
+2013-2014,02201,Trento - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",2804,0,14,0
+2013-2014,02201,Trento - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,02201,Trento - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",99,0,N,0
+2013-2014,02201,Trento - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,02201,Trento - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,135,0,0,21
+2013-2014,02301,Verona - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",2224,344,0,0
+2013-2014,02301,Verona - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,02301,Verona - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",112,N,0,0
+2013-2014,02301,Verona - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,02301,Verona - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,42,0,0,0
+2013-2014,02701,"Venezia - Università degli studi ""Cà Foscari""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1931,16,0,0
+2013-2014,02701,"Venezia - Università degli studi ""Cà Foscari""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",432,0,0,0
+2013-2014,02701,"Venezia - Università degli studi ""Cà Foscari""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",102,0,0,0
+2013-2014,02701,"Venezia - Università degli studi ""Cà Foscari""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,02701,"Venezia - Università degli studi ""Cà Foscari""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,02702,Venezia - Università IUAV,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",364,11,0,0
+2013-2014,02702,Venezia - Università IUAV,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",164,0,0,0
+2013-2014,02702,Venezia - Università IUAV,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",24,N,0,0
+2013-2014,02702,Venezia - Università IUAV,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,02702,Venezia - Università IUAV,15 ,Altre tipologie non comprese nelle precedenti voci,0,72,0,0
+2013-2014,02801,Padova - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",5997,19,0,0
+2013-2014,02801,Padova - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,02801,Padova - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",384,N,0,0
+2013-2014,02801,Padova - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,02801,Padova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,56,0,5,0
+2013-2014,03001,Udine - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1834,0,1,0
+2013-2014,03001,Udine - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,03001,Udine - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",76,0,0,0
+2013-2014,03001,Udine - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,03001,Udine - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,03201,Trieste - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1812,2,4,1
+2013-2014,03201,Trieste - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,03201,Trieste - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",146,0,0,0
+2013-2014,03201,Trieste - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,03201,Trieste - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,16,1,0,0
+2013-2014,03202,Trieste - Scuola internazionale superiore di studi avanzati,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,03202,Trieste - Scuola internazionale superiore di studi avanzati,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,03202,Trieste - Scuola internazionale superiore di studi avanzati,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,03202,Trieste - Scuola internazionale superiore di studi avanzati,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,03202,Trieste - Scuola internazionale superiore di studi avanzati,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,03401,Parma - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",2067,0,9,0
+2013-2014,03401,Parma - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,03401,Parma - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",188,0,0,0
+2013-2014,03401,Parma - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,03401,Parma - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,12,2,0,0
+2013-2014,03601,Modena e Reggio Emilia - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",2050,0,8,0
+2013-2014,03601,Modena e Reggio Emilia - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",145,0,0,0
+2013-2014,03601,Modena e Reggio Emilia - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",94,0,N,0
+2013-2014,03601,Modena e Reggio Emilia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,03601,Modena e Reggio Emilia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,103,233,0,1
+2013-2014,03701,Bologna - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",9924,0,50,0
+2013-2014,03701,Bologna - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,03701,Bologna - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",499,0,3,0
+2013-2014,03701,Bologna - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,03701,Bologna - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,672,0,0,18
+2013-2014,03801,Ferrara - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1328,0,0,0
+2013-2014,03801,Ferrara - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,03801,Ferrara - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",83,0,0,0
+2013-2014,03801,Ferrara - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,03801,Ferrara - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,120,0,0,0
+2013-2014,04101,"Urbino - Università degli studi ""Carlo Bo""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1584,5,0,0
+2013-2014,04101,"Urbino - Università degli studi ""Carlo Bo""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04101,"Urbino - Università degli studi ""Carlo Bo""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",131,0,N,N
+2013-2014,04101,"Urbino - Università degli studi ""Carlo Bo""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,04101,"Urbino - Università degli studi ""Carlo Bo""",15 ,Altre tipologie non comprese nelle precedenti voci,49,0,0,0
+2013-2014,04201,Ancona - Università Politecnica delle Marche,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1262,5,0,0
+2013-2014,04201,Ancona - Università Politecnica delle Marche,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04201,Ancona - Università Politecnica delle Marche,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",79,N,N,N
+2013-2014,04201,Ancona - Università Politecnica delle Marche,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",61,0,0,0
+2013-2014,04201,Ancona - Università Politecnica delle Marche,15 ,Altre tipologie non comprese nelle precedenti voci,207,304,0,0
+2013-2014,04301,Macerata - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",851,3,0,0
+2013-2014,04301,Macerata - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04301,Macerata - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",95,0,0,N
+2013-2014,04301,Macerata - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,04301,Macerata - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,92,96,0,1
+2013-2014,04302,Camerino - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",749,0,8,0
+2013-2014,04302,Camerino - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04302,Camerino - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",92,0,0,0
+2013-2014,04302,Camerino - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,04302,Camerino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,245,0,0,0
+2013-2014,04601,Lucca - Scuola IMT Alti Studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04601,Lucca - Scuola IMT Alti Studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04601,Lucca - Scuola IMT Alti Studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04601,Lucca - Scuola IMT Alti Studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,04601,Lucca - Scuola IMT Alti Studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,04801,Firenze - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",3412,19,26,0
+2013-2014,04801,Firenze - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04801,Firenze - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",329,N,3,0
+2013-2014,04801,Firenze - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",826,0,0,0
+2013-2014,04801,Firenze - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,100,715,0,15
+2013-2014,04803,Firenze - Istituto Italiano di Scienze Umane,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04803,Firenze - Istituto Italiano di Scienze Umane,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04803,Firenze - Istituto Italiano di Scienze Umane,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04803,Firenze - Istituto Italiano di Scienze Umane,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,04803,Firenze - Istituto Italiano di Scienze Umane,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,04804,"Firenze - Università telematica ""Italian University line""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04804,"Firenze - Università telematica ""Italian University line""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04804,"Firenze - Università telematica ""Italian University line""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,04804,"Firenze - Università telematica ""Italian University line""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,04804,"Firenze - Università telematica ""Italian University line""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,05001,Pisa - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",4481,26,41,0
+2013-2014,05001,Pisa - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05001,Pisa - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",622,N,4,N
+2013-2014,05001,Pisa - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05001,Pisa - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,405,23,102
+2013-2014,05002,Pisa - Scuola normale superiore,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05002,Pisa - Scuola normale superiore,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05002,Pisa - Scuola normale superiore,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05002,Pisa - Scuola normale superiore,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05002,Pisa - Scuola normale superiore,15 ,Altre tipologie non comprese nelle precedenti voci,278,218,0,0
+2013-2014,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,28
+2013-2014,05201,Siena - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",2127,5,10,0
+2013-2014,05201,Siena - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05201,Siena - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",141,N,N,4
+2013-2014,05201,Siena - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05201,Siena - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,9,0,0,0
+2013-2014,05202,Siena - Università per stranieri,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",295,0,0,0
+2013-2014,05202,Siena - Università per stranieri,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05202,Siena - Università per stranieri,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",9,0,0,0
+2013-2014,05202,Siena - Università per stranieri,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05202,Siena - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,5,10,3,0
+2013-2014,05401,Perugia - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",2366,0,23,0
+2013-2014,05401,Perugia - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05401,Perugia - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",225,0,3,0
+2013-2014,05401,Perugia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05401,Perugia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,26,0,0,0
+2013-2014,05403,Perugia - Università per stranieri,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",273,1,0,0
+2013-2014,05403,Perugia - Università per stranieri,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05403,Perugia - Università per stranieri,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",12,0,0,0
+2013-2014,05403,Perugia - Università per stranieri,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05403,Perugia - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,15,14,0,0
+2013-2014,05601,Viterbo - Università della Tuscia,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",324,2,0,0
+2013-2014,05601,Viterbo - Università della Tuscia,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",176,3,0,0
+2013-2014,05601,Viterbo - Università della Tuscia,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",95,N,0,0
+2013-2014,05601,Viterbo - Università della Tuscia,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05601,Viterbo - Università della Tuscia,15 ,Altre tipologie non comprese nelle precedenti voci,257,215,0,0
+2013-2014,05801,"Roma - Università degli studi ""La Sapienza""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",7660,0,83,3
+2013-2014,05801,"Roma - Università degli studi ""La Sapienza""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05801,"Roma - Università degli studi ""La Sapienza""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",1038,8,11,N
+2013-2014,05801,"Roma - Università degli studi ""La Sapienza""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",1613,0,0,0
+2013-2014,05801,"Roma - Università degli studi ""La Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,1558,2709,0,0
+2013-2014,05802,"Roma - Università degli studi di ""Tor Vergata""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1832,37,11,0
+2013-2014,05802,"Roma - Università degli studi di ""Tor Vergata""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05802,"Roma - Università degli studi di ""Tor Vergata""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",272,0,0,0
+2013-2014,05802,"Roma - Università degli studi di ""Tor Vergata""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05802,"Roma - Università degli studi di ""Tor Vergata""",15 ,Altre tipologie non comprese nelle precedenti voci,22,0,0,0
+2013-2014,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",246,0,2,0
+2013-2014,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",83,1,0,0
+2013-2014,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",8,0,0,0
+2013-2014,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),15 ,Altre tipologie non comprese nelle precedenti voci,0,20,0,0
+2013-2014,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",381,1,24,0
+2013-2014,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",16,0,0,0
+2013-2014,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),15 ,Altre tipologie non comprese nelle precedenti voci,23,0,2,11
+2013-2014,05806,"Roma - Università degli studi del ""Foro Italico""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",140,0,0,0
+2013-2014,05806,"Roma - Università degli studi del ""Foro Italico""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",13,0,0,0
+2013-2014,05806,"Roma - Università degli studi del ""Foro Italico""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",27,0,0,0
+2013-2014,05806,"Roma - Università degli studi del ""Foro Italico""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05806,"Roma - Università degli studi del ""Foro Italico""",15 ,Altre tipologie non comprese nelle precedenti voci,0,4,0,0
+2013-2014,05807,Roma - III Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1819,0,7,0
+2013-2014,05807,Roma - III Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05807,Roma - III Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",370,N,4,37
+2013-2014,05807,Roma - III Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",192,0,0,0
+2013-2014,05807,Roma - III Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,213,0,0,25
+2013-2014,05808,"Roma - Università ""Campus Bio-Medico""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",55,0,0,0
+2013-2014,05808,"Roma - Università ""Campus Bio-Medico""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05808,"Roma - Università ""Campus Bio-Medico""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",8,0,0,0
+2013-2014,05808,"Roma - Università ""Campus Bio-Medico""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05808,"Roma - Università ""Campus Bio-Medico""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,05809,Roma - Università degli Studi Internazionali – UNINT,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",51,0,0,62
+2013-2014,05809,Roma - Università degli Studi Internazionali – UNINT,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",24,0,0,0
+2013-2014,05809,Roma - Università degli Studi Internazionali – UNINT,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",5,0,0,0
+2013-2014,05809,Roma - Università degli Studi Internazionali – UNINT,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05809,Roma - Università degli Studi Internazionali – UNINT,15 ,Altre tipologie non comprese nelle precedenti voci,13,0,0,9
+2013-2014,05810,"Roma - Università telematica ""Guglielmo Marconi""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05810,"Roma - Università telematica ""Guglielmo Marconi""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05810,"Roma - Università telematica ""Guglielmo Marconi""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05810,"Roma - Università telematica ""Guglielmo Marconi""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05810,"Roma - Università telematica ""Guglielmo Marconi""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,05811,"Roma - Università telematica ""Unitelma Sapienza""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05811,"Roma - Università telematica ""Unitelma Sapienza""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05811,"Roma - Università telematica ""Unitelma Sapienza""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",N,0,0,0
+2013-2014,05811,"Roma - Università telematica ""Unitelma Sapienza""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05811,"Roma - Università telematica ""Unitelma Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,73,0,0,363
+2013-2014,05812,Roma - Università Europea,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",3,0,0,0
+2013-2014,05812,Roma - Università Europea,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05812,Roma - Università Europea,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",5,0,N,0
+2013-2014,05812,Roma - Università Europea,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05812,Roma - Università Europea,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",279,0,0,0
+2013-2014,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,05814,Roma - Universitas Mercatorum,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1,0,0,0
+2013-2014,05814,Roma - Universitas Mercatorum,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05814,Roma - Universitas Mercatorum,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05814,Roma - Universitas Mercatorum,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05814,Roma - Universitas Mercatorum,15 ,Altre tipologie non comprese nelle precedenti voci,8,0,0,0
+2013-2014,05815,Roma - Università telematica Niccolò Cusano (già UNISU),01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05815,Roma - Università telematica Niccolò Cusano (già UNISU),02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05815,Roma - Università telematica Niccolò Cusano (già UNISU),03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05815,Roma - Università telematica Niccolò Cusano (già UNISU),10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05815,Roma - Università telematica Niccolò Cusano (già UNISU),15 ,Altre tipologie non comprese nelle precedenti voci,524,0,0,0
+2013-2014,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",15 ,Altre tipologie non comprese nelle precedenti voci,3,0,0,0
+2013-2014,05817,Roma - Link Campus University,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05817,Roma - Link Campus University,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05817,Roma - Link Campus University,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,05817,Roma - Link Campus University,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,05817,Roma - Link Campus University,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,06001,Cassino - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1030,3,0,0
+2013-2014,06001,Cassino - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",541,0,0,0
+2013-2014,06001,Cassino - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",89,0,0,0
+2013-2014,06001,Cassino - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,06001,Cassino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,91,0,0
+2013-2014,06201,Benevento - Università degli studi del Sannio,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",297,0,0,0
+2013-2014,06201,Benevento - Università degli studi del Sannio,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",184,0,0,0
+2013-2014,06201,Benevento - Università degli studi del Sannio,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",55,0,0,0
+2013-2014,06201,Benevento - Università degli studi del Sannio,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",4,0,0,0
+2013-2014,06201,Benevento - Università degli studi del Sannio,15 ,Altre tipologie non comprese nelle precedenti voci,15,21,0,0
+2013-2014,06202,"Benevento - Università telematica ""Giustino Fortunato""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1,0,0,0
+2013-2014,06202,"Benevento - Università telematica ""Giustino Fortunato""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,06202,"Benevento - Università telematica ""Giustino Fortunato""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,06202,"Benevento - Università telematica ""Giustino Fortunato""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,06202,"Benevento - Università telematica ""Giustino Fortunato""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,06301,"Napoli - Università degli studi ""Federico II""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",3417,0,0,0
+2013-2014,06301,"Napoli - Università degli studi ""Federico II""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,06301,"Napoli - Università degli studi ""Federico II""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",586,N,0,0
+2013-2014,06301,"Napoli - Università degli studi ""Federico II""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",765,0,0,0
+2013-2014,06301,"Napoli - Università degli studi ""Federico II""",15 ,Altre tipologie non comprese nelle precedenti voci,0,890,0,0
+2013-2014,06302,"Napoli - Università degli studi ""Parthenope""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",775,1,0,0
+2013-2014,06302,"Napoli - Università degli studi ""Parthenope""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,06302,"Napoli - Università degli studi ""Parthenope""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",81,N,0,0
+2013-2014,06302,"Napoli - Università degli studi ""Parthenope""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,06302,"Napoli - Università degli studi ""Parthenope""",15 ,Altre tipologie non comprese nelle precedenti voci,10,0,0,5
+2013-2014,06303,"Napoli - Università degli studi ""L' Orientale""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1229,0,0,0
+2013-2014,06303,"Napoli - Università degli studi ""L' Orientale""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,7,0,0
+2013-2014,06303,"Napoli - Università degli studi ""L' Orientale""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",67,N,0,0
+2013-2014,06303,"Napoli - Università degli studi ""L' Orientale""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,06303,"Napoli - Università degli studi ""L' Orientale""",15 ,Altre tipologie non comprese nelle precedenti voci,0,92,0,0
+2013-2014,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",438,0,2,0
+2013-2014,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",208,0,0,0
+2013-2014,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",140,0,0,0
+2013-2014,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",15 ,Altre tipologie non comprese nelle precedenti voci,34,0,0,0
+2013-2014,06306,Napoli - Seconda Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1295,0,0,0
+2013-2014,06306,Napoli - Seconda Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",842,0,0,0
+2013-2014,06306,Napoli - Seconda Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",227,3,0,0
+2013-2014,06306,Napoli - Seconda Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,06306,Napoli - Seconda Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,06307,"Napoli - Università telematica ""Pegaso""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",-3,-3,-3,-3
+2013-2014,06307,"Napoli - Università telematica ""Pegaso""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",-3,-3,-3,-3
+2013-2014,06307,"Napoli - Università telematica ""Pegaso""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",-3,-3,-3,-3
+2013-2014,06307,"Napoli - Università telematica ""Pegaso""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",-3,-3,-3,-3
+2013-2014,06307,"Napoli - Università telematica ""Pegaso""",15 ,Altre tipologie non comprese nelle precedenti voci,-3,-3,-3,-3
+2013-2014,06501,Salerno - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",909,9,0,0
+2013-2014,06501,Salerno - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",2079,0,0,0
+2013-2014,06501,Salerno - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",225,4,7,5
+2013-2014,06501,Salerno - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,06501,Salerno - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,17,289,0,34
+2013-2014,06601,L'Aquila - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",26,0,0,0
+2013-2014,06601,L'Aquila - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,06601,L'Aquila - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",62,N,0,0
+2013-2014,06601,L'Aquila - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,06601,L'Aquila - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,158,0,0
+2013-2014,06701,Teramo - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",527,0,15,0
+2013-2014,06701,Teramo - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",24,0,1,0
+2013-2014,06701,Teramo - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",79,0,0,0
+2013-2014,06701,Teramo - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,06701,Teramo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",2008,6,0,0
+2013-2014,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",1028,3,0,0
+2013-2014,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",201,0,0,0
+2013-2014,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",14,0,0,0
+2013-2014,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,07001,Campobasso - Università degli studi del Molise,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",510,4,7,9
+2013-2014,07001,Campobasso - Università degli studi del Molise,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",271,0,0,0
+2013-2014,07001,Campobasso - Università degli studi del Molise,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",75,N,0,0
+2013-2014,07001,Campobasso - Università degli studi del Molise,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,07001,Campobasso - Università degli studi del Molise,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,07101,Foggia - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1572,0,0,15
+2013-2014,07101,Foggia - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,9,0
+2013-2014,07101,Foggia - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",31,0,0,N
+2013-2014,07101,Foggia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,07101,Foggia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,108,0,0,0
+2013-2014,07201,Bari - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",3201,2,32,0
+2013-2014,07201,Bari - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",4021,0,16,0
+2013-2014,07201,Bari - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",610,N,18,9
+2013-2014,07201,Bari - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",77,0,0,0
+2013-2014,07201,Bari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2,35,0,0
+2013-2014,07202,Bari - Politecnico,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1205,0,0,0
+2013-2014,07202,Bari - Politecnico,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,3,0,0
+2013-2014,07202,Bari - Politecnico,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",58,0,0,0
+2013-2014,07202,Bari - Politecnico,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,07202,Bari - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,0,97,0,0
+2013-2014,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",12,0,2,0
+2013-2014,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",11,0,10,0
+2013-2014,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",10,0,0,0
+2013-2014,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",18,0,0,0
+2013-2014,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",15 ,Altre tipologie non comprese nelle precedenti voci,0,18,0,0
+2013-2014,07501,Lecce - Università del Salento,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",989,7,22,0
+2013-2014,07501,Lecce - Università del Salento,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",1065,0,1,0
+2013-2014,07501,Lecce - Università del Salento,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",75,N,4,0
+2013-2014,07501,Lecce - Università del Salento,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,07501,Lecce - Università del Salento,15 ,Altre tipologie non comprese nelle precedenti voci,334,43,0,1
+2013-2014,07601,Potenza - Università degli studi della Basilicata,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",855,0,0,0
+2013-2014,07601,Potenza - Università degli studi della Basilicata,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,07601,Potenza - Università degli studi della Basilicata,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",65,N,0,0
+2013-2014,07601,Potenza - Università degli studi della Basilicata,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,07601,Potenza - Università degli studi della Basilicata,15 ,Altre tipologie non comprese nelle precedenti voci,11,23,0,0
+2013-2014,07801,Arcavacata di Rende - Università della Calabria,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",2206,4,0,0
+2013-2014,07801,Arcavacata di Rende - Università della Calabria,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",3669,17,0,0
+2013-2014,07801,Arcavacata di Rende - Università della Calabria,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",N,0,0,0
+2013-2014,07801,Arcavacata di Rende - Università della Calabria,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",161,0,0,0
+2013-2014,07801,Arcavacata di Rende - Università della Calabria,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,07901,"Catanzaro - Università degli studi ""Magna Grecia""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",335,0,0,0
+2013-2014,07901,"Catanzaro - Università degli studi ""Magna Grecia""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,21,0
+2013-2014,07901,"Catanzaro - Università degli studi ""Magna Grecia""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",68,0,N,0
+2013-2014,07901,"Catanzaro - Università degli studi ""Magna Grecia""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,07901,"Catanzaro - Università degli studi ""Magna Grecia""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,08001,Reggio Calabria - Università degli studi Mediterranea,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",308,0,17,0
+2013-2014,08001,Reggio Calabria - Università degli studi Mediterranea,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,08001,Reggio Calabria - Università degli studi Mediterranea,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",52,0,0,0
+2013-2014,08001,Reggio Calabria - Università degli studi Mediterranea,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,08001,Reggio Calabria - Università degli studi Mediterranea,15 ,Altre tipologie non comprese nelle precedenti voci,0,2,0,0
+2013-2014,08003,Reggio Calabria - Università per Stranieri,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",15,0,0,0
+2013-2014,08003,Reggio Calabria - Università per Stranieri,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",27,0,0,0
+2013-2014,08003,Reggio Calabria - Università per Stranieri,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",16,0,0,0
+2013-2014,08003,Reggio Calabria - Università per Stranieri,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,08003,Reggio Calabria - Università per Stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2013-2014,08201,Palermo - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",6715,2,18,0
+2013-2014,08201,Palermo - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,08201,Palermo - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",372,N,6,0
+2013-2014,08201,Palermo - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,08201,Palermo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,152,493,0,20
+2013-2014,08301,Messina - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",92,0,0,0
+2013-2014,08301,Messina - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,08301,Messina - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",261,0,4,0
+2013-2014,08301,Messina - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,08301,Messina - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,45,0,0,0
+2013-2014,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1,0,0,0
+2013-2014,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",0,0,0,0
+2013-2014,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",15 ,Altre tipologie non comprese nelle precedenti voci,98,16,0,12
+2013-2014,08701,Catania - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1809,0,36,0
+2013-2014,08701,Catania - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",4122,2,21,0
+2013-2014,08701,Catania - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",471,5,12,0
+2013-2014,08701,Catania - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",49,0,0,0
+2013-2014,08701,Catania - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,157,0,0,0
+2013-2014,09001,Sassari - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",1427,0,9,0
+2013-2014,09001,Sassari - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",580,0,0,0
+2013-2014,09001,Sassari - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",267,0,15,3
+2013-2014,09001,Sassari - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,09001,Sassari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,25,0,1,0
+2013-2014,09201,Cagliari - Università degli studi,01 ,"Beneficiari borse studio e prestiti d'onore - (DPCM 09/04/2001, art. 8, comma 1)",2233,9,11,0
+2013-2014,09201,Cagliari - Università degli studi,02 ,"Idonei non beneficiari borse di studio - (DPCM 09/04/2001, art. 8, comma 1)",2130,0,10,0
+2013-2014,09201,Cagliari - Università degli studi,03 ,"Studenti in situazione di handicap con invalidità oltre il 66% - (DPCM 09/04/2001, art. 8, comma 1)",389,0,N,N
+2013-2014,09201,Cagliari - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  - (DPCM 09/04/2001, art. 8, comma 7b e 7c)",0,0,0,0
+2013-2014,09201,Cagliari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,408,375,0,14

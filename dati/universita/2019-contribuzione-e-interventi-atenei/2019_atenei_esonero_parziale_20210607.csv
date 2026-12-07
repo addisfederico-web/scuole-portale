@@ -1,0 +1,295 @@
+ANNO_ACCADEMICO,COD_ATENEO,NOME_ATENEO,CODICE_ESONERO_PARZIALE,DESCRIZIONE_ESONERO_PARZIALE,ESONERO_PARZIALE_LAUREA,ESONERO_PARZIALE_DOTTORATO,ESONERO_PARZIALE_SPECIALIZZAZIONE,ESONERO_PARZIALE_MASTER
+2018-2019,00101,Torino - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",123,0,0,
+2018-2019,00101,Torino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,433,0,1,216
+2018-2019,00101,Torino - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,00102,Torino - Politecnico,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,00102,Torino - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,1605,0,0,0
+2018-2019,00102,Torino - Politecnico,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",17,0,0,
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",15 ,Altre tipologie non comprese nelle precedenti voci,65,0,0,12
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,00401,Bra (CN) - Università di Scienze Gastronomiche,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,00401,Bra (CN) - Università di Scienze Gastronomiche,15 ,Altre tipologie non comprese nelle precedenti voci,15,0,0,4
+2018-2019,00401,Bra (CN) - Università di Scienze Gastronomiche,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,00701,Aosta - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",N,0,0,
+2018-2019,00701,Aosta - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,21,0,0,0
+2018-2019,00701,Aosta - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01001,Genova - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",41,N,0,
+2018-2019,01001,Genova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2302,0,0,0
+2018-2019,01001,Genova - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01201,"Castellanza - Università ""Carlo Cattaneo""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,01201,"Castellanza - Università ""Carlo Cattaneo""",15 ,Altre tipologie non comprese nelle precedenti voci,2,0,0,5
+2018-2019,01201,"Castellanza - Università ""Carlo Cattaneo""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,N,0,0,0
+2018-2019,01202,Varese - Università dell' Insubria,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,01202,Varese - Università dell' Insubria,15 ,Altre tipologie non comprese nelle precedenti voci,135,0,0,0
+2018-2019,01202,Varese - Università dell' Insubria,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01301,"Novedrate (CO) - Università telematica ""e-Campus""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",230,0,0,
+2018-2019,01301,"Novedrate (CO) - Università telematica ""e-Campus""",15 ,Altre tipologie non comprese nelle precedenti voci,667,0,0,0
+2018-2019,01301,"Novedrate (CO) - Università telematica ""e-Campus""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01501,Milano - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",7,0,0,
+2018-2019,01501,Milano - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2919,0,0,0
+2018-2019,01501,Milano - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01502,Milano - Politecnico,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,01502,Milano - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,10300,0,0,0
+2018-2019,01502,Milano - Politecnico,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01503,"Milano - Università commerciale ""Luigi Bocconi""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,01503,"Milano - Università commerciale ""Luigi Bocconi""",15 ,Altre tipologie non comprese nelle precedenti voci,643,0,0,165
+2018-2019,01503,"Milano - Università commerciale ""Luigi Bocconi""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,4,0,0,0
+2018-2019,01504,"Milano - Università Cattolica del ""Sacro Cuore""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,01504,"Milano - Università Cattolica del ""Sacro Cuore""",15 ,Altre tipologie non comprese nelle precedenti voci,3280,0,0,0
+2018-2019,01504,"Milano - Università Cattolica del ""Sacro Cuore""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),15 ,Altre tipologie non comprese nelle precedenti voci,60,0,0,16
+2018-2019,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01508,Milano - Università Vita-Salute San Raffaele,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,01508,Milano - Università Vita-Salute San Raffaele,15 ,Altre tipologie non comprese nelle precedenti voci,3,0,0,0
+2018-2019,01508,Milano - Università Vita-Salute San Raffaele,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01509,Milano-Bicocca - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",4,0,0,
+2018-2019,01509,Milano-Bicocca - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,181,0,0,0
+2018-2019,01509,Milano-Bicocca - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01510,Rozzano (MI) Humanitas University,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,01510,Rozzano (MI) Humanitas University,15 ,Altre tipologie non comprese nelle precedenti voci,21,0,0,0
+2018-2019,01510,Rozzano (MI) Humanitas University,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01601,Bergamo - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,01601,Bergamo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,690,0,0,0
+2018-2019,01601,Bergamo - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,29,0,0,0
+2018-2019,01701,Brescia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,01701,Brescia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,285,0,0,0
+2018-2019,01701,Brescia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01801,Pavia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,01801,Pavia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,337,0,0,0
+2018-2019,01801,Pavia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01802,Pavia - Istituto universitario di studi superiori,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,01802,Pavia - Istituto universitario di studi superiori,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,2
+2018-2019,01802,Pavia - Istituto universitario di studi superiori,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,02101,Bolzano - Libera Università,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,02101,Bolzano - Libera Università,15 ,Altre tipologie non comprese nelle precedenti voci,27,0,0,0
+2018-2019,02101,Bolzano - Libera Università,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,02201,Trento - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,02201,Trento - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,307,0,0,1
+2018-2019,02201,Trento - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,02301,Verona - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",30,0,N,
+2018-2019,02301,Verona - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,119,0,0,11
+2018-2019,02301,Verona - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,51,N,0,N
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",4,0,0,
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",15 ,Altre tipologie non comprese nelle precedenti voci,376,0,0,0
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,138,0,0,0
+2018-2019,02702,Venezia - Università IUAV,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",N,0,0,
+2018-2019,02702,Venezia - Università IUAV,15 ,Altre tipologie non comprese nelle precedenti voci,96,0,0,0
+2018-2019,02702,Venezia - Università IUAV,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,02801,Padova - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",7,0,0,
+2018-2019,02801,Padova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,11155,0,0,44
+2018-2019,02801,Padova - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,03001,Udine - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,03001,Udine - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,128,0,0,0
+2018-2019,03001,Udine - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,03201,Trieste - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",12,0,0,
+2018-2019,03201,Trieste - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2412,260,56,10
+2018-2019,03201,Trieste - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,80,0,0,0
+2018-2019,03202,Trieste - Scuola internazionale superiore di studi avanzati,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,03202,Trieste - Scuola internazionale superiore di studi avanzati,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,03202,Trieste - Scuola internazionale superiore di studi avanzati,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,03401,Parma - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,03401,Parma - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2434,0,0,3
+2018-2019,03401,Parma - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,302,0,1,0
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,03701,Bologna - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,03701,Bologna - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,14,0,4,0
+2018-2019,03701,Bologna - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,03801,Ferrara - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",22,0,0,
+2018-2019,03801,Ferrara - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,11113,33,0,25
+2018-2019,03801,Ferrara - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",23,0,0,
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",15 ,Altre tipologie non comprese nelle precedenti voci,199,0,0,3
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04201,Ancona - Università Politecnica delle Marche,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",28,0,0,
+2018-2019,04201,Ancona - Università Politecnica delle Marche,15 ,Altre tipologie non comprese nelle precedenti voci,2744,0,0,0
+2018-2019,04201,Ancona - Università Politecnica delle Marche,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04301,Macerata - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",7,0,0,
+2018-2019,04301,Macerata - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2563,0,4,93
+2018-2019,04301,Macerata - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04302,Camerino - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,04302,Camerino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,04302,Camerino - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04601,Lucca - Scuola IMT Alti Studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,04601,Lucca - Scuola IMT Alti Studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,04601,Lucca - Scuola IMT Alti Studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04801,Firenze - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,04801,Firenze - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2739,0,5,0
+2018-2019,04801,Firenze - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04804,"Firenze - Università telematica ""Italian University line""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,04804,"Firenze - Università telematica ""Italian University line""",15 ,Altre tipologie non comprese nelle precedenti voci,84,0,0,0
+2018-2019,04804,"Firenze - Università telematica ""Italian University line""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05001,Pisa - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05001,Pisa - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,15207,0,17,246
+2018-2019,05001,Pisa - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05002,Pisa - Scuola normale superiore,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05002,Pisa - Scuola normale superiore,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05002,Pisa - Scuola normale superiore,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,42
+2018-2019,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,N
+2018-2019,05201,Siena - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05201,Siena - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,822,0,0,0
+2018-2019,05201,Siena - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05202,Siena - Università per stranieri,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05202,Siena - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,917,7,10,5
+2018-2019,05202,Siena - Università per stranieri,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05401,Perugia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05401,Perugia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,5456,0,7,0
+2018-2019,05401,Perugia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05403,Perugia - Università per stranieri,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05403,Perugia - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,118,0,0,1
+2018-2019,05403,Perugia - Università per stranieri,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05601,Viterbo - Università della Tuscia,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",31,0,0,
+2018-2019,05601,Viterbo - Università della Tuscia,15 ,Altre tipologie non comprese nelle precedenti voci,2527,0,0,0
+2018-2019,05601,Viterbo - Università della Tuscia,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,42,0,0,0
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",64,0,0,
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",15 ,Altre tipologie non comprese nelle precedenti voci,2004,3,0,0
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",N,0,0,
+2018-2019,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),15 ,Altre tipologie non comprese nelle precedenti voci,128,0,0,54
+2018-2019,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),19 ,Altre situazioni di disabilità non incluse nelle precedenti,10,0,0,0
+2018-2019,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,15 ,Altre tipologie non comprese nelle precedenti voci,229,0,0,0
+2018-2019,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",9,0,0,
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",15 ,Altre tipologie non comprese nelle precedenti voci,1,0,0,0
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05807,Roma - III Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",67,0,0,
+2018-2019,05807,Roma - III Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,6903,0,7,0
+2018-2019,05807,Roma - III Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05808,"Roma - Università ""Campus Bio-Medico""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05808,"Roma - Università ""Campus Bio-Medico""",15 ,Altre tipologie non comprese nelle precedenti voci,42,0,0,48
+2018-2019,05808,"Roma - Università ""Campus Bio-Medico""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05809,Roma - Università degli Studi Internazionali – UNINT,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05809,Roma - Università degli Studi Internazionali – UNINT,15 ,Altre tipologie non comprese nelle precedenti voci,246,0,0,3
+2018-2019,05809,Roma - Università degli Studi Internazionali – UNINT,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05810,"Roma - Università telematica ""Guglielmo Marconi""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05810,"Roma - Università telematica ""Guglielmo Marconi""",15 ,Altre tipologie non comprese nelle precedenti voci,7578,83,206,789
+2018-2019,05810,"Roma - Università telematica ""Guglielmo Marconi""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05811,"Roma - Università telematica ""Unitelma Sapienza""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05811,"Roma - Università telematica ""Unitelma Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,1825,0,0,607
+2018-2019,05811,"Roma - Università telematica ""Unitelma Sapienza""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05812,Roma - Università Europea,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05812,Roma - Università Europea,15 ,Altre tipologie non comprese nelle precedenti voci,293,0,0,0
+2018-2019,05812,Roma - Università Europea,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05814,Roma - Universitas Mercatorum,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05814,Roma - Universitas Mercatorum,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05814,Roma - Universitas Mercatorum,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05815,Roma - Università telematica Niccolò Cusano (già UNISU),09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05815,Roma - Università telematica Niccolò Cusano (già UNISU),15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05815,Roma - Università telematica Niccolò Cusano (già UNISU),19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",15 ,Altre tipologie non comprese nelle precedenti voci,2614,0,0,0
+2018-2019,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05817,Roma - Link Campus University,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05817,Roma - Link Campus University,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05817,Roma - Link Campus University,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05818,Roma - Saint Camillus International,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,05818,Roma - Saint Camillus International,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05818,Roma - Saint Camillus International,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",39,0,0,
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,15 ,Altre tipologie non comprese nelle precedenti voci,994,0,0,0
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06201,Benevento - Università degli studi del Sannio,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",9,0,0,
+2018-2019,06201,Benevento - Università degli studi del Sannio,15 ,Altre tipologie non comprese nelle precedenti voci,161,0,0,0
+2018-2019,06201,Benevento - Università degli studi del Sannio,19 ,Altre situazioni di disabilità non incluse nelle precedenti,152,0,0,0
+2018-2019,06202,"Benevento - Università telematica ""Giustino Fortunato""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,06202,"Benevento - Università telematica ""Giustino Fortunato""",15 ,Altre tipologie non comprese nelle precedenti voci,107,0,0,47
+2018-2019,06202,"Benevento - Università telematica ""Giustino Fortunato""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",15 ,Altre tipologie non comprese nelle precedenti voci,34616,0,0,0
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",5,0,0,
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",15 ,Altre tipologie non comprese nelle precedenti voci,202,0,0,0
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",39,0,0,
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",15 ,Altre tipologie non comprese nelle precedenti voci,623,0,18,19
+2018-2019,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",144,0,0,
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",15 ,Altre tipologie non comprese nelle precedenti voci,113,0,0,0
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06307,"Napoli - Università telematica ""Pegaso""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,06307,"Napoli - Università telematica ""Pegaso""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,06307,"Napoli - Università telematica ""Pegaso""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06501,Salerno - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,06501,Salerno - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2171,0,0,0
+2018-2019,06501,Salerno - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06601,L'Aquila - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",18,0,0,
+2018-2019,06601,L'Aquila - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1068,0,0,0
+2018-2019,06601,L'Aquila - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06603,L'Aquila - Gran Sasso Science Institute,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,06603,L'Aquila - Gran Sasso Science Institute,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,06603,L'Aquila - Gran Sasso Science Institute,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06701,Teramo - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,06701,Teramo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1409,0,0,1
+2018-2019,06701,Teramo - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,15 ,Altre tipologie non comprese nelle precedenti voci,564,0,0,0
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07001,Campobasso - Università degli studi del Molise,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,07001,Campobasso - Università degli studi del Molise,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,07001,Campobasso - Università degli studi del Molise,19 ,Altre situazioni di disabilità non incluse nelle precedenti,155,0,0,0
+2018-2019,07101,Foggia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",41,0,0,
+2018-2019,07101,Foggia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,98,0,0,0
+2018-2019,07101,Foggia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07201,Bari - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",111,0,4,
+2018-2019,07201,Bari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2694,1,0,15
+2018-2019,07201,Bari - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07202,Bari - Politecnico,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",6,0,0,
+2018-2019,07202,Bari - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,174,0,0,0
+2018-2019,07202,Bari - Politecnico,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",15 ,Altre tipologie non comprese nelle precedenti voci,117,0,0,97
+2018-2019,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07501,Lecce - Università del Salento,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",50,0,0,
+2018-2019,07501,Lecce - Università del Salento,15 ,Altre tipologie non comprese nelle precedenti voci,231,0,0,21
+2018-2019,07501,Lecce - Università del Salento,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07601,Potenza - Università degli studi della Basilicata,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",33,0,0,
+2018-2019,07601,Potenza - Università degli studi della Basilicata,15 ,Altre tipologie non comprese nelle precedenti voci,478,0,0,0
+2018-2019,07601,Potenza - Università degli studi della Basilicata,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",103,0,0,
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,15 ,Altre tipologie non comprese nelle precedenti voci,1919,0,0,0
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,4
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,15 ,Altre tipologie non comprese nelle precedenti voci,864,0,0,0
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,08003,Reggio Calabria - Università per Stranieri,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",7,0,0,
+2018-2019,08003,Reggio Calabria - Università per Stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,418,0,0,0
+2018-2019,08003,Reggio Calabria - Università per Stranieri,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,08201,Palermo - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,08201,Palermo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,7473,31,0,2
+2018-2019,08201,Palermo - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,08301,Messina - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",56,N,0,
+2018-2019,08301,Messina - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,4042,34,0,0
+2018-2019,08301,Messina - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,3,0,0,0
+2018-2019,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",15 ,Altre tipologie non comprese nelle precedenti voci,634,0,22,0
+2018-2019,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,08701,Catania - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,08701,Catania - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,5039,329,10,9
+2018-2019,08701,Catania - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,N
+2018-2019,09001,Sassari - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,09001,Sassari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,26,0,0,0
+2018-2019,09001,Sassari - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,09201,Cagliari - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2018-2019,09201,Cagliari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,676,0,0,0
+2018-2019,09201,Cagliari - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0

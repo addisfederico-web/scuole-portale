@@ -1,0 +1,393 @@
+ANNO_ACCADEMICO,COD_Ateneo,NOME_ATENEO,TASSA_MEDIA_PAGANTI_LAUREA,TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA
+2021-2022,TTTTT,Totale Italia,"2062,29","1397,61"
+2021-2022,SSSSS,Totale Atenei Statali,"1463,06","929,51"
+2021-2022,LLLLL,Totale Atenei Non Statali,"4426,61","4071,33"
+2021-2022,00101,Torino - Università degli studi,"1357,08","1011,49"
+2021-2022,00102,Torino - Politecnico,"1340,92","882,56"
+2021-2022,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""","1684,26","1059,99"
+2021-2022,01001,Genova - Università degli studi,"1734,24","1192,25"
+2021-2022,01202,Varese - Università dell' Insubria,"2332,63","1646,73"
+2021-2022,01501,Milano - Università degli studi,"1841,46","1216,04"
+2021-2022,01502,Milano - Politecnico,"2442,22","1846,55"
+2021-2022,01509,Milano-Bicocca - Università degli studi,"1648,12","1182,75"
+2021-2022,01601,Bergamo - Università degli studi,"1201,87","766,25"
+2021-2022,01701,Brescia - Università degli studi,"1600,9","1141,02"
+2021-2022,01801,Pavia - Università degli studi,"2024,09","1200,09"
+2021-2022,02201,Trento - Università degli studi,"1497,36","1136,03"
+2021-2022,02301,Verona - Università degli studi,"1398,25","1098,78"
+2021-2022,02701,Venezia - Università Ca' Foscari Venezia,"1642,37","1222,97"
+2021-2022,02702,Venezia - Università IUAV,"2134,96","1544,36"
+2021-2022,02801,Padova - Università degli studi,"1780,61","1180,99"
+2021-2022,03001,Udine - Università degli studi,"1619,66","1208,28"
+2021-2022,03201,Trieste - Università degli studi,"1481,99","1034,85"
+2021-2022,03401,Parma - Università degli studi,"1469,12","1036,68"
+2021-2022,03601,Modena e Reggio Emilia - Università degli studi,"1551,05","1164,26"
+2021-2022,03701,Bologna - Università degli studi,"1761,31","1265,3"
+2021-2022,03801,Ferrara - Università degli studi,"1371,89","923,79"
+2021-2022,04101,"Urbino - Università degli studi ""Carlo Bo""","1488,23","913,51"
+2021-2022,04201,Ancona - Università Politecnica delle Marche,"1182,35","839,54"
+2021-2022,04301,Macerata - Università degli studi,"1084,81","661,31"
+2021-2022,04302,Camerino - Università degli studi,"1166,79","770,36"
+2021-2022,04801,Firenze - Università degli studi,"1213,83","835,25"
+2021-2022,05001,Pisa - Università degli studi,"1538,01","905,95"
+2021-2022,05201,Siena - Università degli studi,"1635,38","1091,93"
+2021-2022,05202,Siena - Università per stranieri,"1618,13","942,28"
+2021-2022,05401,Perugia - Università degli studi,"1226,58","806,75"
+2021-2022,05403,Perugia - Università per stranieri,"941,78","510,13"
+2021-2022,05601,Viterbo - Università della Tuscia,"1168,78","800,61"
+2021-2022,05801,"Roma - Università degli studi ""La Sapienza""","1354,54","837,8"
+2021-2022,05802,"Roma - Università degli studi di ""Tor Vergata""","1712,93","897,63"
+2021-2022,05806,"Roma - Università degli studi del ""Foro Italico""","1204,32","784,22"
+2021-2022,05807,Roma - III Università degli studi,"1136,41","746,93"
+2021-2022,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,"1076,07","584,58"
+2021-2022,06201,Benevento - Università degli studi del Sannio,"1289,4","726,26"
+2021-2022,06301,"Napoli - Università degli studi ""Federico II""","1418,22","752,93"
+2021-2022,06302,"Napoli - Università degli studi ""Parthenope""","1237,5","567,46"
+2021-2022,06303,"Napoli - Università degli studi ""L' Orientale""","764,55","403,7"
+2021-2022,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""","2061,16","880,94"
+2021-2022,06501,Salerno - Università degli studi,"1150,14","607,78"
+2021-2022,06601,L'Aquila - Università degli studi,"758,93","578,25"
+2021-2022,06701,Teramo - Università degli studi,"1302,17","855,2"
+2021-2022,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,"1127,22","650,4"
+2021-2022,07001,Campobasso - Università degli studi del Molise,"1337,19","803,31"
+2021-2022,07101,Foggia - Università degli studi,"1045,59","515,41"
+2021-2022,07201,Bari - Università degli studi,"1145,37","648,41"
+2021-2022,07202,Bari - Politecnico,"1055,97","658,69"
+2021-2022,07501,Lecce - Università del Salento,"1205,87","544,33"
+2021-2022,07601,Potenza - Università degli studi della Basilicata,"1094,49","710,5"
+2021-2022,07801,Arcavacata di Rende - Università della Calabria,"958,85","503,19"
+2021-2022,07901,"Catanzaro - Università degli studi ""Magna Grecia""","1023,03","545,93"
+2021-2022,08001,Reggio Calabria - Università degli studi Mediterranea,"1140,33","604,88"
+2021-2022,08201,Palermo - Università degli studi,"1305,53","625,03"
+2021-2022,08301,Messina - Università degli studi,"971,21","504,65"
+2021-2022,08701,Catania - Università degli studi,"877,45","539,06"
+2021-2022,09001,Sassari - Università degli studi,"830,15","444,77"
+2021-2022,09201,Cagliari - Università degli studi,"1133,55","587,51"
+2021-2022,00401,Bra (CN) - Università di Scienze Gastronomiche,"13322,3","12247,3"
+2021-2022,00701,Aosta - Università degli studi,"1606,86","1308,6"
+2021-2022,01201,"Castellanza - Università ""Carlo Cattaneo""","6861,54","6519,78"
+2021-2022,01301,"Novedrate (CO) - Università telematica ""e-Campus""","3733,81","3348,89"
+2021-2022,01503,"Milano - Università commerciale ""Luigi Bocconi""","12077,7","10594,4"
+2021-2022,01504,"Milano - Università Cattolica del ""Sacro Cuore""","6122,69","5599,72"
+2021-2022,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),"6846,82","6275,28"
+2021-2022,01508,Milano - Università Vita-Salute San Raffaele,"12574,7","11946,6"
+2021-2022,01510,Rozzano (MI) - Humanitas University,"12824,3","12521,4"
+2021-2022,02101,Bolzano - Libera Università,"610,82","414,01"
+2021-2022,04804,"Firenze - Università telematica ""Italian University line""","1758,56","1700,62"
+2021-2022,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),"4024,52","3689,79"
+2021-2022,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,"11043,2","10115,2"
+2021-2022,05808,"Roma - Università ""Campus Bio-Medico""","8945,61","8315,69"
+2021-2022,05809,Roma - Università degli Studi Internazionali – UNINT,"5967,03","4892,33"
+2021-2022,05810,"Roma - Università telematica ""Guglielmo Marconi""","2101,97","2097,35"
+2021-2022,05811,"Roma - Università telematica ""Unitelma Sapienza""","1289,98","1262,92"
+2021-2022,05812,Roma - Università Europea,"4527,51","4159,21"
+2021-2022,05813,"Roma - Università telematica internazionale ""UNINETTUNO""","1691,71","1229,95"
+2021-2022,05814,Roma - Universitas telematica Mercatorum,2000,2000
+2021-2022,05815,Roma - Università telematica Niccolò Cusano (già UNISU),"2796,99","2642,73"
+2021-2022,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""","2208,7","2197,31"
+2021-2022,05817,Roma - Link Campus University,"7441,25","7041,19"
+2021-2022,05818,Roma - Saint Camillus International,"10328,3","10269,2"
+2021-2022,06202,"Benevento - Università telematica ""Giustino Fortunato""","2645,57","2641,66"
+2021-2022,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""","2961,27","2273,06"
+2021-2022,06307,"Napoli - Università telematica ""Pegaso""","1999,98","1999,98"
+2021-2022,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""","1746,58","1720,12"
+2021-2022,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""","4872,96","4430,78"
+2021-2022,08003,Reggio Calabria - Università per Stranieri,"659,95","539,25"
+2021-2022,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""","2650,53","2238,29"
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,

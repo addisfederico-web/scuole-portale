@@ -1,0 +1,3234 @@
+AnnoA,ClasseNUMERO,ClasseNOME,Sesso,Immatricolati
+2025/2026,L/DS,Scienze della difesa e della sicurezza,F,78
+2025/2026,L/DS,Scienze della difesa e della sicurezza,M,270
+2025/2026,L/GASTR,"Scienze, culture e politiche della gastronomia",F,246
+2025/2026,L/GASTR,"Scienze, culture e politiche della gastronomia",M,323
+2025/2026,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,10300
+2025/2026,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3087
+2025/2026,L/SNT2,Professioni sanitarie della riabilitazione,F,2088
+2025/2026,L/SNT2,Professioni sanitarie della riabilitazione,M,1304
+2025/2026,L/SNT3,Professioni sanitarie tecniche,F,1950
+2025/2026,L/SNT3,Professioni sanitarie tecniche,M,1256
+2025/2026,L/SNT4,Professioni sanitarie della prevenzione,F,432
+2025/2026,L/SNT4,Professioni sanitarie della prevenzione,M,402
+2025/2026,L-1,Beni culturali,F,3236
+2025/2026,L-1,Beni culturali,M,1042
+2025/2026,L-10,Lettere,F,5519
+2025/2026,L-10,Lettere,M,2265
+2025/2026,L-11,Lingue e culture moderne,F,6425
+2025/2026,L-11,Lingue e culture moderne,M,1603
+2025/2026,L-12,Mediazione linguistica,F,4396
+2025/2026,L-12,Mediazione linguistica,M,960
+2025/2026,L-13,Scienze biologiche,F,5545
+2025/2026,L-13,Scienze biologiche,M,2625
+2025/2026,L-14,Scienze dei servizi giuridici,F,5446
+2025/2026,L-14,Scienze dei servizi giuridici,M,4510
+2025/2026,L-15,Scienze del turismo,F,1440
+2025/2026,L-15,Scienze del turismo,M,626
+2025/2026,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1151
+2025/2026,L-16,Scienze dell'amministrazione e dell'organizzazione,M,860
+2025/2026,L-17,Scienze dell'architettura,F,1902
+2025/2026,L-17,Scienze dell'architettura,M,935
+2025/2026,L-18,Scienze dell'economia e della gestione aziendale,F,17241
+2025/2026,L-18,Scienze dell'economia e della gestione aziendale,M,21973
+2025/2026,L-19,Scienze dell'educazione e della formazione,F,14234
+2025/2026,L-19,Scienze dell'educazione e della formazione,M,1078
+2025/2026,L-2,Biotecnologie,F,4649
+2025/2026,L-2,Biotecnologie,M,2015
+2025/2026,L-20,Scienze della comunicazione,F,8669
+2025/2026,L-20,Scienze della comunicazione,M,3590
+2025/2026,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,222
+2025/2026,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,201
+2025/2026,L-22,Scienze delle attività motorie e sportive,F,3753
+2025/2026,L-22,Scienze delle attività motorie e sportive,M,10443
+2025/2026,L-23,Scienze e tecniche dell'edilizia,F,470
+2025/2026,L-23,Scienze e tecniche dell'edilizia,M,629
+2025/2026,L-24,Scienze e tecniche psicologiche,F,12084
+2025/2026,L-24,Scienze e tecniche psicologiche,M,3078
+2025/2026,L-25,Scienze e tecnologie agrarie e forestali,F,600
+2025/2026,L-25,Scienze e tecnologie agrarie e forestali,M,1574
+2025/2026,L-26,Scienze e tecnologie alimentari,F,1336
+2025/2026,L-26,Scienze e tecnologie alimentari,M,1183
+2025/2026,L-27,Scienze e tecnologie chimiche,F,1505
+2025/2026,L-27,Scienze e tecnologie chimiche,M,1460
+2025/2026,L-28,Scienze e tecnologie della navigazione,F,96
+2025/2026,L-28,Scienze e tecnologie della navigazione,M,282
+2025/2026,L-29,Scienze e tecnologie farmaceutiche,F,876
+2025/2026,L-29,Scienze e tecnologie farmaceutiche,M,330
+2025/2026,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,2494
+2025/2026,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,1308
+2025/2026,L-30,Scienze e tecnologie fisiche,F,1509
+2025/2026,L-30,Scienze e tecnologie fisiche,M,2396
+2025/2026,L-31,Scienze e tecnologie informatiche,F,1567
+2025/2026,L-31,Scienze e tecnologie informatiche,M,8305
+2025/2026,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1386
+2025/2026,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1314
+2025/2026,L-33,Scienze economiche,F,4995
+2025/2026,L-33,Scienze economiche,M,8234
+2025/2026,L-34,Scienze geologiche,F,207
+2025/2026,L-34,Scienze geologiche,M,470
+2025/2026,L-35,Scienze matematiche,F,1184
+2025/2026,L-35,Scienze matematiche,M,1547
+2025/2026,L-36,Scienze politiche e delle relazioni internazionali,F,6432
+2025/2026,L-36,Scienze politiche e delle relazioni internazionali,M,4683
+2025/2026,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,286
+2025/2026,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,157
+2025/2026,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,931
+2025/2026,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,270
+2025/2026,L-39,Scienze del Servizio sociale,F,3537
+2025/2026,L-39,Scienze del Servizio sociale,M,341
+2025/2026,L-39,Servizio sociale,F,4
+2025/2026,L-39,Servizio sociale,M,2
+2025/2026,L-4,Disegno industriale,F,2753
+2025/2026,L-4,Disegno industriale,M,1193
+2025/2026,L-40,Sociologia,F,2559
+2025/2026,L-40,Sociologia,M,738
+2025/2026,L-41,Statistica,F,414
+2025/2026,L-41,Statistica,M,849
+2025/2026,L-42,Storia,F,975
+2025/2026,L-42,Storia,M,1686
+2025/2026,L-43,Diagnostica per la conservazione dei beni culturali,F,76
+2025/2026,L-43,Diagnostica per la conservazione dei beni culturali,M,21
+2025/2026,L-5,Filosofia,F,2548
+2025/2026,L-5,Filosofia,M,1914
+2025/2026,L-6,Geografia,F,26
+2025/2026,L-6,Geografia,M,73
+2025/2026,L-7,Ingegneria civile e ambientale,F,1500
+2025/2026,L-7,Ingegneria civile e ambientale,M,3621
+2025/2026,L-8,Ingegneria dell'informazione,F,4949
+2025/2026,L-8,Ingegneria dell'informazione,M,14499
+2025/2026,L-9,Ingegneria industriale,F,6954
+2025/2026,L-9,Ingegneria industriale,M,20249
+2025/2026,LM-13,Farmacia e farmacia industriale,F,4164
+2025/2026,LM-13,Farmacia e farmacia industriale,M,1269
+2025/2026,LM-41,Medicina e chirurgia,F,9701
+2025/2026,LM-41,Medicina e chirurgia,M,5251
+2025/2026,LM-42,Medicina veterinaria,F,501
+2025/2026,LM-42,Medicina veterinaria,M,156
+2025/2026,LM-46,Odontoiatria e protesi dentaria,F,516
+2025/2026,LM-46,Odontoiatria e protesi dentaria,M,408
+2025/2026,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1965
+2025/2026,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,950
+2025/2026,LM-85 bis,Scienze della formazione primaria,F,4592
+2025/2026,LM-85 bis,Scienze della formazione primaria,M,253
+2025/2026,LMG/01,Classe delle lauree magistrali in giurisprudenza,F,12994
+2025/2026,LMG/01,Classe delle lauree magistrali in giurisprudenza,M,5389
+2025/2026,LMG/01,Magistrali in giurisprudenza,F,43
+2025/2026,LMG/01,Magistrali in giurisprudenza,M,32
+2025/2026,LMR/02,Conservazione e restauro dei beni culturali,F,69
+2025/2026,LMR/02,Conservazione e restauro dei beni culturali,M,8
+2025/2026,L-P01,Professioni tecniche per l'edilizia e il territorio,F,86
+2025/2026,L-P01,Professioni tecniche per l'edilizia e il territorio,M,295
+2025/2026,L-P02,"Professioni tecniche agrarie, alimentari e forestali",F,12
+2025/2026,L-P02,"Professioni tecniche agrarie, alimentari e forestali",M,45
+2025/2026,L-P03,Professioni tecniche industriali e dell’informazione,F,25
+2025/2026,L-P03,Professioni tecniche industriali e dell’informazione,M,210
+2025/2026,L-Sc.Mat.,Scienze dei Materiali,F,55
+2025/2026,L-Sc.Mat.,Scienze dei Materiali,M,146
+2024/2025,L/DS,Scienze della difesa e della sicurezza,F,79
+2024/2025,L/DS,Scienze della difesa e della sicurezza,M,226
+2024/2025,L/GASTR,"Scienze, culture e politiche della gastronomia",F,379
+2024/2025,L/GASTR,"Scienze, culture e politiche della gastronomia",M,514
+2024/2025,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,10228
+2024/2025,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3052
+2024/2025,L/SNT2,Professioni sanitarie della riabilitazione,F,2000
+2024/2025,L/SNT2,Professioni sanitarie della riabilitazione,M,1105
+2024/2025,L/SNT3,Professioni sanitarie tecniche,F,1835
+2024/2025,L/SNT3,Professioni sanitarie tecniche,M,1134
+2024/2025,L/SNT4,Professioni sanitarie della prevenzione,F,402
+2024/2025,L/SNT4,Professioni sanitarie della prevenzione,M,330
+2024/2025,L-1,Beni culturali,F,3319
+2024/2025,L-1,Beni culturali,M,1107
+2024/2025,L-10,Lettere,F,6256
+2024/2025,L-10,Lettere,M,2545
+2024/2025,L-11,Lingue e culture moderne,F,7112
+2024/2025,L-11,Lingue e culture moderne,M,1792
+2024/2025,L-12,Mediazione linguistica,F,5038
+2024/2025,L-12,Mediazione linguistica,M,1076
+2024/2025,L-13,Scienze biologiche,F,6972
+2024/2025,L-13,Scienze biologiche,M,3016
+2024/2025,L-14,Scienze dei servizi giuridici,F,5344
+2024/2025,L-14,Scienze dei servizi giuridici,M,5258
+2024/2025,L-15,Scienze del turismo,F,1369
+2024/2025,L-15,Scienze del turismo,M,577
+2024/2025,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1090
+2024/2025,L-16,Scienze dell'amministrazione e dell'organizzazione,M,801
+2024/2025,L-17,Scienze dell'architettura,F,1816
+2024/2025,L-17,Scienze dell'architettura,M,1023
+2024/2025,L-18,Scienze dell'economia e della gestione aziendale,F,16961
+2024/2025,L-18,Scienze dell'economia e della gestione aziendale,M,21910
+2024/2025,L-19,Scienze dell'educazione e della formazione,F,16658
+2024/2025,L-19,Scienze dell'educazione e della formazione,M,1194
+2024/2025,L-2,Biotecnologie,F,4899
+2024/2025,L-2,Biotecnologie,M,2163
+2024/2025,L-20,Scienze della comunicazione,F,9077
+2024/2025,L-20,Scienze della comunicazione,M,3833
+2024/2025,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,236
+2024/2025,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,201
+2024/2025,L-22,Scienze delle attività motorie e sportive,F,4480
+2024/2025,L-22,Scienze delle attività motorie e sportive,M,12188
+2024/2025,L-23,Scienze e tecniche dell'edilizia,F,505
+2024/2025,L-23,Scienze e tecniche dell'edilizia,M,675
+2024/2025,L-24,Scienze e tecniche psicologiche,F,12244
+2024/2025,L-24,Scienze e tecniche psicologiche,M,3008
+2024/2025,L-25,Scienze e tecnologie agrarie e forestali,F,578
+2024/2025,L-25,Scienze e tecnologie agrarie e forestali,M,1638
+2024/2025,L-26,Scienze e tecnologie alimentari,F,1327
+2024/2025,L-26,Scienze e tecnologie alimentari,M,1256
+2024/2025,L-27,Scienze e tecnologie chimiche,F,1777
+2024/2025,L-27,Scienze e tecnologie chimiche,M,1585
+2024/2025,L-28,Scienze e tecnologie della navigazione,F,43
+2024/2025,L-28,Scienze e tecnologie della navigazione,M,168
+2024/2025,L-29,Scienze e tecnologie farmaceutiche,F,931
+2024/2025,L-29,Scienze e tecnologie farmaceutiche,M,310
+2024/2025,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,2610
+2024/2025,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,1287
+2024/2025,L-30,Scienze e tecnologie fisiche,F,1573
+2024/2025,L-30,Scienze e tecnologie fisiche,M,2491
+2024/2025,L-31,Scienze e tecnologie informatiche,F,1512
+2024/2025,L-31,Scienze e tecnologie informatiche,M,8630
+2024/2025,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1565
+2024/2025,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1300
+2024/2025,L-33,Scienze economiche,F,4919
+2024/2025,L-33,Scienze economiche,M,7598
+2024/2025,L-34,Scienze geologiche,F,242
+2024/2025,L-34,Scienze geologiche,M,443
+2024/2025,L-35,Scienze matematiche,F,1304
+2024/2025,L-35,Scienze matematiche,M,1626
+2024/2025,L-36,Scienze politiche e delle relazioni internazionali,F,6238
+2024/2025,L-36,Scienze politiche e delle relazioni internazionali,M,4874
+2024/2025,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,275
+2024/2025,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,156
+2024/2025,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1169
+2024/2025,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,311
+2024/2025,L-39,Scienze del Servizio sociale,F,25
+2024/2025,L-39,Scienze del Servizio sociale,M,3
+2024/2025,L-39,Servizio sociale,F,2914
+2024/2025,L-39,Servizio sociale,M,245
+2024/2025,L-4,Disegno industriale,F,2643
+2024/2025,L-4,Disegno industriale,M,1225
+2024/2025,L-40,Sociologia,F,2303
+2024/2025,L-40,Sociologia,M,647
+2024/2025,L-41,Statistica,F,452
+2024/2025,L-41,Statistica,M,781
+2024/2025,L-42,Storia,F,932
+2024/2025,L-42,Storia,M,1725
+2024/2025,L-43,Diagnostica per la conservazione dei beni culturali,F,87
+2024/2025,L-43,Diagnostica per la conservazione dei beni culturali,M,19
+2024/2025,L-5,Filosofia,F,2618
+2024/2025,L-5,Filosofia,M,2051
+2024/2025,L-6,Geografia,F,35
+2024/2025,L-6,Geografia,M,59
+2024/2025,L-7,Ingegneria civile e ambientale,F,1442
+2024/2025,L-7,Ingegneria civile e ambientale,M,3621
+2024/2025,L-8,Ingegneria dell'informazione,F,4941
+2024/2025,L-8,Ingegneria dell'informazione,M,14332
+2024/2025,L-9,Ingegneria industriale,F,6665
+2024/2025,L-9,Ingegneria industriale,M,19781
+2024/2025,LM-13,Farmacia e farmacia industriale,F,4835
+2024/2025,LM-13,Farmacia e farmacia industriale,M,1527
+2024/2025,LM-41,Medicina e chirurgia,F,7570
+2024/2025,LM-41,Medicina e chirurgia,M,4300
+2024/2025,LM-42,Medicina veterinaria,F,441
+2024/2025,LM-42,Medicina veterinaria,M,122
+2024/2025,LM-46,Odontoiatria e protesi dentaria,F,441
+2024/2025,LM-46,Odontoiatria e protesi dentaria,M,310
+2024/2025,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1931
+2024/2025,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,1025
+2024/2025,LM-85 bis,Scienze della formazione primaria,F,4534
+2024/2025,LM-85 bis,Scienze della formazione primaria,M,241
+2024/2025,LMG/01,Magistrali in giurisprudenza,F,12266
+2024/2025,LMG/01,Magistrali in giurisprudenza,M,5323
+2024/2025,LMR/02,Conservazione e restauro dei beni culturali,F,66
+2024/2025,LMR/02,Conservazione e restauro dei beni culturali,M,11
+2024/2025,L-P01,Professioni tecniche per l'edilizia e il territorio,F,69
+2024/2025,L-P01,Professioni tecniche per l'edilizia e il territorio,M,268
+2024/2025,L-P02,"Professioni tecniche agrarie, alimentari e forestali",F,17
+2024/2025,L-P02,"Professioni tecniche agrarie, alimentari e forestali",M,42
+2024/2025,L-P03,Professioni tecniche industriali e dell’informazione,F,28
+2024/2025,L-P03,Professioni tecniche industriali e dell’informazione,M,239
+2024/2025,L-Sc.Mat.,Scienze dei Materiali,F,84
+2024/2025,L-Sc.Mat.,Scienze dei Materiali,M,139
+2023/2024,L/DS,Scienze della difesa e della sicurezza,F,68
+2023/2024,L/DS,Scienze della difesa e della sicurezza,M,208
+2023/2024,L/GASTR,"Scienze, culture e politiche della gastronomia",F,268
+2023/2024,L/GASTR,"Scienze, culture e politiche della gastronomia",M,374
+2023/2024,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,9669
+2023/2024,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3028
+2023/2024,L/SNT2,Professioni sanitarie della riabilitazione,F,1781
+2023/2024,L/SNT2,Professioni sanitarie della riabilitazione,M,930
+2023/2024,L/SNT3,Professioni sanitarie tecniche,F,1579
+2023/2024,L/SNT3,Professioni sanitarie tecniche,M,1011
+2023/2024,L/SNT4,Professioni sanitarie della prevenzione,F,414
+2023/2024,L/SNT4,Professioni sanitarie della prevenzione,M,305
+2023/2024,L-1,Beni culturali,F,3378
+2023/2024,L-1,Beni culturali,M,1126
+2023/2024,L-10,Lettere,F,6635
+2023/2024,L-10,Lettere,M,2405
+2023/2024,L-11,Lingue e culture moderne,F,7895
+2023/2024,L-11,Lingue e culture moderne,M,2063
+2023/2024,L-12,Mediazione linguistica,F,5187
+2023/2024,L-12,Mediazione linguistica,M,1264
+2023/2024,L-13,Scienze biologiche,F,6869
+2023/2024,L-13,Scienze biologiche,M,2886
+2023/2024,L-14,Scienze dei servizi giuridici,F,4627
+2023/2024,L-14,Scienze dei servizi giuridici,M,4753
+2023/2024,L-15,Scienze del turismo,F,1518
+2023/2024,L-15,Scienze del turismo,M,660
+2023/2024,L-16,Scienze dell'amministrazione e dell'organizzazione,F,918
+2023/2024,L-16,Scienze dell'amministrazione e dell'organizzazione,M,703
+2023/2024,L-17,Scienze dell'architettura,F,1754
+2023/2024,L-17,Scienze dell'architettura,M,1049
+2023/2024,L-18,Scienze dell'economia e della gestione aziendale,F,16429
+2023/2024,L-18,Scienze dell'economia e della gestione aziendale,M,21014
+2023/2024,L-19,Scienze dell'educazione e della formazione,F,15442
+2023/2024,L-19,Scienze dell'educazione e della formazione,M,1104
+2023/2024,L-2,Biotecnologie,F,5018
+2023/2024,L-2,Biotecnologie,M,1926
+2023/2024,L-20,Scienze della comunicazione,F,8753
+2023/2024,L-20,Scienze della comunicazione,M,3794
+2023/2024,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,259
+2023/2024,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,276
+2023/2024,L-22,Scienze delle attività motorie e sportive,F,4187
+2023/2024,L-22,Scienze delle attività motorie e sportive,M,11705
+2023/2024,L-23,Scienze e tecniche dell'edilizia,F,427
+2023/2024,L-23,Scienze e tecniche dell'edilizia,M,586
+2023/2024,L-24,Scienze e tecniche psicologiche,F,11539
+2023/2024,L-24,Scienze e tecniche psicologiche,M,2850
+2023/2024,L-25,Scienze e tecnologie agrarie e forestali,F,727
+2023/2024,L-25,Scienze e tecnologie agrarie e forestali,M,1760
+2023/2024,L-26,Scienze e tecnologie alimentari,F,1313
+2023/2024,L-26,Scienze e tecnologie alimentari,M,1247
+2023/2024,L-27,Scienze e tecnologie chimiche,F,1656
+2023/2024,L-27,Scienze e tecnologie chimiche,M,1648
+2023/2024,L-28,Scienze e tecnologie della navigazione,F,58
+2023/2024,L-28,Scienze e tecnologie della navigazione,M,201
+2023/2024,L-29,Scienze e tecnologie farmaceutiche,F,965
+2023/2024,L-29,Scienze e tecnologie farmaceutiche,M,387
+2023/2024,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,2818
+2023/2024,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,1505
+2023/2024,L-30,Scienze e tecnologie fisiche,F,1362
+2023/2024,L-30,Scienze e tecnologie fisiche,M,2381
+2023/2024,L-31,Scienze e tecnologie informatiche,F,1671
+2023/2024,L-31,Scienze e tecnologie informatiche,M,8522
+2023/2024,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1776
+2023/2024,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1332
+2023/2024,L-33,Scienze economiche,F,4610
+2023/2024,L-33,Scienze economiche,M,7022
+2023/2024,L-34,Scienze geologiche,F,241
+2023/2024,L-34,Scienze geologiche,M,541
+2023/2024,L-35,Scienze matematiche,F,1493
+2023/2024,L-35,Scienze matematiche,M,1600
+2023/2024,L-36,Scienze politiche e delle relazioni internazionali,F,6249
+2023/2024,L-36,Scienze politiche e delle relazioni internazionali,M,4567
+2023/2024,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,342
+2023/2024,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,146
+2023/2024,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1043
+2023/2024,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,323
+2023/2024,L-39,Servizio sociale,F,3147
+2023/2024,L-39,Servizio sociale,M,304
+2023/2024,L-4,Disegno industriale,F,2446
+2023/2024,L-4,Disegno industriale,M,1221
+2023/2024,L-40,Sociologia,F,2769
+2023/2024,L-40,Sociologia,M,767
+2023/2024,L-41,Statistica,F,544
+2023/2024,L-41,Statistica,M,856
+2023/2024,L-42,Storia,F,860
+2023/2024,L-42,Storia,M,1689
+2023/2024,L-43,Diagnostica per la conservazione dei beni culturali,F,80
+2023/2024,L-43,Diagnostica per la conservazione dei beni culturali,M,20
+2023/2024,L-5,Filosofia,F,2511
+2023/2024,L-5,Filosofia,M,1833
+2023/2024,L-6,Geografia,F,43
+2023/2024,L-6,Geografia,M,65
+2023/2024,L-7,Ingegneria civile e ambientale,F,1468
+2023/2024,L-7,Ingegneria civile e ambientale,M,3546
+2023/2024,L-8,Ingegneria dell'informazione,F,4439
+2023/2024,L-8,Ingegneria dell'informazione,M,13704
+2023/2024,L-9,Ingegneria industriale,F,5945
+2023/2024,L-9,Ingegneria industriale,M,18206
+2023/2024,LM-13,Farmacia e farmacia industriale,F,5083
+2023/2024,LM-13,Farmacia e farmacia industriale,M,1653
+2023/2024,LM-41,Medicina e chirurgia,F,5929
+2023/2024,LM-41,Medicina e chirurgia,M,4276
+2023/2024,LM-42,Medicina veterinaria,F,346
+2023/2024,LM-42,Medicina veterinaria,M,128
+2023/2024,LM-46,Odontoiatria e protesi dentaria,F,322
+2023/2024,LM-46,Odontoiatria e protesi dentaria,M,321
+2023/2024,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1819
+2023/2024,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,971
+2023/2024,LM-85 bis,Scienze della formazione primaria,F,3957
+2023/2024,LM-85 bis,Scienze della formazione primaria,M,197
+2023/2024,LMG/01,Magistrali in giurisprudenza,F,11952
+2023/2024,LMG/01,Magistrali in giurisprudenza,M,5381
+2023/2024,LMR/02,Conservazione e restauro dei beni culturali,F,61
+2023/2024,LMR/02,Conservazione e restauro dei beni culturali,M,9
+2023/2024,L-P01,Professioni tecniche per l'edilizia e il territorio,F,52
+2023/2024,L-P01,Professioni tecniche per l'edilizia e il territorio,M,215
+2023/2024,L-P02,"Professioni tecniche agrarie, alimentari e forestali",F,24
+2023/2024,L-P02,"Professioni tecniche agrarie, alimentari e forestali",M,55
+2023/2024,L-P03,Professioni tecniche industriali e dell’informazione,F,27
+2023/2024,L-P03,Professioni tecniche industriali e dell’informazione,M,187
+2023/2024,L-Sc.Mat.,Scienze dei Materiali,F,60
+2023/2024,L-Sc.Mat.,Scienze dei Materiali,M,134
+2022/2023,L/DS,Scienze della difesa e della sicurezza,F,54
+2022/2023,L/DS,Scienze della difesa e della sicurezza,M,202
+2022/2023,L/GASTR,"Scienze, culture e politiche della gastronomia",F,317
+2022/2023,L/GASTR,"Scienze, culture e politiche della gastronomia",M,403
+2022/2023,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,9524
+2022/2023,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3118
+2022/2023,L/SNT2,Professioni sanitarie della riabilitazione,F,1596
+2022/2023,L/SNT2,Professioni sanitarie della riabilitazione,M,888
+2022/2023,L/SNT3,Professioni sanitarie tecniche,F,1505
+2022/2023,L/SNT3,Professioni sanitarie tecniche,M,955
+2022/2023,L/SNT4,Professioni sanitarie della prevenzione,F,361
+2022/2023,L/SNT4,Professioni sanitarie della prevenzione,M,301
+2022/2023,L-1,Beni culturali,F,3502
+2022/2023,L-1,Beni culturali,M,1131
+2022/2023,L-10,Lettere,F,6646
+2022/2023,L-10,Lettere,M,2387
+2022/2023,L-11,Lingue e culture moderne,F,7820
+2022/2023,L-11,Lingue e culture moderne,M,2035
+2022/2023,L-12,Mediazione linguistica,F,5186
+2022/2023,L-12,Mediazione linguistica,M,1167
+2022/2023,L-13,Scienze biologiche,F,7999
+2022/2023,L-13,Scienze biologiche,M,3214
+2022/2023,L-14,Scienze dei servizi giuridici,F,4526
+2022/2023,L-14,Scienze dei servizi giuridici,M,4379
+2022/2023,L-15,Scienze del turismo,F,1438
+2022/2023,L-15,Scienze del turismo,M,527
+2022/2023,L-16,Scienze dell'amministrazione e dell'organizzazione,F,963
+2022/2023,L-16,Scienze dell'amministrazione e dell'organizzazione,M,742
+2022/2023,L-17,Scienze dell'architettura,F,1717
+2022/2023,L-17,Scienze dell'architettura,M,1053
+2022/2023,L-18,Scienze dell'economia e della gestione aziendale,F,16172
+2022/2023,L-18,Scienze dell'economia e della gestione aziendale,M,20752
+2022/2023,L-19,Scienze dell'educazione e della formazione,F,11868
+2022/2023,L-19,Scienze dell'educazione e della formazione,M,853
+2022/2023,L-2,Biotecnologie,F,4814
+2022/2023,L-2,Biotecnologie,M,1970
+2022/2023,L-20,Scienze della comunicazione,F,8878
+2022/2023,L-20,Scienze della comunicazione,M,3819
+2022/2023,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,244
+2022/2023,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,253
+2022/2023,L-22,Scienze delle attività motorie e sportive,F,3664
+2022/2023,L-22,Scienze delle attività motorie e sportive,M,10161
+2022/2023,L-23,Scienze e tecniche dell'edilizia,F,397
+2022/2023,L-23,Scienze e tecniche dell'edilizia,M,585
+2022/2023,L-24,Scienze e tecniche psicologiche,F,11817
+2022/2023,L-24,Scienze e tecniche psicologiche,M,3206
+2022/2023,L-25,Scienze e tecnologie agrarie e forestali,F,722
+2022/2023,L-25,Scienze e tecnologie agrarie e forestali,M,1876
+2022/2023,L-26,Scienze e tecnologie alimentari,F,1101
+2022/2023,L-26,Scienze e tecnologie alimentari,M,1113
+2022/2023,L-27,Scienze e tecnologie chimiche,F,2004
+2022/2023,L-27,Scienze e tecnologie chimiche,M,1805
+2022/2023,L-28,Scienze e tecnologie della navigazione,F,65
+2022/2023,L-28,Scienze e tecnologie della navigazione,M,200
+2022/2023,L-29,Scienze e tecnologie farmaceutiche,F,1216
+2022/2023,L-29,Scienze e tecnologie farmaceutiche,M,428
+2022/2023,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,2938
+2022/2023,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,1425
+2022/2023,L-30,Scienze e tecnologie fisiche,F,1260
+2022/2023,L-30,Scienze e tecnologie fisiche,M,2312
+2022/2023,L-31,Scienze e tecnologie informatiche,F,1407
+2022/2023,L-31,Scienze e tecnologie informatiche,M,7784
+2022/2023,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1884
+2022/2023,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1536
+2022/2023,L-33,Scienze economiche,F,4649
+2022/2023,L-33,Scienze economiche,M,7302
+2022/2023,L-34,Scienze geologiche,F,262
+2022/2023,L-34,Scienze geologiche,M,494
+2022/2023,L-35,Scienze matematiche,F,1611
+2022/2023,L-35,Scienze matematiche,M,1711
+2022/2023,L-36,Scienze politiche e delle relazioni internazionali,F,5926
+2022/2023,L-36,Scienze politiche e delle relazioni internazionali,M,4445
+2022/2023,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,338
+2022/2023,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,151
+2022/2023,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1144
+2022/2023,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,390
+2022/2023,L-39,Servizio sociale,F,3014
+2022/2023,L-39,Servizio sociale,M,286
+2022/2023,L-4,Disegno industriale,F,2511
+2022/2023,L-4,Disegno industriale,M,1211
+2022/2023,L-40,Sociologia,F,2181
+2022/2023,L-40,Sociologia,M,704
+2022/2023,L-41,Statistica,F,615
+2022/2023,L-41,Statistica,M,984
+2022/2023,L-42,Storia,F,946
+2022/2023,L-42,Storia,M,1648
+2022/2023,L-43,Diagnostica per la conservazione dei beni culturali,F,98
+2022/2023,L-43,Diagnostica per la conservazione dei beni culturali,M,19
+2022/2023,L-5,Filosofia,F,2370
+2022/2023,L-5,Filosofia,M,1826
+2022/2023,L-6,Geografia,F,53
+2022/2023,L-6,Geografia,M,52
+2022/2023,L-7,Ingegneria civile e ambientale,F,1343
+2022/2023,L-7,Ingegneria civile e ambientale,M,3270
+2022/2023,L-8,Ingegneria dell'informazione,F,4113
+2022/2023,L-8,Ingegneria dell'informazione,M,13090
+2022/2023,L-9,Ingegneria industriale,F,5870
+2022/2023,L-9,Ingegneria industriale,M,18447
+2022/2023,LM-13,Farmacia e farmacia industriale,F,4962
+2022/2023,LM-13,Farmacia e farmacia industriale,M,1753
+2022/2023,LM-41,Medicina e chirurgia,F,4115
+2022/2023,LM-41,Medicina e chirurgia,M,3165
+2022/2023,LM-42,Medicina veterinaria,F,235
+2022/2023,LM-42,Medicina veterinaria,M,117
+2022/2023,LM-46,Odontoiatria e protesi dentaria,F,262
+2022/2023,LM-46,Odontoiatria e protesi dentaria,M,273
+2022/2023,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1636
+2022/2023,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,924
+2022/2023,LM-85 bis,Scienze della formazione primaria,F,3415
+2022/2023,LM-85 bis,Scienze della formazione primaria,M,213
+2022/2023,LMG/01,Magistrali in giurisprudenza,F,11615
+2022/2023,LMG/01,Magistrali in giurisprudenza,M,5535
+2022/2023,LMR/02,Conservazione e restauro dei beni culturali,F,53
+2022/2023,LMR/02,Conservazione e restauro dei beni culturali,M,5
+2022/2023,L-P01,Professioni tecniche per l'edilizia e il territorio,F,61
+2022/2023,L-P01,Professioni tecniche per l'edilizia e il territorio,M,158
+2022/2023,L-P02,"Professioni tecniche agrarie, alimentari e forestali",F,43
+2022/2023,L-P02,"Professioni tecniche agrarie, alimentari e forestali",M,94
+2022/2023,L-P03,Professioni tecniche industriali e dell’informazione,F,18
+2022/2023,L-P03,Professioni tecniche industriali e dell’informazione,M,194
+2022/2023,L-Sc.Mat.,Scienze dei Materiali,F,16
+2022/2023,L-Sc.Mat.,Scienze dei Materiali,M,25
+2021/2022,L/DS,Scienze della difesa e della sicurezza,F,78
+2021/2022,L/DS,Scienze della difesa e della sicurezza,M,252
+2021/2022,L/GASTR,"Scienze, culture e politiche della gastronomia",F,383
+2021/2022,L/GASTR,"Scienze, culture e politiche della gastronomia",M,455
+2021/2022,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,8855
+2021/2022,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3025
+2021/2022,L/SNT2,Professioni sanitarie della riabilitazione,F,1520
+2021/2022,L/SNT2,Professioni sanitarie della riabilitazione,M,729
+2021/2022,L/SNT3,Professioni sanitarie tecniche,F,1418
+2021/2022,L/SNT3,Professioni sanitarie tecniche,M,866
+2021/2022,L/SNT4,Professioni sanitarie della prevenzione,F,414
+2021/2022,L/SNT4,Professioni sanitarie della prevenzione,M,319
+2021/2022,L-1,Beni culturali,F,3698
+2021/2022,L-1,Beni culturali,M,1114
+2021/2022,L-10,Lettere,F,6364
+2021/2022,L-10,Lettere,M,2238
+2021/2022,L-11,Lingue e culture moderne,F,8336
+2021/2022,L-11,Lingue e culture moderne,M,2162
+2021/2022,L-12,Mediazione linguistica,F,6509
+2021/2022,L-12,Mediazione linguistica,M,1407
+2021/2022,L-13,Scienze biologiche,F,7627
+2021/2022,L-13,Scienze biologiche,M,3076
+2021/2022,L-14,Scienze dei servizi giuridici,F,4186
+2021/2022,L-14,Scienze dei servizi giuridici,M,4045
+2021/2022,L-15,Scienze del turismo,F,1401
+2021/2022,L-15,Scienze del turismo,M,537
+2021/2022,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1089
+2021/2022,L-16,Scienze dell'amministrazione e dell'organizzazione,M,763
+2021/2022,L-17,Scienze dell'architettura,F,1584
+2021/2022,L-17,Scienze dell'architettura,M,1026
+2021/2022,L-18,Scienze dell'economia e della gestione aziendale,F,15173
+2021/2022,L-18,Scienze dell'economia e della gestione aziendale,M,20184
+2021/2022,L-19,Scienze dell'educazione e della formazione,F,11716
+2021/2022,L-19,Scienze dell'educazione e della formazione,M,803
+2021/2022,L-2,Biotecnologie,F,5334
+2021/2022,L-2,Biotecnologie,M,2352
+2021/2022,L-20,Scienze della comunicazione,F,8509
+2021/2022,L-20,Scienze della comunicazione,M,3806
+2021/2022,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,225
+2021/2022,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,231
+2021/2022,L-22,Scienze delle attività motorie e sportive,F,3304
+2021/2022,L-22,Scienze delle attività motorie e sportive,M,9293
+2021/2022,L-23,Scienze e tecniche dell'edilizia,F,357
+2021/2022,L-23,Scienze e tecniche dell'edilizia,M,550
+2021/2022,L-24,Scienze e tecniche psicologiche,F,10046
+2021/2022,L-24,Scienze e tecniche psicologiche,M,2689
+2021/2022,L-25,Scienze e tecnologie agrarie e forestali,F,829
+2021/2022,L-25,Scienze e tecnologie agrarie e forestali,M,2272
+2021/2022,L-26,Scienze e tecnologie alimentari,F,1177
+2021/2022,L-26,Scienze e tecnologie alimentari,M,1070
+2021/2022,L-27,Scienze e tecnologie chimiche,F,1932
+2021/2022,L-27,Scienze e tecnologie chimiche,M,1825
+2021/2022,L-28,Scienze e tecnologie della navigazione,F,72
+2021/2022,L-28,Scienze e tecnologie della navigazione,M,216
+2021/2022,L-29,Scienze e tecnologie farmaceutiche,F,1265
+2021/2022,L-29,Scienze e tecnologie farmaceutiche,M,426
+2021/2022,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,2726
+2021/2022,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,1339
+2021/2022,L-30,Scienze e tecnologie fisiche,F,1255
+2021/2022,L-30,Scienze e tecnologie fisiche,M,2238
+2021/2022,L-31,Scienze e tecnologie informatiche,F,1284
+2021/2022,L-31,Scienze e tecnologie informatiche,M,7680
+2021/2022,L-32,Scienze e tecnologie per l'ambiente e la natura,F,2114
+2021/2022,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1641
+2021/2022,L-33,Scienze economiche,F,4954
+2021/2022,L-33,Scienze economiche,M,7475
+2021/2022,L-34,Scienze geologiche,F,289
+2021/2022,L-34,Scienze geologiche,M,466
+2021/2022,L-35,Scienze matematiche,F,1466
+2021/2022,L-35,Scienze matematiche,M,1502
+2021/2022,L-36,Scienze politiche e delle relazioni internazionali,F,5571
+2021/2022,L-36,Scienze politiche e delle relazioni internazionali,M,4170
+2021/2022,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,415
+2021/2022,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,182
+2021/2022,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1157
+2021/2022,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,428
+2021/2022,L-39,Servizio sociale,F,3294
+2021/2022,L-39,Servizio sociale,M,313
+2021/2022,L-4,Disegno industriale,F,2127
+2021/2022,L-4,Disegno industriale,M,1139
+2021/2022,L-40,Sociologia,F,2374
+2021/2022,L-40,Sociologia,M,775
+2021/2022,L-41,Statistica,F,557
+2021/2022,L-41,Statistica,M,966
+2021/2022,L-42,Storia,F,963
+2021/2022,L-42,Storia,M,1461
+2021/2022,L-43,Diagnostica per la conservazione dei beni culturali,F,131
+2021/2022,L-43,Diagnostica per la conservazione dei beni culturali,M,22
+2021/2022,L-5,Filosofia,F,1966
+2021/2022,L-5,Filosofia,M,1725
+2021/2022,L-6,Geografia,F,63
+2021/2022,L-6,Geografia,M,77
+2021/2022,L-7,Ingegneria civile e ambientale,F,1296
+2021/2022,L-7,Ingegneria civile e ambientale,M,3457
+2021/2022,L-8,Ingegneria dell'informazione,F,3699
+2021/2022,L-8,Ingegneria dell'informazione,M,12858
+2021/2022,L-9,Ingegneria industriale,F,6092
+2021/2022,L-9,Ingegneria industriale,M,18857
+2021/2022,LM-13,Farmacia e farmacia industriale,F,5043
+2021/2022,LM-13,Farmacia e farmacia industriale,M,1643
+2021/2022,LM-41,Medicina e chirurgia,F,3826
+2021/2022,LM-41,Medicina e chirurgia,M,2936
+2021/2022,LM-42,Medicina veterinaria,F,178
+2021/2022,LM-42,Medicina veterinaria,M,83
+2021/2022,LM-46,Odontoiatria e protesi dentaria,F,260
+2021/2022,LM-46,Odontoiatria e protesi dentaria,M,249
+2021/2022,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1370
+2021/2022,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,911
+2021/2022,LM-85 bis,Scienze della formazione primaria,F,3196
+2021/2022,LM-85 bis,Scienze della formazione primaria,M,202
+2021/2022,LMG/01,Magistrali in giurisprudenza,F,11859
+2021/2022,LMG/01,Magistrali in giurisprudenza,M,5544
+2021/2022,LMR/02,Conservazione e restauro dei beni culturali,F,56
+2021/2022,LMR/02,Conservazione e restauro dei beni culturali,M,10
+2021/2022,L-P01,Professioni tecniche per l'edilizia e il territorio,F,19
+2021/2022,L-P01,Professioni tecniche per l'edilizia e il territorio,M,103
+2021/2022,L-P02,"Professioni tecniche agrarie, alimentari e forestali",F,13
+2021/2022,L-P02,"Professioni tecniche agrarie, alimentari e forestali",M,30
+2021/2022,L-P03,Professioni tecniche industriali e dell’informazione,F,10
+2021/2022,L-P03,Professioni tecniche industriali e dell’informazione,M,111
+2020/2021,L/DS,Scienze della difesa e della sicurezza,F,86
+2020/2021,L/DS,Scienze della difesa e della sicurezza,M,177
+2020/2021,L/GASTR,"Scienze, culture e politiche della gastronomia",F,473
+2020/2021,L/GASTR,"Scienze, culture e politiche della gastronomia",M,491
+2020/2021,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,8461
+2020/2021,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,2931
+2020/2021,L/SNT2,Professioni sanitarie della riabilitazione,F,1597
+2020/2021,L/SNT2,Professioni sanitarie della riabilitazione,M,657
+2020/2021,L/SNT3,Professioni sanitarie tecniche,F,1136
+2020/2021,L/SNT3,Professioni sanitarie tecniche,M,718
+2020/2021,L/SNT4,Professioni sanitarie della prevenzione,F,349
+2020/2021,L/SNT4,Professioni sanitarie della prevenzione,M,269
+2020/2021,L-1,Beni culturali,F,3770
+2020/2021,L-1,Beni culturali,M,1166
+2020/2021,L-10,Lettere,F,6272
+2020/2021,L-10,Lettere,M,2385
+2020/2021,L-11,Lingue e culture moderne,F,9838
+2020/2021,L-11,Lingue e culture moderne,M,2348
+2020/2021,L-12,Mediazione linguistica,F,7985
+2020/2021,L-12,Mediazione linguistica,M,1683
+2020/2021,L-13,Scienze biologiche,F,7549
+2020/2021,L-13,Scienze biologiche,M,3098
+2020/2021,L-14,Scienze dei servizi giuridici,F,3933
+2020/2021,L-14,Scienze dei servizi giuridici,M,3172
+2020/2021,L-15,Scienze del turismo,F,1779
+2020/2021,L-15,Scienze del turismo,M,630
+2020/2021,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1062
+2020/2021,L-16,Scienze dell'amministrazione e dell'organizzazione,M,830
+2020/2021,L-17,Scienze dell'architettura,F,1499
+2020/2021,L-17,Scienze dell'architettura,M,1012
+2020/2021,L-18,Scienze dell'economia e della gestione aziendale,F,15773
+2020/2021,L-18,Scienze dell'economia e della gestione aziendale,M,21349
+2020/2021,L-19,Scienze dell'educazione e della formazione,F,11815
+2020/2021,L-19,Scienze dell'educazione e della formazione,M,825
+2020/2021,L-2,Biotecnologie,F,5621
+2020/2021,L-2,Biotecnologie,M,2264
+2020/2021,L-20,Scienze della comunicazione,F,8415
+2020/2021,L-20,Scienze della comunicazione,M,3945
+2020/2021,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,233
+2020/2021,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,223
+2020/2021,L-22,Scienze delle attività motorie e sportive,F,3631
+2020/2021,L-22,Scienze delle attività motorie e sportive,M,9207
+2020/2021,L-23,Scienze e tecniche dell'edilizia,F,323
+2020/2021,L-23,Scienze e tecniche dell'edilizia,M,564
+2020/2021,L-24,Scienze e tecniche psicologiche,F,9593
+2020/2021,L-24,Scienze e tecniche psicologiche,M,2512
+2020/2021,L-25,Scienze e tecnologie agrarie e forestali,F,994
+2020/2021,L-25,Scienze e tecnologie agrarie e forestali,M,2519
+2020/2021,L-26,Scienze e tecnologie alimentari,F,1370
+2020/2021,L-26,Scienze e tecnologie alimentari,M,1425
+2020/2021,L-27,Scienze e tecnologie chimiche,F,2024
+2020/2021,L-27,Scienze e tecnologie chimiche,M,2052
+2020/2021,L-28,Scienze e tecnologie della navigazione,F,96
+2020/2021,L-28,Scienze e tecnologie della navigazione,M,354
+2020/2021,L-29,Scienze e tecnologie farmaceutiche,F,1896
+2020/2021,L-29,Scienze e tecnologie farmaceutiche,M,652
+2020/2021,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,2779
+2020/2021,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,1427
+2020/2021,L-30,Scienze e tecnologie fisiche,F,1333
+2020/2021,L-30,Scienze e tecnologie fisiche,M,2366
+2020/2021,L-31,Scienze e tecnologie informatiche,F,1103
+2020/2021,L-31,Scienze e tecnologie informatiche,M,7169
+2020/2021,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1957
+2020/2021,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1568
+2020/2021,L-33,Scienze economiche,F,4726
+2020/2021,L-33,Scienze economiche,M,6816
+2020/2021,L-34,Scienze geologiche,F,313
+2020/2021,L-34,Scienze geologiche,M,531
+2020/2021,L-35,Scienze matematiche,F,1678
+2020/2021,L-35,Scienze matematiche,M,1656
+2020/2021,L-36,Scienze politiche e delle relazioni internazionali,F,5392
+2020/2021,L-36,Scienze politiche e delle relazioni internazionali,M,4851
+2020/2021,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,411
+2020/2021,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,351
+2020/2021,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1166
+2020/2021,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,407
+2020/2021,L-39,Servizio sociale,F,3624
+2020/2021,L-39,Servizio sociale,M,341
+2020/2021,L-4,Disegno industriale,F,2257
+2020/2021,L-4,Disegno industriale,M,1372
+2020/2021,L-40,Sociologia,F,2544
+2020/2021,L-40,Sociologia,M,927
+2020/2021,L-41,Statistica,F,588
+2020/2021,L-41,Statistica,M,889
+2020/2021,L-42,Storia,F,924
+2020/2021,L-42,Storia,M,1463
+2020/2021,L-43,Diagnostica per la conservazione dei beni culturali,F,121
+2020/2021,L-43,Diagnostica per la conservazione dei beni culturali,M,29
+2020/2021,L-5,Filosofia,F,2061
+2020/2021,L-5,Filosofia,M,1792
+2020/2021,L-6,Geografia,F,101
+2020/2021,L-6,Geografia,M,90
+2020/2021,L-7,Ingegneria civile e ambientale,F,1268
+2020/2021,L-7,Ingegneria civile e ambientale,M,3206
+2020/2021,L-8,Ingegneria dell'informazione,F,3854
+2020/2021,L-8,Ingegneria dell'informazione,M,13099
+2020/2021,L-9,Ingegneria industriale,F,5957
+2020/2021,L-9,Ingegneria industriale,M,18934
+2020/2021,LM-13,Farmacia e farmacia industriale,F,5287
+2020/2021,LM-13,Farmacia e farmacia industriale,M,1861
+2020/2021,LM-41,Medicina e chirurgia,F,3059
+2020/2021,LM-41,Medicina e chirurgia,M,2550
+2020/2021,LM-42,Medicina veterinaria,F,175
+2020/2021,LM-42,Medicina veterinaria,M,69
+2020/2021,LM-46,Odontoiatria e protesi dentaria,F,205
+2020/2021,LM-46,Odontoiatria e protesi dentaria,M,253
+2020/2021,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1240
+2020/2021,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,796
+2020/2021,LM-85 bis,Scienze della formazione primaria,F,3333
+2020/2021,LM-85 bis,Scienze della formazione primaria,M,219
+2020/2021,LMG/01,Magistrali in giurisprudenza,F,11245
+2020/2021,LMG/01,Magistrali in giurisprudenza,M,5920
+2020/2021,LMR/02,Conservazione e restauro dei beni culturali,F,69
+2020/2021,LMR/02,Conservazione e restauro dei beni culturali,M,10
+2019/2020,L/DS,Scienze della difesa e della sicurezza,F,77
+2019/2020,L/DS,Scienze della difesa e della sicurezza,M,224
+2019/2020,L/GASTR,"Scienze, culture e politiche della gastronomia",F,314
+2019/2020,L/GASTR,"Scienze, culture e politiche della gastronomia",M,351
+2019/2020,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,8422
+2019/2020,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,2673
+2019/2020,L/SNT2,Professioni sanitarie della riabilitazione,F,1624
+2019/2020,L/SNT2,Professioni sanitarie della riabilitazione,M,718
+2019/2020,L/SNT3,Professioni sanitarie tecniche,F,1110
+2019/2020,L/SNT3,Professioni sanitarie tecniche,M,691
+2019/2020,L/SNT4,Professioni sanitarie della prevenzione,F,338
+2019/2020,L/SNT4,Professioni sanitarie della prevenzione,M,256
+2019/2020,L-1,Beni culturali,F,3655
+2019/2020,L-1,Beni culturali,M,1148
+2019/2020,L-10,Lettere,F,5998
+2019/2020,L-10,Lettere,M,2317
+2019/2020,L-11,Lingue e culture moderne,F,9284
+2019/2020,L-11,Lingue e culture moderne,M,2248
+2019/2020,L-12,Mediazione linguistica,F,8047
+2019/2020,L-12,Mediazione linguistica,M,1749
+2019/2020,L-13,Scienze biologiche,F,6722
+2019/2020,L-13,Scienze biologiche,M,2743
+2019/2020,L-14,Scienze dei servizi giuridici,F,2735
+2019/2020,L-14,Scienze dei servizi giuridici,M,2517
+2019/2020,L-15,Scienze del turismo,F,1895
+2019/2020,L-15,Scienze del turismo,M,713
+2019/2020,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1054
+2019/2020,L-16,Scienze dell'amministrazione e dell'organizzazione,M,774
+2019/2020,L-17,Scienze dell'architettura,F,1272
+2019/2020,L-17,Scienze dell'architettura,M,858
+2019/2020,L-18,Scienze dell'economia e della gestione aziendale,F,15209
+2019/2020,L-18,Scienze dell'economia e della gestione aziendale,M,19371
+2019/2020,L-19,Scienze dell'educazione e della formazione,F,11505
+2019/2020,L-19,Scienze dell'educazione e della formazione,M,872
+2019/2020,L-2,Biotecnologie,F,4758
+2019/2020,L-2,Biotecnologie,M,2334
+2019/2020,L-20,Scienze della comunicazione,F,7463
+2019/2020,L-20,Scienze della comunicazione,M,3586
+2019/2020,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,216
+2019/2020,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,223
+2019/2020,L-22,Scienze delle attività motorie e sportive,F,2972
+2019/2020,L-22,Scienze delle attività motorie e sportive,M,7943
+2019/2020,L-23,Scienze e tecniche dell'edilizia,F,362
+2019/2020,L-23,Scienze e tecniche dell'edilizia,M,643
+2019/2020,L-24,Scienze e tecniche psicologiche,F,7759
+2019/2020,L-24,Scienze e tecniche psicologiche,M,2081
+2019/2020,L-25,Scienze e tecnologie agrarie e forestali,F,921
+2019/2020,L-25,Scienze e tecnologie agrarie e forestali,M,2541
+2019/2020,L-26,Scienze e tecnologie alimentari,F,1376
+2019/2020,L-26,Scienze e tecnologie alimentari,M,1440
+2019/2020,L-27,Scienze e tecnologie chimiche,F,2137
+2019/2020,L-27,Scienze e tecnologie chimiche,M,1953
+2019/2020,L-28,Scienze e tecnologie della navigazione,F,55
+2019/2020,L-28,Scienze e tecnologie della navigazione,M,277
+2019/2020,L-29,Scienze e tecnologie farmaceutiche,F,1512
+2019/2020,L-29,Scienze e tecnologie farmaceutiche,M,580
+2019/2020,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,2142
+2019/2020,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,1024
+2019/2020,L-30,Scienze e tecnologie fisiche,F,1240
+2019/2020,L-30,Scienze e tecnologie fisiche,M,2370
+2019/2020,L-31,Scienze e tecnologie informatiche,F,1001
+2019/2020,L-31,Scienze e tecnologie informatiche,M,6376
+2019/2020,L-32,Scienze e tecnologie per l'ambiente e la natura,F,2178
+2019/2020,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1581
+2019/2020,L-33,Scienze economiche,F,4600
+2019/2020,L-33,Scienze economiche,M,6441
+2019/2020,L-34,Scienze geologiche,F,321
+2019/2020,L-34,Scienze geologiche,M,548
+2019/2020,L-35,Scienze matematiche,F,1682
+2019/2020,L-35,Scienze matematiche,M,1699
+2019/2020,L-36,Scienze politiche e delle relazioni internazionali,F,4837
+2019/2020,L-36,Scienze politiche e delle relazioni internazionali,M,4406
+2019/2020,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,351
+2019/2020,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,157
+2019/2020,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1145
+2019/2020,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,416
+2019/2020,L-39,Servizio sociale,F,3481
+2019/2020,L-39,Servizio sociale,M,348
+2019/2020,L-4,Disegno industriale,F,1822
+2019/2020,L-4,Disegno industriale,M,1144
+2019/2020,L-40,Sociologia,F,2148
+2019/2020,L-40,Sociologia,M,755
+2019/2020,L-41,Statistica,F,541
+2019/2020,L-41,Statistica,M,806
+2019/2020,L-42,Storia,F,811
+2019/2020,L-42,Storia,M,1218
+2019/2020,L-43,Diagnostica per la conservazione dei beni culturali,F,108
+2019/2020,L-43,Diagnostica per la conservazione dei beni culturali,M,21
+2019/2020,L-5,Filosofia,F,1868
+2019/2020,L-5,Filosofia,M,1627
+2019/2020,L-6,Geografia,F,94
+2019/2020,L-6,Geografia,M,105
+2019/2020,L-7,Ingegneria civile e ambientale,F,1395
+2019/2020,L-7,Ingegneria civile e ambientale,M,3171
+2019/2020,L-8,Ingegneria dell'informazione,F,3874
+2019/2020,L-8,Ingegneria dell'informazione,M,12622
+2019/2020,L-9,Ingegneria industriale,F,5906
+2019/2020,L-9,Ingegneria industriale,M,18837
+2019/2020,LM-13,Farmacia e farmacia industriale,F,4780
+2019/2020,LM-13,Farmacia e farmacia industriale,M,1785
+2019/2020,LM-41,Medicina e chirurgia,F,2576
+2019/2020,LM-41,Medicina e chirurgia,M,2234
+2019/2020,LM-42,Medicina veterinaria,F,172
+2019/2020,LM-42,Medicina veterinaria,M,60
+2019/2020,LM-46,Odontoiatria e protesi dentaria,F,158
+2019/2020,LM-46,Odontoiatria e protesi dentaria,M,191
+2019/2020,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1116
+2019/2020,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,734
+2019/2020,LM-85 bis,Scienze della formazione primaria,F,3134
+2019/2020,LM-85 bis,Scienze della formazione primaria,M,209
+2019/2020,LMG/01,Magistrali in giurisprudenza,F,10476
+2019/2020,LMG/01,Magistrali in giurisprudenza,M,5868
+2019/2020,LMR/02,Conservazione e restauro dei beni culturali,F,59
+2019/2020,LMR/02,Conservazione e restauro dei beni culturali,M,12
+2018/2019,L/DS,Scienze della difesa e della sicurezza,F,81
+2018/2019,L/DS,Scienze della difesa e della sicurezza,M,207
+2018/2019,L/GASTR,"Scienze, culture e politiche della gastronomia",F,93
+2018/2019,L/GASTR,"Scienze, culture e politiche della gastronomia",M,104
+2018/2019,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,8159
+2018/2019,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,2535
+2018/2019,L/SNT2,Professioni sanitarie della riabilitazione,F,1545
+2018/2019,L/SNT2,Professioni sanitarie della riabilitazione,M,644
+2018/2019,L/SNT3,Professioni sanitarie tecniche,F,1055
+2018/2019,L/SNT3,Professioni sanitarie tecniche,M,648
+2018/2019,L/SNT4,Professioni sanitarie della prevenzione,F,337
+2018/2019,L/SNT4,Professioni sanitarie della prevenzione,M,239
+2018/2019,L-1,Beni culturali,F,3491
+2018/2019,L-1,Beni culturali,M,1101
+2018/2019,L-10,Lettere,F,5810
+2018/2019,L-10,Lettere,M,2081
+2018/2019,L-11,Lingue e culture moderne,F,9770
+2018/2019,L-11,Lingue e culture moderne,M,2224
+2018/2019,L-12,Mediazione linguistica,F,7390
+2018/2019,L-12,Mediazione linguistica,M,1477
+2018/2019,L-13,Scienze biologiche,F,6406
+2018/2019,L-13,Scienze biologiche,M,2638
+2018/2019,L-14,Scienze dei servizi giuridici,F,2395
+2018/2019,L-14,Scienze dei servizi giuridici,M,1655
+2018/2019,L-15,Scienze del turismo,F,1883
+2018/2019,L-15,Scienze del turismo,M,741
+2018/2019,L-16,Scienze dell'amministrazione e dell'organizzazione,F,948
+2018/2019,L-16,Scienze dell'amministrazione e dell'organizzazione,M,714
+2018/2019,L-17,Scienze dell'architettura,F,1236
+2018/2019,L-17,Scienze dell'architettura,M,896
+2018/2019,L-18,Scienze dell'economia e della gestione aziendale,F,14176
+2018/2019,L-18,Scienze dell'economia e della gestione aziendale,M,18245
+2018/2019,L-19,Scienze dell'educazione e della formazione,F,10353
+2018/2019,L-19,Scienze dell'educazione e della formazione,M,962
+2018/2019,L-2,Biotecnologie,F,4998
+2018/2019,L-2,Biotecnologie,M,2448
+2018/2019,L-20,Scienze della comunicazione,F,6974
+2018/2019,L-20,Scienze della comunicazione,M,3598
+2018/2019,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,195
+2018/2019,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,245
+2018/2019,L-22,Scienze delle attività motorie e sportive,F,2649
+2018/2019,L-22,Scienze delle attività motorie e sportive,M,6791
+2018/2019,L-23,Scienze e tecniche dell'edilizia,F,373
+2018/2019,L-23,Scienze e tecniche dell'edilizia,M,584
+2018/2019,L-24,Scienze e tecniche psicologiche,F,6687
+2018/2019,L-24,Scienze e tecniche psicologiche,M,1809
+2018/2019,L-25,Scienze e tecnologie agrarie e forestali,F,965
+2018/2019,L-25,Scienze e tecnologie agrarie e forestali,M,2443
+2018/2019,L-26,Scienze e tecnologie alimentari,F,1515
+2018/2019,L-26,Scienze e tecnologie alimentari,M,1592
+2018/2019,L-27,Scienze e tecnologie chimiche,F,2389
+2018/2019,L-27,Scienze e tecnologie chimiche,M,2078
+2018/2019,L-28,Scienze e tecnologie della navigazione,F,44
+2018/2019,L-28,Scienze e tecnologie della navigazione,M,268
+2018/2019,L-29,Scienze e tecnologie farmaceutiche,F,1524
+2018/2019,L-29,Scienze e tecnologie farmaceutiche,M,560
+2018/2019,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,2026
+2018/2019,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,1021
+2018/2019,L-30,Scienze e tecnologie fisiche,F,1171
+2018/2019,L-30,Scienze e tecnologie fisiche,M,2270
+2018/2019,L-31,Scienze e tecnologie informatiche,F,853
+2018/2019,L-31,Scienze e tecnologie informatiche,M,6081
+2018/2019,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1918
+2018/2019,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1320
+2018/2019,L-33,Scienze economiche,F,4456
+2018/2019,L-33,Scienze economiche,M,6249
+2018/2019,L-34,Scienze geologiche,F,412
+2018/2019,L-34,Scienze geologiche,M,570
+2018/2019,L-35,Scienze matematiche,F,1669
+2018/2019,L-35,Scienze matematiche,M,1684
+2018/2019,L-36,Scienze politiche e delle relazioni internazionali,F,4832
+2018/2019,L-36,Scienze politiche e delle relazioni internazionali,M,4736
+2018/2019,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,350
+2018/2019,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,186
+2018/2019,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1176
+2018/2019,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,471
+2018/2019,L-39,Servizio sociale,F,3330
+2018/2019,L-39,Servizio sociale,M,318
+2018/2019,L-4,Disegno industriale,F,1702
+2018/2019,L-4,Disegno industriale,M,1120
+2018/2019,L-40,Sociologia,F,2016
+2018/2019,L-40,Sociologia,M,770
+2018/2019,L-41,Statistica,F,458
+2018/2019,L-41,Statistica,M,698
+2018/2019,L-42,Storia,F,609
+2018/2019,L-42,Storia,M,1062
+2018/2019,L-43,Diagnostica per la conservazione dei beni culturali,F,117
+2018/2019,L-43,Diagnostica per la conservazione dei beni culturali,M,24
+2018/2019,L-5,Filosofia,F,1637
+2018/2019,L-5,Filosofia,M,1549
+2018/2019,L-6,Geografia,F,59
+2018/2019,L-6,Geografia,M,79
+2018/2019,L-7,Ingegneria civile e ambientale,F,1274
+2018/2019,L-7,Ingegneria civile e ambientale,M,2924
+2018/2019,L-8,Ingegneria dell'informazione,F,3615
+2018/2019,L-8,Ingegneria dell'informazione,M,12255
+2018/2019,L-9,Ingegneria industriale,F,5351
+2018/2019,L-9,Ingegneria industriale,M,17566
+2018/2019,LM-13,Farmacia e farmacia industriale,F,4812
+2018/2019,LM-13,Farmacia e farmacia industriale,M,1840
+2018/2019,LM-41,Medicina e chirurgia,F,2189
+2018/2019,LM-41,Medicina e chirurgia,M,1904
+2018/2019,LM-42,Medicina veterinaria,F,168
+2018/2019,LM-42,Medicina veterinaria,M,81
+2018/2019,LM-46,Odontoiatria e protesi dentaria,F,174
+2018/2019,LM-46,Odontoiatria e protesi dentaria,M,208
+2018/2019,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1088
+2018/2019,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,714
+2018/2019,LM-85 bis,Scienze della formazione primaria,F,3086
+2018/2019,LM-85 bis,Scienze della formazione primaria,M,212
+2018/2019,LMG/01,Magistrali in giurisprudenza,F,10394
+2018/2019,LMG/01,Magistrali in giurisprudenza,M,6202
+2018/2019,LMR/02,Conservazione e restauro dei beni culturali,F,61
+2018/2019,LMR/02,Conservazione e restauro dei beni culturali,M,9
+2017/2018,DS1,Scienze della difesa e della sicurezza,M,5
+2017/2018,L/DS,Scienze della difesa e della sicurezza,F,57
+2017/2018,L/DS,Scienze della difesa e della sicurezza,M,209
+2017/2018,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,7886
+2017/2018,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,2561
+2017/2018,L/SNT2,Professioni sanitarie della riabilitazione,F,1466
+2017/2018,L/SNT2,Professioni sanitarie della riabilitazione,M,637
+2017/2018,L/SNT3,Professioni sanitarie tecniche,F,1059
+2017/2018,L/SNT3,Professioni sanitarie tecniche,M,611
+2017/2018,L/SNT4,Professioni sanitarie della prevenzione,F,280
+2017/2018,L/SNT4,Professioni sanitarie della prevenzione,M,222
+2017/2018,L-1,Beni culturali,F,3814
+2017/2018,L-1,Beni culturali,M,1176
+2017/2018,L-10,Lettere,F,5524
+2017/2018,L-10,Lettere,M,2032
+2017/2018,L-11,Lingue e culture moderne,F,10083
+2017/2018,L-11,Lingue e culture moderne,M,2415
+2017/2018,L-12,Mediazione linguistica,F,7362
+2017/2018,L-12,Mediazione linguistica,M,1436
+2017/2018,L-13,Scienze biologiche,F,6975
+2017/2018,L-13,Scienze biologiche,M,2778
+2017/2018,L-14,Scienze dei servizi giuridici,F,2181
+2017/2018,L-14,Scienze dei servizi giuridici,M,1683
+2017/2018,L-15,Scienze del turismo,F,1797
+2017/2018,L-15,Scienze del turismo,M,661
+2017/2018,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1026
+2017/2018,L-16,Scienze dell'amministrazione e dell'organizzazione,M,788
+2017/2018,L-17,Scienze dell'architettura,F,1472
+2017/2018,L-17,Scienze dell'architettura,M,1005
+2017/2018,L-18,Scienze dell'economia e della gestione aziendale,F,13933
+2017/2018,L-18,Scienze dell'economia e della gestione aziendale,M,17583
+2017/2018,L-19,Scienze dell'educazione e della formazione,F,9609
+2017/2018,L-19,Scienze dell'educazione e della formazione,M,803
+2017/2018,L-2,Biotecnologie,F,4541
+2017/2018,L-2,Biotecnologie,M,2232
+2017/2018,L-20,Scienze della comunicazione,F,6085
+2017/2018,L-20,Scienze della comunicazione,M,3432
+2017/2018,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,178
+2017/2018,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,237
+2017/2018,L-22,Scienze delle attività motorie e sportive,F,2380
+2017/2018,L-22,Scienze delle attività motorie e sportive,M,5858
+2017/2018,L-23,Scienze e tecniche dell'edilizia,F,304
+2017/2018,L-23,Scienze e tecniche dell'edilizia,M,519
+2017/2018,L-24,Scienze e tecniche psicologiche,F,6716
+2017/2018,L-24,Scienze e tecniche psicologiche,M,1863
+2017/2018,L-25,Scienze e tecnologie agrarie e forestali,F,1001
+2017/2018,L-25,Scienze e tecnologie agrarie e forestali,M,2573
+2017/2018,L-26,Scienze e tecnologie alimentari,F,1635
+2017/2018,L-26,Scienze e tecnologie alimentari,M,1551
+2017/2018,L-27,Scienze e tecnologie chimiche,F,2137
+2017/2018,L-27,Scienze e tecnologie chimiche,M,2022
+2017/2018,L-28,Scienze e tecnologie della navigazione,F,44
+2017/2018,L-28,Scienze e tecnologie della navigazione,M,272
+2017/2018,L-29,Scienze e tecnologie farmaceutiche,F,1495
+2017/2018,L-29,Scienze e tecnologie farmaceutiche,M,511
+2017/2018,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,1937
+2017/2018,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,980
+2017/2018,L-30,Scienze e tecnologie fisiche,F,1152
+2017/2018,L-30,Scienze e tecnologie fisiche,M,2476
+2017/2018,L-31,Scienze e tecnologie informatiche,F,871
+2017/2018,L-31,Scienze e tecnologie informatiche,M,6162
+2017/2018,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1483
+2017/2018,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1141
+2017/2018,L-33,Scienze economiche,F,4277
+2017/2018,L-33,Scienze economiche,M,6162
+2017/2018,L-34,Scienze geologiche,F,489
+2017/2018,L-34,Scienze geologiche,M,750
+2017/2018,L-35,Scienze matematiche,F,1563
+2017/2018,L-35,Scienze matematiche,M,1459
+2017/2018,L-36,Scienze politiche e delle relazioni internazionali,F,4378
+2017/2018,L-36,Scienze politiche e delle relazioni internazionali,M,4381
+2017/2018,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,322
+2017/2018,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,214
+2017/2018,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1220
+2017/2018,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,444
+2017/2018,L-39,Servizio sociale,F,2973
+2017/2018,L-39,Servizio sociale,M,331
+2017/2018,L-4,Disegno industriale,F,1617
+2017/2018,L-4,Disegno industriale,M,1010
+2017/2018,L-40,Sociologia,F,2057
+2017/2018,L-40,Sociologia,M,697
+2017/2018,L-41,Statistica,F,406
+2017/2018,L-41,Statistica,M,683
+2017/2018,L-42,Storia,F,569
+2017/2018,L-42,Storia,M,1042
+2017/2018,L-43,Diagnostica per la conservazione dei beni culturali,F,182
+2017/2018,L-43,Diagnostica per la conservazione dei beni culturali,M,41
+2017/2018,L-5,Filosofia,F,1649
+2017/2018,L-5,Filosofia,M,1509
+2017/2018,L-6,Geografia,F,59
+2017/2018,L-6,Geografia,M,92
+2017/2018,L-7,Ingegneria civile e ambientale,F,1194
+2017/2018,L-7,Ingegneria civile e ambientale,M,3108
+2017/2018,L-8,Ingegneria dell'informazione,F,3354
+2017/2018,L-8,Ingegneria dell'informazione,M,12126
+2017/2018,L-9,Ingegneria industriale,F,5015
+2017/2018,L-9,Ingegneria industriale,M,17292
+2017/2018,LM-13,Farmacia e farmacia industriale,F,4891
+2017/2018,LM-13,Farmacia e farmacia industriale,M,1896
+2017/2018,LM-41,Medicina e chirurgia,F,2088
+2017/2018,LM-41,Medicina e chirurgia,M,1836
+2017/2018,LM-42,Medicina veterinaria,F,113
+2017/2018,LM-42,Medicina veterinaria,M,69
+2017/2018,LM-46,Odontoiatria e protesi dentaria,F,160
+2017/2018,LM-46,Odontoiatria e protesi dentaria,M,177
+2017/2018,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1478
+2017/2018,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,989
+2017/2018,LM-85 bis,Scienze della formazione primaria,F,3268
+2017/2018,LM-85 bis,Scienze della formazione primaria,M,186
+2017/2018,LMG/01,Magistrali in giurisprudenza,F,10564
+2017/2018,LMG/01,Magistrali in giurisprudenza,M,6557
+2017/2018,LMR/02,Conservazione e restauro dei beni culturali,F,68
+2017/2018,LMR/02,Conservazione e restauro dei beni culturali,M,20
+2016/2017,8,Ingegneria civile e ambientale,F,1
+2016/2017,DS1,Scienze della difesa e della sicurezza,F,48
+2016/2017,DS1,Scienze della difesa e della sicurezza,M,165
+2016/2017,L/DS,Scienze della difesa e della sicurezza,F,38
+2016/2017,L/DS,Scienze della difesa e della sicurezza,M,83
+2016/2017,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,7913
+2016/2017,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,2743
+2016/2017,L/SNT2,Professioni sanitarie della riabilitazione,F,1648
+2016/2017,L/SNT2,Professioni sanitarie della riabilitazione,M,733
+2016/2017,L/SNT3,Professioni sanitarie tecniche,F,1086
+2016/2017,L/SNT3,Professioni sanitarie tecniche,M,696
+2016/2017,L/SNT4,Professioni sanitarie della prevenzione,F,310
+2016/2017,L/SNT4,Professioni sanitarie della prevenzione,M,258
+2016/2017,L-1,Beni culturali,F,3620
+2016/2017,L-1,Beni culturali,M,1084
+2016/2017,L-10,Lettere,F,5131
+2016/2017,L-10,Lettere,M,2067
+2016/2017,L-11,Lingue e culture moderne,F,10285
+2016/2017,L-11,Lingue e culture moderne,M,2384
+2016/2017,L-12,Mediazione linguistica,F,7222
+2016/2017,L-12,Mediazione linguistica,M,1492
+2016/2017,L-13,Scienze biologiche,F,5908
+2016/2017,L-13,Scienze biologiche,M,2486
+2016/2017,L-14,Scienze dei servizi giuridici,F,2210
+2016/2017,L-14,Scienze dei servizi giuridici,M,1474
+2016/2017,L-15,Scienze del turismo,F,1674
+2016/2017,L-15,Scienze del turismo,M,582
+2016/2017,L-16,Scienze dell'amministrazione e dell'organizzazione,F,861
+2016/2017,L-16,Scienze dell'amministrazione e dell'organizzazione,M,786
+2016/2017,L-17,Scienze dell'architettura,F,1507
+2016/2017,L-17,Scienze dell'architettura,M,1106
+2016/2017,L-18,Scienze dell'economia e della gestione aziendale,F,13463
+2016/2017,L-18,Scienze dell'economia e della gestione aziendale,M,16904
+2016/2017,L-19,Scienze dell'educazione e della formazione,F,9327
+2016/2017,L-19,Scienze dell'educazione e della formazione,M,834
+2016/2017,L-2,Biotecnologie,F,3898
+2016/2017,L-2,Biotecnologie,M,2091
+2016/2017,L-20,Scienze della comunicazione,F,5785
+2016/2017,L-20,Scienze della comunicazione,M,3157
+2016/2017,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,216
+2016/2017,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,261
+2016/2017,L-22,Scienze delle attività motorie e sportive,F,2280
+2016/2017,L-22,Scienze delle attività motorie e sportive,M,5664
+2016/2017,L-23,Scienze e tecniche dell'edilizia,F,367
+2016/2017,L-23,Scienze e tecniche dell'edilizia,M,511
+2016/2017,L-24,Scienze e tecniche psicologiche,F,6625
+2016/2017,L-24,Scienze e tecniche psicologiche,M,1868
+2016/2017,L-25,Scienze e tecnologie agrarie e forestali,F,1112
+2016/2017,L-25,Scienze e tecnologie agrarie e forestali,M,2733
+2016/2017,L-26,Scienze e tecnologie alimentari,F,1654
+2016/2017,L-26,Scienze e tecnologie alimentari,M,1518
+2016/2017,L-27,Scienze e tecnologie chimiche,F,2127
+2016/2017,L-27,Scienze e tecnologie chimiche,M,2027
+2016/2017,L-28,Scienze e tecnologie della navigazione,F,30
+2016/2017,L-28,Scienze e tecnologie della navigazione,M,175
+2016/2017,L-29,Scienze e tecnologie farmaceutiche,F,1613
+2016/2017,L-29,Scienze e tecnologie farmaceutiche,M,581
+2016/2017,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,1742
+2016/2017,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,959
+2016/2017,L-30,Scienze e tecnologie fisiche,F,1260
+2016/2017,L-30,Scienze e tecnologie fisiche,M,2557
+2016/2017,L-31,Scienze e tecnologie informatiche,F,971
+2016/2017,L-31,Scienze e tecnologie informatiche,M,5800
+2016/2017,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1832
+2016/2017,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1314
+2016/2017,L-33,Scienze economiche,F,4115
+2016/2017,L-33,Scienze economiche,M,5953
+2016/2017,L-34,Scienze geologiche,F,467
+2016/2017,L-34,Scienze geologiche,M,787
+2016/2017,L-35,Scienze matematiche,F,1437
+2016/2017,L-35,Scienze matematiche,M,1366
+2016/2017,L-36,Scienze politiche e delle relazioni internazionali,F,4519
+2016/2017,L-36,Scienze politiche e delle relazioni internazionali,M,4513
+2016/2017,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,406
+2016/2017,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,237
+2016/2017,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1316
+2016/2017,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,564
+2016/2017,L-39,Servizio sociale,F,2750
+2016/2017,L-39,Servizio sociale,M,318
+2016/2017,L-4,Disegno industriale,F,1625
+2016/2017,L-4,Disegno industriale,M,1034
+2016/2017,L-40,Sociologia,F,1975
+2016/2017,L-40,Sociologia,M,763
+2016/2017,L-41,Statistica,F,447
+2016/2017,L-41,Statistica,M,635
+2016/2017,L-42,Storia,F,672
+2016/2017,L-42,Storia,M,1082
+2016/2017,L-43,Diagnostica per la conservazione dei beni culturali,F,152
+2016/2017,L-43,Diagnostica per la conservazione dei beni culturali,M,38
+2016/2017,L-5,Filosofia,F,1633
+2016/2017,L-5,Filosofia,M,1541
+2016/2017,L-6,Geografia,F,99
+2016/2017,L-6,Geografia,M,103
+2016/2017,L-7,Ingegneria civile e ambientale,F,1278
+2016/2017,L-7,Ingegneria civile e ambientale,M,3483
+2016/2017,L-8,Ingegneria dell'informazione,F,3267
+2016/2017,L-8,Ingegneria dell'informazione,M,11561
+2016/2017,L-9,Ingegneria industriale,F,4935
+2016/2017,L-9,Ingegneria industriale,M,17145
+2016/2017,LM-13,Farmacia e farmacia industriale,F,5375
+2016/2017,LM-13,Farmacia e farmacia industriale,M,2060
+2016/2017,LM-41,Medicina e chirurgia,F,2265
+2016/2017,LM-41,Medicina e chirurgia,M,2031
+2016/2017,LM-42,Medicina veterinaria,F,147
+2016/2017,LM-42,Medicina veterinaria,M,66
+2016/2017,LM-46,Odontoiatria e protesi dentaria,F,144
+2016/2017,LM-46,Odontoiatria e protesi dentaria,M,184
+2016/2017,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1493
+2016/2017,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,1072
+2016/2017,LM-85 bis,Scienze della formazione primaria,F,2866
+2016/2017,LM-85 bis,Scienze della formazione primaria,M,145
+2016/2017,LMG/01,Magistrali in giurisprudenza,F,10894
+2016/2017,LMG/01,Magistrali in giurisprudenza,M,6620
+2016/2017,LMR/02,Conservazione e restauro dei beni culturali,F,64
+2016/2017,LMR/02,Conservazione e restauro dei beni culturali,M,9
+2015/2016,DS1,Scienze della difesa e della sicurezza,F,48
+2015/2016,DS1,Scienze della difesa e della sicurezza,M,165
+2015/2016,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,8421
+2015/2016,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,2995
+2015/2016,L/SNT2,Professioni sanitarie della riabilitazione,F,1608
+2015/2016,L/SNT2,Professioni sanitarie della riabilitazione,M,777
+2015/2016,L/SNT3,Professioni sanitarie tecniche,F,1180
+2015/2016,L/SNT3,Professioni sanitarie tecniche,M,761
+2015/2016,L/SNT4,Professioni sanitarie della prevenzione,F,331
+2015/2016,L/SNT4,Professioni sanitarie della prevenzione,M,274
+2015/2016,L-1,Beni culturali,F,3082
+2015/2016,L-1,Beni culturali,M,1013
+2015/2016,L-10,Lettere,F,4965
+2015/2016,L-10,Lettere,M,1887
+2015/2016,L-11,Lingue e culture moderne,F,10094
+2015/2016,L-11,Lingue e culture moderne,M,2385
+2015/2016,L-12,Mediazione linguistica,F,7221
+2015/2016,L-12,Mediazione linguistica,M,1495
+2015/2016,L-13,Scienze biologiche,F,5951
+2015/2016,L-13,Scienze biologiche,M,2446
+2015/2016,L-14,Scienze dei servizi giuridici,F,1738
+2015/2016,L-14,Scienze dei servizi giuridici,M,1170
+2015/2016,L-15,Scienze del turismo,F,1776
+2015/2016,L-15,Scienze del turismo,M,535
+2015/2016,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1058
+2015/2016,L-16,Scienze dell'amministrazione e dell'organizzazione,M,974
+2015/2016,L-17,Scienze dell'architettura,F,1428
+2015/2016,L-17,Scienze dell'architettura,M,1105
+2015/2016,L-18,Scienze dell'economia e della gestione aziendale,F,12563
+2015/2016,L-18,Scienze dell'economia e della gestione aziendale,M,15855
+2015/2016,L-19,Scienze dell'educazione e della formazione,F,8283
+2015/2016,L-19,Scienze dell'educazione e della formazione,M,726
+2015/2016,L-2,Biotecnologie,F,3168
+2015/2016,L-2,Biotecnologie,M,1771
+2015/2016,L-20,Scienze della comunicazione,F,5131
+2015/2016,L-20,Scienze della comunicazione,M,2652
+2015/2016,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,238
+2015/2016,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,335
+2015/2016,L-22,Scienze delle attività motorie e sportive,F,1828
+2015/2016,L-22,Scienze delle attività motorie e sportive,M,4544
+2015/2016,L-23,Scienze e tecniche dell'edilizia,F,407
+2015/2016,L-23,Scienze e tecniche dell'edilizia,M,618
+2015/2016,L-24,Scienze e tecniche psicologiche,F,6110
+2015/2016,L-24,Scienze e tecniche psicologiche,M,1760
+2015/2016,L-25,Scienze e tecnologie agrarie e forestali,F,1193
+2015/2016,L-25,Scienze e tecnologie agrarie e forestali,M,2764
+2015/2016,L-26,Scienze e tecnologie alimentari,F,1756
+2015/2016,L-26,Scienze e tecnologie alimentari,M,1628
+2015/2016,L-27,Scienze e tecnologie chimiche,F,2059
+2015/2016,L-27,Scienze e tecnologie chimiche,M,1985
+2015/2016,L-28,Scienze e tecnologie della navigazione,F,35
+2015/2016,L-28,Scienze e tecnologie della navigazione,M,172
+2015/2016,L-29,Scienze e tecnologie farmaceutiche,F,1496
+2015/2016,L-29,Scienze e tecnologie farmaceutiche,M,438
+2015/2016,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,1557
+2015/2016,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,873
+2015/2016,L-30,Scienze e tecnologie fisiche,F,1109
+2015/2016,L-30,Scienze e tecnologie fisiche,M,2506
+2015/2016,L-31,Scienze e tecnologie informatiche,F,805
+2015/2016,L-31,Scienze e tecnologie informatiche,M,5274
+2015/2016,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1484
+2015/2016,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1138
+2015/2016,L-33,Scienze economiche,F,4127
+2015/2016,L-33,Scienze economiche,M,5637
+2015/2016,L-34,Scienze geologiche,F,448
+2015/2016,L-34,Scienze geologiche,M,793
+2015/2016,L-35,Scienze matematiche,F,1287
+2015/2016,L-35,Scienze matematiche,M,1192
+2015/2016,L-36,Scienze politiche e delle relazioni internazionali,F,4408
+2015/2016,L-36,Scienze politiche e delle relazioni internazionali,M,4230
+2015/2016,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,354
+2015/2016,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,208
+2015/2016,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1289
+2015/2016,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,546
+2015/2016,L-39,Servizio sociale,F,2628
+2015/2016,L-39,Servizio sociale,M,258
+2015/2016,L-4,Disegno industriale,F,1318
+2015/2016,L-4,Disegno industriale,M,892
+2015/2016,L-40,Sociologia,F,1889
+2015/2016,L-40,Sociologia,M,669
+2015/2016,L-41,Statistica,F,383
+2015/2016,L-41,Statistica,M,479
+2015/2016,L-42,Storia,F,637
+2015/2016,L-42,Storia,M,1020
+2015/2016,L-43,Diagnostica per la conservazione dei beni culturali,F,170
+2015/2016,L-43,Diagnostica per la conservazione dei beni culturali,M,54
+2015/2016,L-5,Filosofia,F,1483
+2015/2016,L-5,Filosofia,M,1409
+2015/2016,L-6,Geografia,F,84
+2015/2016,L-6,Geografia,M,91
+2015/2016,L-7,Ingegneria civile e ambientale,F,1498
+2015/2016,L-7,Ingegneria civile e ambientale,M,3540
+2015/2016,L-8,Ingegneria dell'informazione,F,2996
+2015/2016,L-8,Ingegneria dell'informazione,M,10955
+2015/2016,L-9,Ingegneria industriale,F,4727
+2015/2016,L-9,Ingegneria industriale,M,16354
+2015/2016,LM-13,Farmacia e farmacia industriale,F,4881
+2015/2016,LM-13,Farmacia e farmacia industriale,M,1838
+2015/2016,LM-41,Medicina e chirurgia,F,2147
+2015/2016,LM-41,Medicina e chirurgia,M,2121
+2015/2016,LM-42,Medicina veterinaria,F,179
+2015/2016,LM-42,Medicina veterinaria,M,95
+2015/2016,LM-46,Odontoiatria e protesi dentaria,F,134
+2015/2016,LM-46,Odontoiatria e protesi dentaria,M,184
+2015/2016,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1578
+2015/2016,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,1138
+2015/2016,LM-85 bis,Scienze della formazione primaria,F,2875
+2015/2016,LM-85 bis,Scienze della formazione primaria,M,143
+2015/2016,LMG/01,Magistrali in giurisprudenza,F,11035
+2015/2016,LMG/01,Magistrali in giurisprudenza,M,6728
+2015/2016,LMR/02,Conservazione e restauro dei beni culturali,F,59
+2015/2016,LMR/02,Conservazione e restauro dei beni culturali,M,2
+2014/2015,14/S,Specialistiche in farmacia e farmacia industriale,F,1
+2014/2015,14/S,Specialistiche in farmacia e farmacia industriale,M,1
+2014/2015,18-bis,Scienze della Formazione Primaria - Quadriennale,F,2
+2014/2015,46/S,Specialistiche in medicina e chirurgia,F,1
+2014/2015,DS1,Scienze della difesa e della sicurezza,F,44
+2014/2015,DS1,Scienze della difesa e della sicurezza,M,169
+2014/2015,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,8257
+2014/2015,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3009
+2014/2015,L/SNT2,Professioni sanitarie della riabilitazione,F,1704
+2014/2015,L/SNT2,Professioni sanitarie della riabilitazione,M,743
+2014/2015,L/SNT3,Professioni sanitarie tecniche,F,1259
+2014/2015,L/SNT3,Professioni sanitarie tecniche,M,796
+2014/2015,L/SNT4,Professioni sanitarie della prevenzione,F,311
+2014/2015,L/SNT4,Professioni sanitarie della prevenzione,M,280
+2014/2015,L-1,Beni culturali,F,3166
+2014/2015,L-1,Beni culturali,M,935
+2014/2015,L-10,Lettere,F,4847
+2014/2015,L-10,Lettere,M,1970
+2014/2015,L-11,Lingue e culture moderne,F,9943
+2014/2015,L-11,Lingue e culture moderne,M,2471
+2014/2015,L-12,Mediazione linguistica,F,7052
+2014/2015,L-12,Mediazione linguistica,M,1477
+2014/2015,L-13,Scienze biologiche,F,5458
+2014/2015,L-13,Scienze biologiche,M,2280
+2014/2015,L-14,Scienze dei servizi giuridici,F,1645
+2014/2015,L-14,Scienze dei servizi giuridici,M,1219
+2014/2015,L-15,Scienze del turismo,F,1714
+2014/2015,L-15,Scienze del turismo,M,633
+2014/2015,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1167
+2014/2015,L-16,Scienze dell'amministrazione e dell'organizzazione,M,1036
+2014/2015,L-17,Scienze dell'architettura,F,1738
+2014/2015,L-17,Scienze dell'architettura,M,1191
+2014/2015,L-18,Scienze dell'economia e della gestione aziendale,F,12265
+2014/2015,L-18,Scienze dell'economia e della gestione aziendale,M,15050
+2014/2015,L-19,Scienze dell'educazione e della formazione,F,8804
+2014/2015,L-19,Scienze dell'educazione e della formazione,M,708
+2014/2015,L-2,Biotecnologie,F,2387
+2014/2015,L-2,Biotecnologie,M,1346
+2014/2015,L-20,Scienze della comunicazione,F,4803
+2014/2015,L-20,Scienze della comunicazione,M,2389
+2014/2015,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,265
+2014/2015,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,321
+2014/2015,L-22,Scienze delle attività motorie e sportive,F,1678
+2014/2015,L-22,Scienze delle attività motorie e sportive,M,4281
+2014/2015,L-23,Scienze e tecniche dell'edilizia,F,424
+2014/2015,L-23,Scienze e tecniche dell'edilizia,M,793
+2014/2015,L-24,Scienze e tecniche psicologiche,F,5775
+2014/2015,L-24,Scienze e tecniche psicologiche,M,1607
+2014/2015,L-25,Scienze e tecnologie agrarie e forestali,F,1153
+2014/2015,L-25,Scienze e tecnologie agrarie e forestali,M,2724
+2014/2015,L-26,Scienze e tecnologie alimentari,F,1496
+2014/2015,L-26,Scienze e tecnologie alimentari,M,1463
+2014/2015,L-27,Scienze e tecnologie chimiche,F,1513
+2014/2015,L-27,Scienze e tecnologie chimiche,M,1733
+2014/2015,L-28,Scienze e tecnologie della navigazione,F,36
+2014/2015,L-28,Scienze e tecnologie della navigazione,M,171
+2014/2015,L-29,Scienze e tecnologie farmaceutiche,F,994
+2014/2015,L-29,Scienze e tecnologie farmaceutiche,M,332
+2014/2015,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,1472
+2014/2015,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,882
+2014/2015,L-30,Scienze e tecnologie fisiche,F,917
+2014/2015,L-30,Scienze e tecnologie fisiche,M,1972
+2014/2015,L-31,Scienze e tecnologie informatiche,F,759
+2014/2015,L-31,Scienze e tecnologie informatiche,M,4743
+2014/2015,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1319
+2014/2015,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1051
+2014/2015,L-33,Scienze economiche,F,4093
+2014/2015,L-33,Scienze economiche,M,5444
+2014/2015,L-34,Scienze geologiche,F,477
+2014/2015,L-34,Scienze geologiche,M,765
+2014/2015,L-35,Scienze matematiche,F,1195
+2014/2015,L-35,Scienze matematiche,M,1003
+2014/2015,L-36,Scienze politiche e delle relazioni internazionali,F,4256
+2014/2015,L-36,Scienze politiche e delle relazioni internazionali,M,3998
+2014/2015,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,418
+2014/2015,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,230
+2014/2015,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1231
+2014/2015,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,507
+2014/2015,L-39,Servizio sociale,F,2883
+2014/2015,L-39,Servizio sociale,M,304
+2014/2015,L-4,Disegno industriale,F,1251
+2014/2015,L-4,Disegno industriale,M,777
+2014/2015,L-40,Sociologia,F,1767
+2014/2015,L-40,Sociologia,M,607
+2014/2015,L-41,Statistica,F,480
+2014/2015,L-41,Statistica,M,637
+2014/2015,L-42,Storia,F,510
+2014/2015,L-42,Storia,M,905
+2014/2015,L-43,Diagnostica per la conservazione dei beni culturali,F,175
+2014/2015,L-43,Diagnostica per la conservazione dei beni culturali,M,46
+2014/2015,L-5,Filosofia,F,1336
+2014/2015,L-5,Filosofia,M,1369
+2014/2015,L-6,Geografia,F,72
+2014/2015,L-6,Geografia,M,69
+2014/2015,L-7,Ingegneria civile e ambientale,F,1620
+2014/2015,L-7,Ingegneria civile e ambientale,M,3821
+2014/2015,L-8,Ingegneria dell'informazione,F,2811
+2014/2015,L-8,Ingegneria dell'informazione,M,10131
+2014/2015,L-9,Ingegneria industriale,F,4365
+2014/2015,L-9,Ingegneria industriale,M,15170
+2014/2015,LM-13,Farmacia e farmacia industriale,F,4417
+2014/2015,LM-13,Farmacia e farmacia industriale,M,1806
+2014/2015,LM-41,Medicina e chirurgia,F,4055
+2014/2015,LM-41,Medicina e chirurgia,M,3854
+2014/2015,LM-42,Medicina veterinaria,F,269
+2014/2015,LM-42,Medicina veterinaria,M,138
+2014/2015,LM-46,Odontoiatria e protesi dentaria,F,269
+2014/2015,LM-46,Odontoiatria e protesi dentaria,M,373
+2014/2015,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1856
+2014/2015,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,1299
+2014/2015,LM-85 bis,Scienze della formazione primaria,F,2557
+2014/2015,LM-85 bis,Scienze della formazione primaria,M,146
+2014/2015,LMG/01,Magistrali in giurisprudenza,F,11901
+2014/2015,LMG/01,Magistrali in giurisprudenza,M,7154
+2014/2015,LMR/02,Conservazione e restauro dei beni culturali,F,53
+2014/2015,LMR/02,Conservazione e restauro dei beni culturali,M,7
+2013/2014,14/S,Specialistiche in farmacia e farmacia industriale,F,11
+2013/2014,14/S,Specialistiche in farmacia e farmacia industriale,M,4
+2013/2014,18-bis,Scienze della Formazione Primaria - Quadriennale,F,1
+2013/2014,33,Scienze delle attivita motorie e sportive,F,1
+2013/2014,4/S-cu,Scienze dell'architettura e dell'ingegneria edile - Ciclo Unico,F,3
+2013/2014,4/S-cu,Scienze dell'architettura e dell'ingegneria edile - Ciclo Unico,M,8
+2013/2014,46/S,Specialistiche in medicina e chirurgia,F,33
+2013/2014,46/S,Specialistiche in medicina e chirurgia,M,5
+2013/2014,52/S,Specialistiche in odontoiatria e protesi dentaria,F,2
+2013/2014,52/S,Specialistiche in odontoiatria e protesi dentaria,M,1
+2013/2014,8,Ingegneria civile e ambientale,M,1
+2013/2014,DS1,Scienze della difesa e della sicurezza,F,61
+2013/2014,DS1,Scienze della difesa e della sicurezza,M,203
+2013/2014,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,7707
+2013/2014,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3153
+2013/2014,L/SNT2,Professioni sanitarie della riabilitazione,F,1543
+2013/2014,L/SNT2,Professioni sanitarie della riabilitazione,M,691
+2013/2014,L/SNT3,Professioni sanitarie tecniche,F,1237
+2013/2014,L/SNT3,Professioni sanitarie tecniche,M,783
+2013/2014,L/SNT4,Professioni sanitarie della prevenzione,F,314
+2013/2014,L/SNT4,Professioni sanitarie della prevenzione,M,271
+2013/2014,L-1,Beni culturali,F,3070
+2013/2014,L-1,Beni culturali,M,936
+2013/2014,L-10,Lettere,F,4715
+2013/2014,L-10,Lettere,M,1789
+2013/2014,L-11,Lingue e culture moderne,F,9686
+2013/2014,L-11,Lingue e culture moderne,M,2545
+2013/2014,L-12,Mediazione linguistica,F,6633
+2013/2014,L-12,Mediazione linguistica,M,1432
+2013/2014,L-13,Scienze biologiche,F,6034
+2013/2014,L-13,Scienze biologiche,M,2432
+2013/2014,L-14,Scienze dei servizi giuridici,F,1667
+2013/2014,L-14,Scienze dei servizi giuridici,M,1249
+2013/2014,L-15,Scienze del turismo,F,1640
+2013/2014,L-15,Scienze del turismo,M,614
+2013/2014,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1180
+2013/2014,L-16,Scienze dell'amministrazione e dell'organizzazione,M,1018
+2013/2014,L-17,Scienze dell'architettura,F,1526
+2013/2014,L-17,Scienze dell'architettura,M,1290
+2013/2014,L-18,Scienze dell'economia e della gestione aziendale,F,12298
+2013/2014,L-18,Scienze dell'economia e della gestione aziendale,M,14505
+2013/2014,L-19,Scienze dell'educazione e della formazione,F,9014
+2013/2014,L-19,Scienze dell'educazione e della formazione,M,876
+2013/2014,L-2,Biotecnologie,F,2504
+2013/2014,L-2,Biotecnologie,M,1465
+2013/2014,L-20,Scienze della comunicazione,F,4624
+2013/2014,L-20,Scienze della comunicazione,M,2345
+2013/2014,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,179
+2013/2014,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,257
+2013/2014,L-22,Scienze delle attività motorie e sportive,F,1869
+2013/2014,L-22,Scienze delle attività motorie e sportive,M,4218
+2013/2014,L-23,Scienze e tecniche dell'edilizia,F,573
+2013/2014,L-23,Scienze e tecniche dell'edilizia,M,892
+2013/2014,L-24,Scienze e tecniche psicologiche,F,6291
+2013/2014,L-24,Scienze e tecniche psicologiche,M,1776
+2013/2014,L-25,Scienze e tecnologie agrarie e forestali,F,1409
+2013/2014,L-25,Scienze e tecnologie agrarie e forestali,M,2879
+2013/2014,L-26,Scienze e tecnologie alimentari,F,2071
+2013/2014,L-26,Scienze e tecnologie alimentari,M,1519
+2013/2014,L-27,Scienze e tecnologie chimiche,F,1727
+2013/2014,L-27,Scienze e tecnologie chimiche,M,1832
+2013/2014,L-28,Scienze e tecnologie della navigazione,F,42
+2013/2014,L-28,Scienze e tecnologie della navigazione,M,146
+2013/2014,L-29,Scienze e tecnologie farmaceutiche,F,1266
+2013/2014,L-29,Scienze e tecnologie farmaceutiche,M,436
+2013/2014,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,1410
+2013/2014,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,732
+2013/2014,L-30,Scienze e tecnologie fisiche,F,911
+2013/2014,L-30,Scienze e tecnologie fisiche,M,1922
+2013/2014,L-31,Scienze e tecnologie informatiche,F,743
+2013/2014,L-31,Scienze e tecnologie informatiche,M,4475
+2013/2014,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1445
+2013/2014,L-32,Scienze e tecnologie per l'ambiente e la natura,M,980
+2013/2014,L-33,Scienze economiche,F,4481
+2013/2014,L-33,Scienze economiche,M,5751
+2013/2014,L-34,Scienze geologiche,F,531
+2013/2014,L-34,Scienze geologiche,M,846
+2013/2014,L-35,Scienze matematiche,F,1163
+2013/2014,L-35,Scienze matematiche,M,1075
+2013/2014,L-36,Scienze politiche e delle relazioni internazionali,F,4182
+2013/2014,L-36,Scienze politiche e delle relazioni internazionali,M,3717
+2013/2014,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,371
+2013/2014,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,265
+2013/2014,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1153
+2013/2014,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,489
+2013/2014,L-39,Servizio sociale,F,2893
+2013/2014,L-39,Servizio sociale,M,290
+2013/2014,L-4,Disegno industriale,F,1216
+2013/2014,L-4,Disegno industriale,M,725
+2013/2014,L-40,Sociologia,F,1783
+2013/2014,L-40,Sociologia,M,568
+2013/2014,L-41,Statistica,F,434
+2013/2014,L-41,Statistica,M,555
+2013/2014,L-42,Storia,F,581
+2013/2014,L-42,Storia,M,932
+2013/2014,L-43,Diagnostica per la conservazione dei beni culturali,F,164
+2013/2014,L-43,Diagnostica per la conservazione dei beni culturali,M,46
+2013/2014,L-5,Filosofia,F,1373
+2013/2014,L-5,Filosofia,M,1260
+2013/2014,L-6,Geografia,F,71
+2013/2014,L-6,Geografia,M,70
+2013/2014,L-7,Ingegneria civile e ambientale,F,1971
+2013/2014,L-7,Ingegneria civile e ambientale,M,4518
+2013/2014,L-8,Ingegneria dell'informazione,F,2794
+2013/2014,L-8,Ingegneria dell'informazione,M,9624
+2013/2014,L-9,Ingegneria industriale,F,3911
+2013/2014,L-9,Ingegneria industriale,M,14689
+2013/2014,LM-13,Farmacia e farmacia industriale,F,4529
+2013/2014,LM-13,Farmacia e farmacia industriale,M,1887
+2013/2014,LM-41,Medicina e chirurgia,F,2345
+2013/2014,LM-41,Medicina e chirurgia,M,2369
+2013/2014,LM-42,Medicina veterinaria,F,123
+2013/2014,LM-42,Medicina veterinaria,M,86
+2013/2014,LM-46,Odontoiatria e protesi dentaria,F,149
+2013/2014,LM-46,Odontoiatria e protesi dentaria,M,183
+2013/2014,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1544
+2013/2014,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,1221
+2013/2014,LM-85 bis,Scienze della formazione primaria,F,2468
+2013/2014,LM-85 bis,Scienze della formazione primaria,M,124
+2013/2014,LMG/01,Magistrali in giurisprudenza,F,13558
+2013/2014,LMG/01,Magistrali in giurisprudenza,M,8396
+2013/2014,LMR/02,Conservazione e restauro dei beni culturali,F,35
+2013/2014,LMR/02,Conservazione e restauro dei beni culturali,M,9
+2012/2013,14/S,Specialistiche in farmacia e farmacia industriale,F,8
+2012/2013,18-bis,Scienze della Formazione Primaria - Quadriennale,M,1
+2012/2013,4/S-cu,Scienze dell'architettura e dell'ingegneria edile - Ciclo Unico,F,6
+2012/2013,4/S-cu,Scienze dell'architettura e dell'ingegneria edile - Ciclo Unico,M,2
+2012/2013,46/S,Specialistiche in medicina e chirurgia,F,22
+2012/2013,46/S,Specialistiche in medicina e chirurgia,M,8
+2012/2013,52/S,Specialistiche in odontoiatria e protesi dentaria,F,2
+2012/2013,52/S,Specialistiche in odontoiatria e protesi dentaria,M,1
+2012/2013,8,Ingegneria civile e ambientale,M,6
+2012/2013,DS1,Scienze della difesa e della sicurezza,F,64
+2012/2013,DS1,Scienze della difesa e della sicurezza,M,213
+2012/2013,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,7416
+2012/2013,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3235
+2012/2013,L/SNT2,Professioni sanitarie della riabilitazione,F,1404
+2012/2013,L/SNT2,Professioni sanitarie della riabilitazione,M,587
+2012/2013,L/SNT3,Professioni sanitarie tecniche,F,1209
+2012/2013,L/SNT3,Professioni sanitarie tecniche,M,771
+2012/2013,L/SNT4,Professioni sanitarie della prevenzione,F,338
+2012/2013,L/SNT4,Professioni sanitarie della prevenzione,M,273
+2012/2013,L-1,Beni culturali,F,2982
+2012/2013,L-1,Beni culturali,M,887
+2012/2013,L-10,Lettere,F,4624
+2012/2013,L-10,Lettere,M,1862
+2012/2013,L-11,Lingue e culture moderne,F,9298
+2012/2013,L-11,Lingue e culture moderne,M,2403
+2012/2013,L-12,Mediazione linguistica,F,6182
+2012/2013,L-12,Mediazione linguistica,M,1308
+2012/2013,L-13,Scienze biologiche,F,6086
+2012/2013,L-13,Scienze biologiche,M,2378
+2012/2013,L-14,Scienze dei servizi giuridici,F,1867
+2012/2013,L-14,Scienze dei servizi giuridici,M,1449
+2012/2013,L-15,Scienze del turismo,F,1665
+2012/2013,L-15,Scienze del turismo,M,566
+2012/2013,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1271
+2012/2013,L-16,Scienze dell'amministrazione e dell'organizzazione,M,1110
+2012/2013,L-17,Scienze dell'architettura,F,1728
+2012/2013,L-17,Scienze dell'architettura,M,1346
+2012/2013,L-18,Scienze dell'economia e della gestione aziendale,F,12788
+2012/2013,L-18,Scienze dell'economia e della gestione aziendale,M,14713
+2012/2013,L-19,Scienze dell'educazione e della formazione,F,9589
+2012/2013,L-19,Scienze dell'educazione e della formazione,M,982
+2012/2013,L-2,Biotecnologie,F,2746
+2012/2013,L-2,Biotecnologie,M,1542
+2012/2013,L-20,Scienze della comunicazione,F,4430
+2012/2013,L-20,Scienze della comunicazione,M,2167
+2012/2013,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,223
+2012/2013,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,300
+2012/2013,L-22,Scienze delle attività motorie e sportive,F,1638
+2012/2013,L-22,Scienze delle attività motorie e sportive,M,3851
+2012/2013,L-23,Scienze e tecniche dell'edilizia,F,760
+2012/2013,L-23,Scienze e tecniche dell'edilizia,M,1031
+2012/2013,L-24,Scienze e tecniche psicologiche,F,6219
+2012/2013,L-24,Scienze e tecniche psicologiche,M,1699
+2012/2013,L-25,Scienze e tecnologie agrarie e forestali,F,1087
+2012/2013,L-25,Scienze e tecnologie agrarie e forestali,M,2534
+2012/2013,L-26,Scienze e tecnologie alimentari,F,1884
+2012/2013,L-26,Scienze e tecnologie alimentari,M,1346
+2012/2013,L-27,Scienze e tecnologie chimiche,F,1911
+2012/2013,L-27,Scienze e tecnologie chimiche,M,1727
+2012/2013,L-28,Scienze e tecnologie della navigazione,F,47
+2012/2013,L-28,Scienze e tecnologie della navigazione,M,146
+2012/2013,L-29,Scienze e tecnologie farmaceutiche,F,1642
+2012/2013,L-29,Scienze e tecnologie farmaceutiche,M,488
+2012/2013,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,1504
+2012/2013,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,762
+2012/2013,L-30,Scienze e tecnologie fisiche,F,1140
+2012/2013,L-30,Scienze e tecnologie fisiche,M,1910
+2012/2013,L-31,Scienze e tecnologie informatiche,F,653
+2012/2013,L-31,Scienze e tecnologie informatiche,M,4040
+2012/2013,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1540
+2012/2013,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1104
+2012/2013,L-33,Scienze economiche,F,4434
+2012/2013,L-33,Scienze economiche,M,5512
+2012/2013,L-34,Scienze geologiche,F,598
+2012/2013,L-34,Scienze geologiche,M,937
+2012/2013,L-35,Scienze matematiche,F,1320
+2012/2013,L-35,Scienze matematiche,M,1076
+2012/2013,L-36,Scienze politiche e delle relazioni internazionali,F,3644
+2012/2013,L-36,Scienze politiche e delle relazioni internazionali,M,3485
+2012/2013,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,390
+2012/2013,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,233
+2012/2013,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1378
+2012/2013,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,560
+2012/2013,L-39,Servizio sociale,F,2804
+2012/2013,L-39,Servizio sociale,M,268
+2012/2013,L-4,Disegno industriale,F,1191
+2012/2013,L-4,Disegno industriale,M,731
+2012/2013,L-40,Sociologia,F,1634
+2012/2013,L-40,Sociologia,M,532
+2012/2013,L-41,Statistica,F,425
+2012/2013,L-41,Statistica,M,600
+2012/2013,L-42,Storia,F,518
+2012/2013,L-42,Storia,M,864
+2012/2013,L-43,Diagnostica per la conservazione dei beni culturali,F,244
+2012/2013,L-43,Diagnostica per la conservazione dei beni culturali,M,76
+2012/2013,L-5,Filosofia,F,1381
+2012/2013,L-5,Filosofia,M,1206
+2012/2013,L-6,Geografia,F,80
+2012/2013,L-6,Geografia,M,76
+2012/2013,L-7,Ingegneria civile e ambientale,F,2167
+2012/2013,L-7,Ingegneria civile e ambientale,M,4744
+2012/2013,L-8,Ingegneria dell'informazione,F,2578
+2012/2013,L-8,Ingegneria dell'informazione,M,9230
+2012/2013,L-9,Ingegneria industriale,F,3851
+2012/2013,L-9,Ingegneria industriale,M,14616
+2012/2013,LM-13,Farmacia e farmacia industriale,F,4554
+2012/2013,LM-13,Farmacia e farmacia industriale,M,1806
+2012/2013,LM-41,Medicina e chirurgia,F,2521
+2012/2013,LM-41,Medicina e chirurgia,M,2844
+2012/2013,LM-42,Medicina veterinaria,F,226
+2012/2013,LM-42,Medicina veterinaria,M,118
+2012/2013,LM-46,Odontoiatria e protesi dentaria,F,167
+2012/2013,LM-46,Odontoiatria e protesi dentaria,M,182
+2012/2013,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1654
+2012/2013,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,1377
+2012/2013,LM-85 bis,Scienze della formazione primaria,F,2111
+2012/2013,LM-85 bis,Scienze della formazione primaria,M,104
+2012/2013,LMG/01,Magistrali in giurisprudenza,F,14760
+2012/2013,LMG/01,Magistrali in giurisprudenza,M,8791
+2012/2013,LMR/02,Conservazione e restauro dei beni culturali,F,28
+2012/2013,LMR/02,Conservazione e restauro dei beni culturali,M,1
+2012/2013,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,6
+2012/2013,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3
+2012/2013,SNT2,Professioni sanitarie della riabilitazione,F,3
+2012/2013,SNT3,Professioni sanitarie tecniche,F,6
+2012/2013,SNT3,Professioni sanitarie tecniche,M,3
+2011/2012,10,Ingegneria industriale,F,3
+2011/2012,10,Ingegneria industriale,M,11
+2011/2012,12,Scienze biologiche,F,1
+2011/2012,14,Scienze della comunicazione,F,1
+2011/2012,14/S,Specialistiche in farmacia e farmacia industriale,F,13
+2011/2012,14/S,Specialistiche in farmacia e farmacia industriale,M,4
+2011/2012,18,Scienze dell'educazione e della formazione,F,1
+2011/2012,18-bis,Scienze della Formazione Primaria - Quadriennale,F,13
+2011/2012,18-bis,Scienze della Formazione Primaria - Quadriennale,M,1
+2011/2012,19,Scienze dell'amministrazione,M,1
+2011/2012,21,Scienze e tecnologie chimiche,F,2
+2011/2012,24,Scienze e tecnologie farmaceutiche,F,1
+2011/2012,3,Scienze della mediazione linguistica,F,4
+2011/2012,3,Scienze della mediazione linguistica,M,2
+2011/2012,32,Scienze matematiche,M,1
+2011/2012,33,Scienze delle attivita motorie e sportive,F,2
+2011/2012,33,Scienze delle attivita motorie e sportive,M,1
+2011/2012,4/S-cu,Scienze dell'architettura e dell'ingegneria edile - Ciclo Unico,F,1
+2011/2012,46/S,Specialistiche in medicina e chirurgia,F,40
+2011/2012,46/S,Specialistiche in medicina e chirurgia,M,7
+2011/2012,47/S,Specialistiche in medicina veterinaria,F,2
+2011/2012,47/S,Specialistiche in medicina veterinaria,M,4
+2011/2012,52/S,Specialistiche in odontoiatria e protesi dentaria,F,3
+2011/2012,52/S,Specialistiche in odontoiatria e protesi dentaria,M,8
+2011/2012,8,Ingegneria civile e ambientale,M,2
+2011/2012,9,Ingegneria dell'informazione,F,1
+2011/2012,9,Ingegneria dell'informazione,M,3
+2011/2012,DS1,Scienze della difesa e della sicurezza,F,57
+2011/2012,DS1,Scienze della difesa e della sicurezza,M,200
+2011/2012,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,7400
+2011/2012,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3172
+2011/2012,L/SNT2,Professioni sanitarie della riabilitazione,F,1487
+2011/2012,L/SNT2,Professioni sanitarie della riabilitazione,M,649
+2011/2012,L/SNT3,Professioni sanitarie tecniche,F,1260
+2011/2012,L/SNT3,Professioni sanitarie tecniche,M,866
+2011/2012,L/SNT4,Professioni sanitarie della prevenzione,F,294
+2011/2012,L/SNT4,Professioni sanitarie della prevenzione,M,266
+2011/2012,L-1,Beni culturali,F,3340
+2011/2012,L-1,Beni culturali,M,999
+2011/2012,L-10,Lettere,F,4949
+2011/2012,L-10,Lettere,M,1735
+2011/2012,L-11,Lingue e culture moderne,F,9066
+2011/2012,L-11,Lingue e culture moderne,M,2195
+2011/2012,L-12,Mediazione linguistica,F,5925
+2011/2012,L-12,Mediazione linguistica,M,1191
+2011/2012,L-13,Scienze biologiche,F,5471
+2011/2012,L-13,Scienze biologiche,M,2159
+2011/2012,L-14,Scienze dei servizi giuridici,F,2146
+2011/2012,L-14,Scienze dei servizi giuridici,M,1591
+2011/2012,L-15,Scienze del turismo,F,1738
+2011/2012,L-15,Scienze del turismo,M,603
+2011/2012,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1302
+2011/2012,L-16,Scienze dell'amministrazione e dell'organizzazione,M,1173
+2011/2012,L-17,Scienze dell'architettura,F,1783
+2011/2012,L-17,Scienze dell'architettura,M,1505
+2011/2012,L-18,Scienze dell'economia e della gestione aziendale,F,13879
+2011/2012,L-18,Scienze dell'economia e della gestione aziendale,M,15397
+2011/2012,L-19,Scienze dell'educazione e della formazione,F,9060
+2011/2012,L-19,Scienze dell'educazione e della formazione,M,791
+2011/2012,L-2,Biotecnologie,F,2572
+2011/2012,L-2,Biotecnologie,M,1477
+2011/2012,L-20,Scienze della comunicazione,F,5461
+2011/2012,L-20,Scienze della comunicazione,M,2577
+2011/2012,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,275
+2011/2012,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,359
+2011/2012,L-22,Scienze delle attività motorie e sportive,F,1678
+2011/2012,L-22,Scienze delle attività motorie e sportive,M,3535
+2011/2012,L-23,Scienze e tecniche dell'edilizia,F,955
+2011/2012,L-23,Scienze e tecniche dell'edilizia,M,1381
+2011/2012,L-24,Scienze e tecniche psicologiche,F,6495
+2011/2012,L-24,Scienze e tecniche psicologiche,M,1741
+2011/2012,L-25,Scienze e tecnologie agrarie e forestali,F,1045
+2011/2012,L-25,Scienze e tecnologie agrarie e forestali,M,2359
+2011/2012,L-26,Scienze e tecnologie alimentari,F,1947
+2011/2012,L-26,Scienze e tecnologie alimentari,M,1274
+2011/2012,L-27,Scienze e tecnologie chimiche,F,2001
+2011/2012,L-27,Scienze e tecnologie chimiche,M,1740
+2011/2012,L-28,Scienze e tecnologie della navigazione,F,20
+2011/2012,L-28,Scienze e tecnologie della navigazione,M,125
+2011/2012,L-29,Scienze e tecnologie farmaceutiche,F,1705
+2011/2012,L-29,Scienze e tecnologie farmaceutiche,M,487
+2011/2012,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,1557
+2011/2012,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,791
+2011/2012,L-30,Scienze e tecnologie fisiche,F,1148
+2011/2012,L-30,Scienze e tecnologie fisiche,M,1890
+2011/2012,L-31,Scienze e tecnologie informatiche,F,600
+2011/2012,L-31,Scienze e tecnologie informatiche,M,3852
+2011/2012,L-32,Scienze e tecnologie per l'ambiente e la natura,F,2194
+2011/2012,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1481
+2011/2012,L-33,Scienze economiche,F,4939
+2011/2012,L-33,Scienze economiche,M,5780
+2011/2012,L-34,Scienze geologiche,F,500
+2011/2012,L-34,Scienze geologiche,M,835
+2011/2012,L-35,Scienze matematiche,F,1402
+2011/2012,L-35,Scienze matematiche,M,1115
+2011/2012,L-36,Scienze politiche e delle relazioni internazionali,F,3884
+2011/2012,L-36,Scienze politiche e delle relazioni internazionali,M,3918
+2011/2012,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,309
+2011/2012,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,222
+2011/2012,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,1308
+2011/2012,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,485
+2011/2012,L-39,Servizio sociale,F,3076
+2011/2012,L-39,Servizio sociale,M,300
+2011/2012,L-4,Disegno industriale,F,1140
+2011/2012,L-4,Disegno industriale,M,661
+2011/2012,L-40,Sociologia,F,1700
+2011/2012,L-40,Sociologia,M,608
+2011/2012,L-41,Statistica,F,438
+2011/2012,L-41,Statistica,M,524
+2011/2012,L-42,Storia,F,620
+2011/2012,L-42,Storia,M,920
+2011/2012,L-43,Diagnostica per la conservazione dei beni culturali,F,254
+2011/2012,L-43,Diagnostica per la conservazione dei beni culturali,M,82
+2011/2012,L-5,Filosofia,F,1518
+2011/2012,L-5,Filosofia,M,1250
+2011/2012,L-6,Geografia,F,79
+2011/2012,L-6,Geografia,M,75
+2011/2012,L-7,Ingegneria civile e ambientale,F,2375
+2011/2012,L-7,Ingegneria civile e ambientale,M,5365
+2011/2012,L-8,Ingegneria dell'informazione,F,2474
+2011/2012,L-8,Ingegneria dell'informazione,M,9216
+2011/2012,L-9,Ingegneria industriale,F,3655
+2011/2012,L-9,Ingegneria industriale,M,14415
+2011/2012,LM-13,Farmacia e farmacia industriale,F,5071
+2011/2012,LM-13,Farmacia e farmacia industriale,M,2137
+2011/2012,LM-41,Medicina e chirurgia,F,2410
+2011/2012,LM-41,Medicina e chirurgia,M,2644
+2011/2012,LM-42,Medicina veterinaria,F,241
+2011/2012,LM-42,Medicina veterinaria,M,150
+2011/2012,LM-46,Odontoiatria e protesi dentaria,F,170
+2011/2012,LM-46,Odontoiatria e protesi dentaria,M,203
+2011/2012,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1868
+2011/2012,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,1541
+2011/2012,LM-85 bis,Scienze della formazione primaria,F,1641
+2011/2012,LM-85 bis,Scienze della formazione primaria,M,68
+2011/2012,LMG/01,Magistrali in giurisprudenza,F,16932
+2011/2012,LMG/01,Magistrali in giurisprudenza,M,10248
+2011/2012,LMR/02,Conservazione e restauro dei beni culturali,F,17
+2011/2012,LMR/02,Conservazione e restauro dei beni culturali,M,4
+2011/2012,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,17
+2011/2012,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,2
+2011/2012,SNT2,Professioni sanitarie della riabilitazione,F,11
+2011/2012,SNT2,Professioni sanitarie della riabilitazione,M,13
+2011/2012,SNT3,Professioni sanitarie tecniche,F,20
+2011/2012,SNT3,Professioni sanitarie tecniche,M,3
+2011/2012,SNT4,Professioni sanitarie della prevenzione,F,55
+2011/2012,SNT4,Professioni sanitarie della prevenzione,M,12
+2010/2011,1,Biotecnologie,F,1
+2010/2011,10,Ingegneria industriale,F,13
+2010/2011,10,Ingegneria industriale,M,19
+2010/2011,11,Lingue e culture moderne,F,3
+2010/2011,12,Scienze biologiche,F,4
+2010/2011,12,Scienze biologiche,M,1
+2010/2011,14,Scienze della comunicazione,F,4
+2010/2011,14/S,Specialistiche in farmacia e farmacia industriale,F,27
+2010/2011,14/S,Specialistiche in farmacia e farmacia industriale,M,6
+2010/2011,15,Scienze politiche e delle relazioni internazionali,F,49
+2010/2011,15,Scienze politiche e delle relazioni internazionali,M,414
+2010/2011,17,Scienze dell'economia e della gestione aziendale,F,25
+2010/2011,17,Scienze dell'economia e della gestione aziendale,M,16
+2010/2011,18,Scienze dell'educazione e della formazione,M,2
+2010/2011,18-bis,Scienze della Formazione Primaria - Quadriennale,F,1940
+2010/2011,18-bis,Scienze della Formazione Primaria - Quadriennale,M,89
+2010/2011,19,Scienze dell'amministrazione,F,4
+2010/2011,19,Scienze dell'amministrazione,M,1
+2010/2011,2,Scienze dei servizi giuridici,F,3
+2010/2011,2,Scienze dei servizi giuridici,M,2
+2010/2011,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",F,2
+2010/2011,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",M,1
+2010/2011,21,Scienze e tecnologie chimiche,F,4
+2010/2011,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",F,3
+2010/2011,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",M,1
+2010/2011,24,Scienze e tecnologie farmaceutiche,M,1
+2010/2011,25,Scienze e tecnologie fisiche,M,1
+2010/2011,26,Scienze e tecnologie informatiche,F,1
+2010/2011,28,Scienze economiche,F,7
+2010/2011,28,Scienze economiche,M,21
+2010/2011,3,Scienze della mediazione linguistica,F,8
+2010/2011,3,Scienze della mediazione linguistica,M,1
+2010/2011,31,Scienze giuridiche,F,18
+2010/2011,31,Scienze giuridiche,M,35
+2010/2011,32,Scienze matematiche,F,4
+2010/2011,32,Scienze matematiche,M,7
+2010/2011,33,Scienze delle attivita motorie e sportive,F,4
+2010/2011,33,Scienze delle attivita motorie e sportive,M,16
+2010/2011,34,Scienze e tecniche psicologiche,F,3
+2010/2011,36,Scienze sociologiche,F,1
+2010/2011,36,Scienze sociologiche,M,1
+2010/2011,4,Scienze dell'architettura e dell'ingegneria edile,F,2
+2010/2011,4,Scienze dell'architettura e dell'ingegneria edile,M,2
+2010/2011,46/S,Specialistiche in medicina e chirurgia,F,38
+2010/2011,46/S,Specialistiche in medicina e chirurgia,M,16
+2010/2011,47/S,Specialistiche in medicina veterinaria,F,2
+2010/2011,5,Lettere,F,8
+2010/2011,5,Lettere,M,1
+2010/2011,52/S,Specialistiche in odontoiatria e protesi dentaria,F,2
+2010/2011,52/S,Specialistiche in odontoiatria e protesi dentaria,M,10
+2010/2011,6,Scienze del servizio sociale,F,2
+2010/2011,8,Ingegneria civile e ambientale,F,4
+2010/2011,8,Ingegneria civile e ambientale,M,20
+2010/2011,9,Ingegneria dell'informazione,F,4
+2010/2011,9,Ingegneria dell'informazione,M,6
+2010/2011,DS1,Scienze della difesa e della sicurezza,F,76
+2010/2011,DS1,Scienze della difesa e della sicurezza,M,245
+2010/2011,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,970
+2010/2011,L/SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,354
+2010/2011,L/SNT2,Professioni sanitarie della riabilitazione,F,80
+2010/2011,L/SNT2,Professioni sanitarie della riabilitazione,M,62
+2010/2011,L/SNT3,Professioni sanitarie tecniche,F,129
+2010/2011,L/SNT3,Professioni sanitarie tecniche,M,78
+2010/2011,L/SNT4,Professioni sanitarie della prevenzione,F,25
+2010/2011,L/SNT4,Professioni sanitarie della prevenzione,M,24
+2010/2011,L-1,Beni culturali,F,3415
+2010/2011,L-1,Beni culturali,M,991
+2010/2011,L-10,Lettere,F,4795
+2010/2011,L-10,Lettere,M,1688
+2010/2011,L-11,Lingue e culture moderne,F,8436
+2010/2011,L-11,Lingue e culture moderne,M,2069
+2010/2011,L-12,Mediazione linguistica,F,5757
+2010/2011,L-12,Mediazione linguistica,M,1120
+2010/2011,L-13,Scienze biologiche,F,6711
+2010/2011,L-13,Scienze biologiche,M,2863
+2010/2011,L-14,Scienze dei servizi giuridici,F,2016
+2010/2011,L-14,Scienze dei servizi giuridici,M,1746
+2010/2011,L-15,Scienze del turismo,F,1738
+2010/2011,L-15,Scienze del turismo,M,598
+2010/2011,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1320
+2010/2011,L-16,Scienze dell'amministrazione e dell'organizzazione,M,1294
+2010/2011,L-17,Scienze dell'architettura,F,2098
+2010/2011,L-17,Scienze dell'architettura,M,1717
+2010/2011,L-18,Scienze dell'economia e della gestione aziendale,F,14643
+2010/2011,L-18,Scienze dell'economia e della gestione aziendale,M,15895
+2010/2011,L-19,Scienze dell'educazione e della formazione,F,9624
+2010/2011,L-19,Scienze dell'educazione e della formazione,M,1045
+2010/2011,L-2,Biotecnologie,F,3274
+2010/2011,L-2,Biotecnologie,M,1796
+2010/2011,L-20,Scienze della comunicazione,F,5318
+2010/2011,L-20,Scienze della comunicazione,M,2790
+2010/2011,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,420
+2010/2011,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,524
+2010/2011,L-22,Scienze delle attività motorie e sportive,F,1731
+2010/2011,L-22,Scienze delle attività motorie e sportive,M,3664
+2010/2011,L-23,Scienze e tecniche dell'edilizia,F,1094
+2010/2011,L-23,Scienze e tecniche dell'edilizia,M,1671
+2010/2011,L-24,Scienze e tecniche psicologiche,F,6885
+2010/2011,L-24,Scienze e tecniche psicologiche,M,2088
+2010/2011,L-25,Scienze e tecnologie agrarie e forestali,F,826
+2010/2011,L-25,Scienze e tecnologie agrarie e forestali,M,2254
+2010/2011,L-26,Scienze e tecnologie alimentari,F,1517
+2010/2011,L-26,Scienze e tecnologie alimentari,M,1246
+2010/2011,L-27,Scienze e tecnologie chimiche,F,1609
+2010/2011,L-27,Scienze e tecnologie chimiche,M,1640
+2010/2011,L-28,Scienze e tecnologie della navigazione,F,20
+2010/2011,L-28,Scienze e tecnologie della navigazione,M,113
+2010/2011,L-29,Scienze e tecnologie farmaceutiche,F,1813
+2010/2011,L-29,Scienze e tecnologie farmaceutiche,M,638
+2010/2011,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,1835
+2010/2011,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,924
+2010/2011,L-30,Scienze e tecnologie fisiche,F,959
+2010/2011,L-30,Scienze e tecnologie fisiche,M,1747
+2010/2011,L-31,Scienze e tecnologie informatiche,F,524
+2010/2011,L-31,Scienze e tecnologie informatiche,M,3585
+2010/2011,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1656
+2010/2011,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1211
+2010/2011,L-33,Scienze economiche,F,5221
+2010/2011,L-33,Scienze economiche,M,5917
+2010/2011,L-34,Scienze geologiche,F,479
+2010/2011,L-34,Scienze geologiche,M,880
+2010/2011,L-35,Scienze matematiche,F,1413
+2010/2011,L-35,Scienze matematiche,M,1087
+2010/2011,L-36,Scienze politiche e delle relazioni internazionali,F,3797
+2010/2011,L-36,Scienze politiche e delle relazioni internazionali,M,4023
+2010/2011,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,333
+2010/2011,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,245
+2010/2011,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,999
+2010/2011,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,445
+2010/2011,L-39,Servizio sociale,F,3202
+2010/2011,L-39,Servizio sociale,M,307
+2010/2011,L-4,Disegno industriale,F,1121
+2010/2011,L-4,Disegno industriale,M,744
+2010/2011,L-40,Sociologia,F,1735
+2010/2011,L-40,Sociologia,M,716
+2010/2011,L-41,Statistica,F,431
+2010/2011,L-41,Statistica,M,535
+2010/2011,L-42,Storia,F,597
+2010/2011,L-42,Storia,M,903
+2010/2011,L-43,Diagnostica per la conservazione dei beni culturali,F,343
+2010/2011,L-43,Diagnostica per la conservazione dei beni culturali,M,108
+2010/2011,L-5,Filosofia,F,1435
+2010/2011,L-5,Filosofia,M,1131
+2010/2011,L-6,Geografia,F,57
+2010/2011,L-6,Geografia,M,60
+2010/2011,L-7,Ingegneria civile e ambientale,F,2244
+2010/2011,L-7,Ingegneria civile e ambientale,M,5621
+2010/2011,L-8,Ingegneria dell'informazione,F,2337
+2010/2011,L-8,Ingegneria dell'informazione,M,8984
+2010/2011,L-9,Ingegneria industriale,F,3203
+2010/2011,L-9,Ingegneria industriale,M,13936
+2010/2011,LM-13,Farmacia e farmacia industriale,F,6271
+2010/2011,LM-13,Farmacia e farmacia industriale,M,2556
+2010/2011,LM-41,Medicina e chirurgia,F,2522
+2010/2011,LM-41,Medicina e chirurgia,M,2639
+2010/2011,LM-42,Medicina veterinaria,F,323
+2010/2011,LM-42,Medicina veterinaria,M,208
+2010/2011,LM-46,Odontoiatria e protesi dentaria,F,126
+2010/2011,LM-46,Odontoiatria e protesi dentaria,M,239
+2010/2011,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,2019
+2010/2011,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,1728
+2010/2011,LMG/01,Magistrali in giurisprudenza,F,17454
+2010/2011,LMG/01,Magistrali in giurisprudenza,M,10569
+2010/2011,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,6832
+2010/2011,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3012
+2010/2011,SNT2,Professioni sanitarie della riabilitazione,F,1580
+2010/2011,SNT2,Professioni sanitarie della riabilitazione,M,734
+2010/2011,SNT3,Professioni sanitarie tecniche,F,1290
+2010/2011,SNT3,Professioni sanitarie tecniche,M,870
+2010/2011,SNT4,Professioni sanitarie della prevenzione,F,306
+2010/2011,SNT4,Professioni sanitarie della prevenzione,M,307
+2009/2010,1,Biotecnologie,F,443
+2009/2010,1,Biotecnologie,M,255
+2009/2010,10,Ingegneria industriale,F,607
+2009/2010,10,Ingegneria industriale,M,2684
+2009/2010,11,Lingue e culture moderne,F,532
+2009/2010,11,Lingue e culture moderne,M,95
+2009/2010,12,Scienze biologiche,F,256
+2009/2010,12,Scienze biologiche,M,95
+2009/2010,13,Scienze dei beni culturali,F,189
+2009/2010,13,Scienze dei beni culturali,M,78
+2009/2010,14,Scienze della comunicazione,F,1446
+2009/2010,14,Scienze della comunicazione,M,708
+2009/2010,14/S,Specialistiche in farmacia e farmacia industriale,F,2254
+2009/2010,14/S,Specialistiche in farmacia e farmacia industriale,M,887
+2009/2010,15,Scienze politiche e delle relazioni internazionali,F,262
+2009/2010,15,Scienze politiche e delle relazioni internazionali,M,1401
+2009/2010,16,Scienze della Terra,F,11
+2009/2010,16,Scienze della Terra,M,8
+2009/2010,17,Scienze dell'economia e della gestione aziendale,F,1234
+2009/2010,17,Scienze dell'economia e della gestione aziendale,M,1388
+2009/2010,18,Scienze dell'educazione e della formazione,F,521
+2009/2010,18,Scienze dell'educazione e della formazione,M,266
+2009/2010,18-bis,Scienze della Formazione Primaria - Quadriennale,F,2168
+2009/2010,18-bis,Scienze della Formazione Primaria - Quadriennale,M,90
+2009/2010,19,Scienze dell'amministrazione,F,421
+2009/2010,19,Scienze dell'amministrazione,M,342
+2009/2010,2,Scienze dei servizi giuridici,F,289
+2009/2010,2,Scienze dei servizi giuridici,M,262
+2009/2010,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",F,221
+2009/2010,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",M,305
+2009/2010,21,Scienze e tecnologie chimiche,F,60
+2009/2010,21,Scienze e tecnologie chimiche,M,45
+2009/2010,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",F,121
+2009/2010,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",M,13
+2009/2010,24,Scienze e tecnologie farmaceutiche,F,827
+2009/2010,24,Scienze e tecnologie farmaceutiche,M,292
+2009/2010,25,Scienze e tecnologie fisiche,F,22
+2009/2010,25,Scienze e tecnologie fisiche,M,42
+2009/2010,26,Scienze e tecnologie informatiche,F,52
+2009/2010,26,Scienze e tecnologie informatiche,M,289
+2009/2010,27,Scienze e tecnologie per l'ambiente e la natura,F,72
+2009/2010,27,Scienze e tecnologie per l'ambiente e la natura,M,87
+2009/2010,28,Scienze economiche,F,453
+2009/2010,28,Scienze economiche,M,566
+2009/2010,29,Filosofia,F,109
+2009/2010,29,Filosofia,M,72
+2009/2010,3,Scienze della mediazione linguistica,F,465
+2009/2010,3,Scienze della mediazione linguistica,M,80
+2009/2010,31,Scienze giuridiche,F,106
+2009/2010,31,Scienze giuridiche,M,86
+2009/2010,32,Scienze matematiche,F,141
+2009/2010,32,Scienze matematiche,M,90
+2009/2010,33,Scienze delle attivita motorie e sportive,F,537
+2009/2010,33,Scienze delle attivita motorie e sportive,M,1023
+2009/2010,34,Scienze e tecniche psicologiche,F,341
+2009/2010,34,Scienze e tecniche psicologiche,M,152
+2009/2010,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,8
+2009/2010,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,9
+2009/2010,36,Scienze sociologiche,F,165
+2009/2010,36,Scienze sociologiche,M,164
+2009/2010,38,Scienze storiche,F,26
+2009/2010,38,Scienze storiche,M,35
+2009/2010,39,Scienze del turismo,F,212
+2009/2010,39,Scienze del turismo,M,72
+2009/2010,4,Scienze dell'architettura e dell'ingegneria edile,F,478
+2009/2010,4,Scienze dell'architettura e dell'ingegneria edile,M,457
+2009/2010,4/S-cu,Scienze dell'architettura e dell'ingegneria edile - Ciclo Unico,F,351
+2009/2010,4/S-cu,Scienze dell'architettura e dell'ingegneria edile - Ciclo Unico,M,352
+2009/2010,40,Scienze e tecnologie zootecniche e delle produzioni animali,F,275
+2009/2010,40,Scienze e tecnologie zootecniche e delle produzioni animali,M,139
+2009/2010,41,Tecnologie per la conservazione e il restauro dei beni culturali,F,55
+2009/2010,41,Tecnologie per la conservazione e il restauro dei beni culturali,M,11
+2009/2010,42,Disegno industriale,F,154
+2009/2010,42,Disegno industriale,M,139
+2009/2010,46/S,Specialistiche in medicina e chirurgia,F,311
+2009/2010,46/S,Specialistiche in medicina e chirurgia,M,266
+2009/2010,47/S,Specialistiche in medicina veterinaria,F,43
+2009/2010,47/S,Specialistiche in medicina veterinaria,M,24
+2009/2010,5,Lettere,F,427
+2009/2010,5,Lettere,M,105
+2009/2010,52/S,Specialistiche in odontoiatria e protesi dentaria,F,2
+2009/2010,52/S,Specialistiche in odontoiatria e protesi dentaria,M,17
+2009/2010,6,Scienze del servizio sociale,F,374
+2009/2010,6,Scienze del servizio sociale,M,42
+2009/2010,7,Urbanistica e scienze della pianificazione territoriale e ambientale,F,121
+2009/2010,7,Urbanistica e scienze della pianificazione territoriale e ambientale,M,193
+2009/2010,8,Ingegneria civile e ambientale,F,337
+2009/2010,8,Ingegneria civile e ambientale,M,1032
+2009/2010,9,Ingegneria dell'informazione,F,310
+2009/2010,9,Ingegneria dell'informazione,M,1468
+2009/2010,DS1,Scienze della difesa e della sicurezza,F,56
+2009/2010,DS1,Scienze della difesa e della sicurezza,M,246
+2009/2010,L-1,Beni culturali,F,3646
+2009/2010,L-1,Beni culturali,M,1084
+2009/2010,L-10,Lettere,F,5417
+2009/2010,L-10,Lettere,M,1847
+2009/2010,L-11,Lingue e culture moderne,F,7825
+2009/2010,L-11,Lingue e culture moderne,M,1865
+2009/2010,L-12,Mediazione linguistica,F,5337
+2009/2010,L-12,Mediazione linguistica,M,1082
+2009/2010,L-13,Scienze biologiche,F,7357
+2009/2010,L-13,Scienze biologiche,M,2988
+2009/2010,L-14,Scienze dei servizi giuridici,F,1747
+2009/2010,L-14,Scienze dei servizi giuridici,M,1405
+2009/2010,L-15,Scienze del turismo,F,1724
+2009/2010,L-15,Scienze del turismo,M,642
+2009/2010,L-16,Scienze dell'amministrazione e dell'organizzazione,F,1115
+2009/2010,L-16,Scienze dell'amministrazione e dell'organizzazione,M,1026
+2009/2010,L-17,Scienze dell'architettura,F,1884
+2009/2010,L-17,Scienze dell'architettura,M,1654
+2009/2010,L-18,Scienze dell'economia e della gestione aziendale,F,14330
+2009/2010,L-18,Scienze dell'economia e della gestione aziendale,M,15204
+2009/2010,L-19,Scienze dell'educazione e della formazione,F,8683
+2009/2010,L-19,Scienze dell'educazione e della formazione,M,734
+2009/2010,L-2,Biotecnologie,F,2420
+2009/2010,L-2,Biotecnologie,M,1335
+2009/2010,L-20,Scienze della comunicazione,F,3737
+2009/2010,L-20,Scienze della comunicazione,M,1995
+2009/2010,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,321
+2009/2010,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,484
+2009/2010,L-22,Scienze delle attività motorie e sportive,F,1333
+2009/2010,L-22,Scienze delle attività motorie e sportive,M,2554
+2009/2010,L-23,Scienze e tecniche dell'edilizia,F,1039
+2009/2010,L-23,Scienze e tecniche dell'edilizia,M,1647
+2009/2010,L-24,Scienze e tecniche psicologiche,F,6202
+2009/2010,L-24,Scienze e tecniche psicologiche,M,1615
+2009/2010,L-25,Scienze e tecnologie agrarie e forestali,F,584
+2009/2010,L-25,Scienze e tecnologie agrarie e forestali,M,1959
+2009/2010,L-26,Scienze e tecnologie alimentari,F,1120
+2009/2010,L-26,Scienze e tecnologie alimentari,M,1174
+2009/2010,L-27,Scienze e tecnologie chimiche,F,1243
+2009/2010,L-27,Scienze e tecnologie chimiche,M,1413
+2009/2010,L-28,Scienze e tecnologie della navigazione,F,15
+2009/2010,L-28,Scienze e tecnologie della navigazione,M,101
+2009/2010,L-29,Scienze e tecnologie farmaceutiche,F,1152
+2009/2010,L-29,Scienze e tecnologie farmaceutiche,M,424
+2009/2010,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,1969
+2009/2010,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,994
+2009/2010,L-30,Scienze e tecnologie fisiche,F,842
+2009/2010,L-30,Scienze e tecnologie fisiche,M,1669
+2009/2010,L-31,Scienze e tecnologie informatiche,F,585
+2009/2010,L-31,Scienze e tecnologie informatiche,M,3362
+2009/2010,L-32,Scienze e tecnologie per l'ambiente e la natura,F,1289
+2009/2010,L-32,Scienze e tecnologie per l'ambiente e la natura,M,1039
+2009/2010,L-33,Scienze economiche,F,4724
+2009/2010,L-33,Scienze economiche,M,5410
+2009/2010,L-34,Scienze geologiche,F,367
+2009/2010,L-34,Scienze geologiche,M,683
+2009/2010,L-35,Scienze matematiche,F,1397
+2009/2010,L-35,Scienze matematiche,M,1059
+2009/2010,L-36,Scienze politiche e delle relazioni internazionali,F,3755
+2009/2010,L-36,Scienze politiche e delle relazioni internazionali,M,3342
+2009/2010,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,324
+2009/2010,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,269
+2009/2010,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,676
+2009/2010,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,324
+2009/2010,L-39,Servizio sociale,F,3023
+2009/2010,L-39,Servizio sociale,M,275
+2009/2010,L-4,Disegno industriale,F,1055
+2009/2010,L-4,Disegno industriale,M,704
+2009/2010,L-40,Sociologia,F,1746
+2009/2010,L-40,Sociologia,M,678
+2009/2010,L-41,Statistica,F,445
+2009/2010,L-41,Statistica,M,495
+2009/2010,L-42,Storia,F,617
+2009/2010,L-42,Storia,M,948
+2009/2010,L-43,Diagnostica per la conservazione dei beni culturali,F,356
+2009/2010,L-43,Diagnostica per la conservazione dei beni culturali,M,103
+2009/2010,L-5,Filosofia,F,1399
+2009/2010,L-5,Filosofia,M,1107
+2009/2010,L-6,Geografia,F,99
+2009/2010,L-6,Geografia,M,86
+2009/2010,L-7,Ingegneria civile e ambientale,F,1951
+2009/2010,L-7,Ingegneria civile e ambientale,M,4684
+2009/2010,L-8,Ingegneria dell'informazione,F,1792
+2009/2010,L-8,Ingegneria dell'informazione,M,7338
+2009/2010,L-9,Ingegneria industriale,F,2855
+2009/2010,L-9,Ingegneria industriale,M,11841
+2009/2010,LM-13,Farmacia e farmacia industriale,F,4690
+2009/2010,LM-13,Farmacia e farmacia industriale,M,2034
+2009/2010,LM-41,Medicina e chirurgia,F,2249
+2009/2010,LM-41,Medicina e chirurgia,M,2313
+2009/2010,LM-42,Medicina veterinaria,F,396
+2009/2010,LM-42,Medicina veterinaria,M,194
+2009/2010,LM-46,Odontoiatria e protesi dentaria,F,111
+2009/2010,LM-46,Odontoiatria e protesi dentaria,M,157
+2009/2010,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,1671
+2009/2010,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,1390
+2009/2010,LMG/01,Magistrali in giurisprudenza,F,17811
+2009/2010,LMG/01,Magistrali in giurisprudenza,M,11046
+2009/2010,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,8157
+2009/2010,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3501
+2009/2010,SNT2,Professioni sanitarie della riabilitazione,F,1673
+2009/2010,SNT2,Professioni sanitarie della riabilitazione,M,691
+2009/2010,SNT3,Professioni sanitarie tecniche,F,1311
+2009/2010,SNT3,Professioni sanitarie tecniche,M,907
+2009/2010,SNT4,Professioni sanitarie della prevenzione,F,431
+2009/2010,SNT4,Professioni sanitarie della prevenzione,M,626
+2008/2009,1,Biotecnologie,F,1204
+2008/2009,1,Biotecnologie,M,690
+2008/2009,10,Ingegneria industriale,F,1703
+2008/2009,10,Ingegneria industriale,M,6549
+2008/2009,11,Lingue e culture moderne,F,3672
+2008/2009,11,Lingue e culture moderne,M,851
+2008/2009,12,Scienze biologiche,F,2753
+2008/2009,12,Scienze biologiche,M,1150
+2008/2009,13,Scienze dei beni culturali,F,1758
+2008/2009,13,Scienze dei beni culturali,M,590
+2008/2009,14,Scienze della comunicazione,F,2749
+2008/2009,14,Scienze della comunicazione,M,1348
+2008/2009,14/S,Specialistiche in farmacia e farmacia industriale,F,5228
+2008/2009,14/S,Specialistiche in farmacia e farmacia industriale,M,2340
+2008/2009,15,Scienze politiche e delle relazioni internazionali,F,1398
+2008/2009,15,Scienze politiche e delle relazioni internazionali,M,2399
+2008/2009,16,Scienze della Terra,F,194
+2008/2009,16,Scienze della Terra,M,315
+2008/2009,17,Scienze dell'economia e della gestione aziendale,F,9759
+2008/2009,17,Scienze dell'economia e della gestione aziendale,M,10519
+2008/2009,18,Scienze dell'educazione e della formazione,F,5221
+2008/2009,18,Scienze dell'educazione e della formazione,M,639
+2008/2009,19,Scienze dell'amministrazione,F,735
+2008/2009,19,Scienze dell'amministrazione,M,680
+2008/2009,2,Scienze dei servizi giuridici,F,905
+2008/2009,2,Scienze dei servizi giuridici,M,708
+2008/2009,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",F,656
+2008/2009,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",M,1319
+2008/2009,21,Scienze e tecnologie chimiche,F,785
+2008/2009,21,Scienze e tecnologie chimiche,M,814
+2008/2009,22,Scienze e tecnologie della navigazione marittima e aerea,M,25
+2008/2009,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",F,1145
+2008/2009,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",M,554
+2008/2009,24,Scienze e tecnologie farmaceutiche,F,1162
+2008/2009,24,Scienze e tecnologie farmaceutiche,M,525
+2008/2009,25,Scienze e tecnologie fisiche,F,292
+2008/2009,25,Scienze e tecnologie fisiche,M,601
+2008/2009,26,Scienze e tecnologie informatiche,F,300
+2008/2009,26,Scienze e tecnologie informatiche,M,1873
+2008/2009,27,Scienze e tecnologie per l'ambiente e la natura,F,499
+2008/2009,27,Scienze e tecnologie per l'ambiente e la natura,M,424
+2008/2009,28,Scienze economiche,F,2818
+2008/2009,28,Scienze economiche,M,2943
+2008/2009,29,Filosofia,F,584
+2008/2009,29,Filosofia,M,412
+2008/2009,3,Scienze della mediazione linguistica,F,2945
+2008/2009,3,Scienze della mediazione linguistica,M,570
+2008/2009,30,Scienze geografiche,F,5
+2008/2009,30,Scienze geografiche,M,28
+2008/2009,31,Scienze giuridiche,F,614
+2008/2009,31,Scienze giuridiche,M,486
+2008/2009,32,Scienze matematiche,F,965
+2008/2009,32,Scienze matematiche,M,618
+2008/2009,33,Scienze delle attivita motorie e sportive,F,1431
+2008/2009,33,Scienze delle attivita motorie e sportive,M,2862
+2008/2009,34,Scienze e tecniche psicologiche,F,3084
+2008/2009,34,Scienze e tecniche psicologiche,M,771
+2008/2009,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,306
+2008/2009,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,232
+2008/2009,36,Scienze sociologiche,F,731
+2008/2009,36,Scienze sociologiche,M,742
+2008/2009,37,Scienze statistiche,F,92
+2008/2009,37,Scienze statistiche,M,134
+2008/2009,38,Scienze storiche,F,313
+2008/2009,38,Scienze storiche,M,369
+2008/2009,39,Scienze del turismo,F,633
+2008/2009,39,Scienze del turismo,M,306
+2008/2009,4,Scienze dell'architettura e dell'ingegneria edile,F,1961
+2008/2009,4,Scienze dell'architettura e dell'ingegneria edile,M,1960
+2008/2009,4/S,Specialistiche in architettura e ingegneria edile,F,1434
+2008/2009,4/S,Specialistiche in architettura e ingegneria edile,M,1184
+2008/2009,40,Scienze e tecnologie zootecniche e delle produzioni animali,F,702
+2008/2009,40,Scienze e tecnologie zootecniche e delle produzioni animali,M,324
+2008/2009,41,Tecnologie per la conservazione e il restauro dei beni culturali,F,246
+2008/2009,41,Tecnologie per la conservazione e il restauro dei beni culturali,M,76
+2008/2009,42,Disegno industriale,F,512
+2008/2009,42,Disegno industriale,M,401
+2008/2009,46/S,Specialistiche in medicina e chirurgia,F,3129
+2008/2009,46/S,Specialistiche in medicina e chirurgia,M,2558
+2008/2009,47/S,Specialistiche in medicina veterinaria,F,465
+2008/2009,47/S,Specialistiche in medicina veterinaria,M,216
+2008/2009,5,Lettere,F,3064
+2008/2009,5,Lettere,M,1017
+2008/2009,52/S,Specialistiche in odontoiatria e protesi dentaria,F,177
+2008/2009,52/S,Specialistiche in odontoiatria e protesi dentaria,M,277
+2008/2009,6,Scienze del servizio sociale,F,1695
+2008/2009,6,Scienze del servizio sociale,M,187
+2008/2009,7,Urbanistica e scienze della pianificazione territoriale e ambientale,F,226
+2008/2009,7,Urbanistica e scienze della pianificazione territoriale e ambientale,M,354
+2008/2009,8,Ingegneria civile e ambientale,F,913
+2008/2009,8,Ingegneria civile e ambientale,M,2428
+2008/2009,9,Ingegneria dell'informazione,F,828
+2008/2009,9,Ingegneria dell'informazione,M,4212
+2008/2009,99999,Classe non definita,F,3127
+2008/2009,99999,Classe non definita,M,155
+2008/2009,DS1,Scienze della difesa e della sicurezza,F,42
+2008/2009,DS1,Scienze della difesa e della sicurezza,M,286
+2008/2009,L-1,Beni culturali,F,2343
+2008/2009,L-1,Beni culturali,M,689
+2008/2009,L-10,Lettere,F,3515
+2008/2009,L-10,Lettere,M,1109
+2008/2009,L-11,Lingue e culture moderne,F,4649
+2008/2009,L-11,Lingue e culture moderne,M,1079
+2008/2009,L-12,Mediazione linguistica,F,3188
+2008/2009,L-12,Mediazione linguistica,M,655
+2008/2009,L-13,Scienze biologiche,F,3212
+2008/2009,L-13,Scienze biologiche,M,1262
+2008/2009,L-14,Scienze dei servizi giuridici,F,856
+2008/2009,L-14,Scienze dei servizi giuridici,M,731
+2008/2009,L-15,Scienze del turismo,F,1315
+2008/2009,L-15,Scienze del turismo,M,453
+2008/2009,L-16,Scienze dell'amministrazione e dell'organizzazione,F,800
+2008/2009,L-16,Scienze dell'amministrazione e dell'organizzazione,M,826
+2008/2009,L-17,Scienze dell'architettura,F,1170
+2008/2009,L-17,Scienze dell'architettura,M,897
+2008/2009,L-18,Scienze dell'economia e della gestione aziendale,F,6375
+2008/2009,L-18,Scienze dell'economia e della gestione aziendale,M,6825
+2008/2009,L-19,Scienze dell'educazione e della formazione,F,4523
+2008/2009,L-19,Scienze dell'educazione e della formazione,M,463
+2008/2009,L-2,Biotecnologie,F,1327
+2008/2009,L-2,Biotecnologie,M,815
+2008/2009,L-20,Scienze della comunicazione,F,2654
+2008/2009,L-20,Scienze della comunicazione,M,1455
+2008/2009,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",F,88
+2008/2009,L-21,"Scienze della pianificazione territoriale, urbanistica, paesaggistica e ambientale",M,254
+2008/2009,L-22,Scienze delle attività motorie e sportive,F,557
+2008/2009,L-22,Scienze delle attività motorie e sportive,M,1102
+2008/2009,L-23,Scienze e tecniche dell'edilizia,F,634
+2008/2009,L-23,Scienze e tecniche dell'edilizia,M,889
+2008/2009,L-24,Scienze e tecniche psicologiche,F,4121
+2008/2009,L-24,Scienze e tecniche psicologiche,M,1024
+2008/2009,L-25,Scienze e tecnologie agrarie e forestali,F,348
+2008/2009,L-25,Scienze e tecnologie agrarie e forestali,M,993
+2008/2009,L-26,Scienze e tecnologie alimentari,F,696
+2008/2009,L-26,Scienze e tecnologie alimentari,M,589
+2008/2009,L-27,Scienze e tecnologie chimiche,F,551
+2008/2009,L-27,Scienze e tecnologie chimiche,M,718
+2008/2009,L-28,Scienze e tecnologie della navigazione,F,12
+2008/2009,L-28,Scienze e tecnologie della navigazione,M,70
+2008/2009,L-29,Scienze e tecnologie farmaceutiche,F,671
+2008/2009,L-29,Scienze e tecnologie farmaceutiche,M,272
+2008/2009,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",F,1228
+2008/2009,L-3,"Discipline delle arti figurative, della musica, dello spettacolo e della moda",M,652
+2008/2009,L-30,Scienze e tecnologie fisiche,F,504
+2008/2009,L-30,Scienze e tecnologie fisiche,M,1038
+2008/2009,L-31,Scienze e tecnologie informatiche,F,295
+2008/2009,L-31,Scienze e tecnologie informatiche,M,1929
+2008/2009,L-32,Scienze e tecnologie per l'ambiente e la natura,F,618
+2008/2009,L-32,Scienze e tecnologie per l'ambiente e la natura,M,611
+2008/2009,L-33,Scienze economiche,F,2368
+2008/2009,L-33,Scienze economiche,M,2703
+2008/2009,L-34,Scienze geologiche,F,162
+2008/2009,L-34,Scienze geologiche,M,324
+2008/2009,L-35,Scienze matematiche,F,846
+2008/2009,L-35,Scienze matematiche,M,582
+2008/2009,L-36,Scienze politiche e delle relazioni internazionali,F,2409
+2008/2009,L-36,Scienze politiche e delle relazioni internazionali,M,2092
+2008/2009,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,178
+2008/2009,L-37,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,116
+2008/2009,L-38,Scienze zootecniche e tecnologie delle produzioni animali,F,138
+2008/2009,L-38,Scienze zootecniche e tecnologie delle produzioni animali,M,81
+2008/2009,L-39,Servizio sociale,F,1560
+2008/2009,L-39,Servizio sociale,M,191
+2008/2009,L-4,Disegno industriale,F,556
+2008/2009,L-4,Disegno industriale,M,383
+2008/2009,L-40,Sociologia,F,985
+2008/2009,L-40,Sociologia,M,340
+2008/2009,L-41,Statistica,F,353
+2008/2009,L-41,Statistica,M,411
+2008/2009,L-42,Storia,F,476
+2008/2009,L-42,Storia,M,723
+2008/2009,L-43,Diagnostica per la conservazione dei beni culturali,F,133
+2008/2009,L-43,Diagnostica per la conservazione dei beni culturali,M,36
+2008/2009,L-5,Filosofia,F,1241
+2008/2009,L-5,Filosofia,M,861
+2008/2009,L-6,Geografia,F,106
+2008/2009,L-6,Geografia,M,118
+2008/2009,L-7,Ingegneria civile e ambientale,F,1043
+2008/2009,L-7,Ingegneria civile e ambientale,M,2450
+2008/2009,L-8,Ingegneria dell'informazione,F,1012
+2008/2009,L-8,Ingegneria dell'informazione,M,4259
+2008/2009,L-9,Ingegneria industriale,F,1531
+2008/2009,L-9,Ingegneria industriale,M,6425
+2008/2009,LM-13,Farmacia e farmacia industriale,F,563
+2008/2009,LM-13,Farmacia e farmacia industriale,M,235
+2008/2009,LM-22,Ingegneria chimica,F,1
+2008/2009,LM-22,Ingegneria chimica,M,1
+2008/2009,LM-23,Ingegneria civile,M,2
+2008/2009,LM-31,Ingegneria gestionale,M,3
+2008/2009,LM-32,Ingegneria informatica,M,2
+2008/2009,LM-41,Medicina e chirurgia,F,45
+2008/2009,LM-41,Medicina e chirurgia,M,34
+2008/2009,LM-42,Medicina veterinaria,F,113
+2008/2009,LM-42,Medicina veterinaria,M,49
+2008/2009,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),F,724
+2008/2009,LM-4cu,Architettura e ingegneria edile-architettura (quinquennale),M,578
+2008/2009,LM-51,Psicologia,F,2
+2008/2009,LM-52,Relazioni internazionali,F,1
+2008/2009,LM-52,Relazioni internazionali,M,1
+2008/2009,LM-76,Scienze economiche per l'ambiente e la cultura,F,1
+2008/2009,LM-77,Scienze economico-aziendali,F,4
+2008/2009,LM-77,Scienze economico-aziendali,M,6
+2008/2009,LM-82,Scienze statistiche,M,1
+2008/2009,LMG/01,Magistrali in giurisprudenza,F,16052
+2008/2009,LMG/01,Magistrali in giurisprudenza,M,10124
+2008/2009,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,8773
+2008/2009,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3711
+2008/2009,SNT2,Professioni sanitarie della riabilitazione,F,2180
+2008/2009,SNT2,Professioni sanitarie della riabilitazione,M,991
+2008/2009,SNT3,Professioni sanitarie tecniche,F,1668
+2008/2009,SNT3,Professioni sanitarie tecniche,M,1221
+2008/2009,SNT4,Professioni sanitarie della prevenzione,F,403
+2008/2009,SNT4,Professioni sanitarie della prevenzione,M,421
+2007/2008,1,Biotecnologie,F,2837
+2007/2008,1,Biotecnologie,M,1553
+2007/2008,10,Ingegneria industriale,F,2782
+2007/2008,10,Ingegneria industriale,M,11588
+2007/2008,11,Lingue e culture moderne,F,8398
+2007/2008,11,Lingue e culture moderne,M,2028
+2007/2008,12,Scienze biologiche,F,6215
+2007/2008,12,Scienze biologiche,M,2493
+2007/2008,13,Scienze dei beni culturali,F,4515
+2007/2008,13,Scienze dei beni culturali,M,1418
+2007/2008,14,Scienze della comunicazione,F,6122
+2007/2008,14,Scienze della comunicazione,M,3439
+2007/2008,14/S,Specialistiche in farmacia e farmacia industriale,F,6361
+2007/2008,14/S,Specialistiche in farmacia e farmacia industriale,M,2772
+2007/2008,15,Scienze politiche e delle relazioni internazionali,F,4104
+2007/2008,15,Scienze politiche e delle relazioni internazionali,M,5041
+2007/2008,16,Scienze della Terra,F,330
+2007/2008,16,Scienze della Terra,M,692
+2007/2008,17,Scienze dell'economia e della gestione aziendale,F,15815
+2007/2008,17,Scienze dell'economia e della gestione aziendale,M,17117
+2007/2008,18,Scienze dell'educazione e della formazione,F,11124
+2007/2008,18,Scienze dell'educazione e della formazione,M,1258
+2007/2008,19,Scienze dell'amministrazione,F,1597
+2007/2008,19,Scienze dell'amministrazione,M,3926
+2007/2008,2,Scienze dei servizi giuridici,F,1669
+2007/2008,2,Scienze dei servizi giuridici,M,1276
+2007/2008,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",F,1525
+2007/2008,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",M,2879
+2007/2008,21,Scienze e tecnologie chimiche,F,1399
+2007/2008,21,Scienze e tecnologie chimiche,M,1671
+2007/2008,22,Scienze e tecnologie della navigazione marittima e aerea,F,19
+2007/2008,22,Scienze e tecnologie della navigazione marittima e aerea,M,172
+2007/2008,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",F,2510
+2007/2008,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",M,1423
+2007/2008,24,Scienze e tecnologie farmaceutiche,F,1700
+2007/2008,24,Scienze e tecnologie farmaceutiche,M,828
+2007/2008,25,Scienze e tecnologie fisiche,F,770
+2007/2008,25,Scienze e tecnologie fisiche,M,1608
+2007/2008,26,Scienze e tecnologie informatiche,F,688
+2007/2008,26,Scienze e tecnologie informatiche,M,4246
+2007/2008,27,Scienze e tecnologie per l'ambiente e la natura,F,1108
+2007/2008,27,Scienze e tecnologie per l'ambiente e la natura,M,1217
+2007/2008,28,Scienze economiche,F,5330
+2007/2008,28,Scienze economiche,M,5939
+2007/2008,29,Filosofia,F,1932
+2007/2008,29,Filosofia,M,1346
+2007/2008,3,Scienze della mediazione linguistica,F,5872
+2007/2008,3,Scienze della mediazione linguistica,M,1206
+2007/2008,30,Scienze geografiche,F,249
+2007/2008,30,Scienze geografiche,M,196
+2007/2008,31,Scienze giuridiche,F,1063
+2007/2008,31,Scienze giuridiche,M,1060
+2007/2008,32,Scienze matematiche,F,1658
+2007/2008,32,Scienze matematiche,M,1184
+2007/2008,33,Scienze delle attivita motorie e sportive,F,2140
+2007/2008,33,Scienze delle attivita motorie e sportive,M,4083
+2007/2008,34,Scienze e tecniche psicologiche,F,7956
+2007/2008,34,Scienze e tecniche psicologiche,M,1756
+2007/2008,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,586
+2007/2008,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,379
+2007/2008,36,Scienze sociologiche,F,2026
+2007/2008,36,Scienze sociologiche,M,1119
+2007/2008,37,Scienze statistiche,F,481
+2007/2008,37,Scienze statistiche,M,536
+2007/2008,38,Scienze storiche,F,726
+2007/2008,38,Scienze storiche,M,1250
+2007/2008,39,Scienze del turismo,F,2123
+2007/2008,39,Scienze del turismo,M,815
+2007/2008,4,Scienze dell'architettura e dell'ingegneria edile,F,3964
+2007/2008,4,Scienze dell'architettura e dell'ingegneria edile,M,4198
+2007/2008,4/S,Specialistiche in architettura e ingegneria edile,F,2261
+2007/2008,4/S,Specialistiche in architettura e ingegneria edile,M,1809
+2007/2008,40,Scienze e tecnologie zootecniche e delle produzioni animali,F,821
+2007/2008,40,Scienze e tecnologie zootecniche e delle produzioni animali,M,444
+2007/2008,41,Tecnologie per la conservazione e il restauro dei beni culturali,F,459
+2007/2008,41,Tecnologie per la conservazione e il restauro dei beni culturali,M,126
+2007/2008,42,Disegno industriale,F,1327
+2007/2008,42,Disegno industriale,M,952
+2007/2008,46/S,Specialistiche in medicina e chirurgia,F,3094
+2007/2008,46/S,Specialistiche in medicina e chirurgia,M,2476
+2007/2008,47/S,Specialistiche in medicina veterinaria,F,650
+2007/2008,47/S,Specialistiche in medicina veterinaria,M,341
+2007/2008,5,Lettere,F,6291
+2007/2008,5,Lettere,M,2114
+2007/2008,52/S,Specialistiche in odontoiatria e protesi dentaria,F,207
+2007/2008,52/S,Specialistiche in odontoiatria e protesi dentaria,M,347
+2007/2008,6,Scienze del servizio sociale,F,2984
+2007/2008,6,Scienze del servizio sociale,M,324
+2007/2008,7,Urbanistica e scienze della pianificazione territoriale e ambientale,F,341
+2007/2008,7,Urbanistica e scienze della pianificazione territoriale e ambientale,M,595
+2007/2008,8,Ingegneria civile e ambientale,F,1800
+2007/2008,8,Ingegneria civile e ambientale,M,4635
+2007/2008,9,Ingegneria dell'informazione,F,1725
+2007/2008,9,Ingegneria dell'informazione,M,8745
+2007/2008,99999,Classe non definita,F,3187
+2007/2008,99999,Classe non definita,M,169
+2007/2008,DS1,Scienze della difesa e della sicurezza,F,50
+2007/2008,DS1,Scienze della difesa e della sicurezza,M,297
+2007/2008,LMG/01,Magistrali in giurisprudenza,F,16782
+2007/2008,LMG/01,Magistrali in giurisprudenza,M,10492
+2007/2008,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,9232
+2007/2008,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3888
+2007/2008,SNT2,Professioni sanitarie della riabilitazione,F,2208
+2007/2008,SNT2,Professioni sanitarie della riabilitazione,M,958
+2007/2008,SNT3,Professioni sanitarie tecniche,F,1810
+2007/2008,SNT3,Professioni sanitarie tecniche,M,1382
+2007/2008,SNT4,Professioni sanitarie della prevenzione,F,448
+2007/2008,SNT4,Professioni sanitarie della prevenzione,M,409
+2006/2007,1,Biotecnologie,F,2452
+2006/2007,1,Biotecnologie,M,1413
+2006/2007,10,Ingegneria industriale,F,2597
+2006/2007,10,Ingegneria industriale,M,12411
+2006/2007,11,Lingue e culture moderne,F,8592
+2006/2007,11,Lingue e culture moderne,M,2061
+2006/2007,12,Scienze biologiche,F,6608
+2006/2007,12,Scienze biologiche,M,2860
+2006/2007,13,Scienze dei beni culturali,F,4843
+2006/2007,13,Scienze dei beni culturali,M,1578
+2006/2007,14,Scienze della comunicazione,F,6601
+2006/2007,14,Scienze della comunicazione,M,4119
+2006/2007,14/S,Specialistiche in farmacia e farmacia industriale,F,5396
+2006/2007,14/S,Specialistiche in farmacia e farmacia industriale,M,2437
+2006/2007,15,Scienze politiche e delle relazioni internazionali,F,4556
+2006/2007,15,Scienze politiche e delle relazioni internazionali,M,6124
+2006/2007,16,Scienze della Terra,F,380
+2006/2007,16,Scienze della Terra,M,738
+2006/2007,17,Scienze dell'economia e della gestione aziendale,F,15169
+2006/2007,17,Scienze dell'economia e della gestione aziendale,M,16315
+2006/2007,18,Scienze dell'educazione e della formazione,F,10710
+2006/2007,18,Scienze dell'educazione e della formazione,M,1348
+2006/2007,19,Scienze dell'amministrazione,F,1565
+2006/2007,19,Scienze dell'amministrazione,M,1632
+2006/2007,2,Scienze dei servizi giuridici,F,1648
+2006/2007,2,Scienze dei servizi giuridici,M,1394
+2006/2007,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",F,1519
+2006/2007,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",M,3125
+2006/2007,21,Scienze e tecnologie chimiche,F,1536
+2006/2007,21,Scienze e tecnologie chimiche,M,1588
+2006/2007,22,Scienze e tecnologie della navigazione marittima e aerea,F,19
+2006/2007,22,Scienze e tecnologie della navigazione marittima e aerea,M,87
+2006/2007,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",F,2593
+2006/2007,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",M,1607
+2006/2007,24,Scienze e tecnologie farmaceutiche,F,1544
+2006/2007,24,Scienze e tecnologie farmaceutiche,M,907
+2006/2007,25,Scienze e tecnologie fisiche,F,816
+2006/2007,25,Scienze e tecnologie fisiche,M,1646
+2006/2007,26,Scienze e tecnologie informatiche,F,672
+2006/2007,26,Scienze e tecnologie informatiche,M,4503
+2006/2007,27,Scienze e tecnologie per l'ambiente e la natura,F,1095
+2006/2007,27,Scienze e tecnologie per l'ambiente e la natura,M,1123
+2006/2007,28,Scienze economiche,F,5066
+2006/2007,28,Scienze economiche,M,5443
+2006/2007,29,Filosofia,F,2058
+2006/2007,29,Filosofia,M,1441
+2006/2007,3,Scienze della mediazione linguistica,F,5673
+2006/2007,3,Scienze della mediazione linguistica,M,1120
+2006/2007,30,Scienze geografiche,F,298
+2006/2007,30,Scienze geografiche,M,237
+2006/2007,31,Scienze giuridiche,F,1493
+2006/2007,31,Scienze giuridiche,M,1650
+2006/2007,32,Scienze matematiche,F,1162
+2006/2007,32,Scienze matematiche,M,1039
+2006/2007,33,Scienze delle attivita motorie e sportive,F,1629
+2006/2007,33,Scienze delle attivita motorie e sportive,M,3393
+2006/2007,34,Scienze e tecniche psicologiche,F,7521
+2006/2007,34,Scienze e tecniche psicologiche,M,1735
+2006/2007,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,700
+2006/2007,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,429
+2006/2007,36,Scienze sociologiche,F,2212
+2006/2007,36,Scienze sociologiche,M,1254
+2006/2007,37,Scienze statistiche,F,472
+2006/2007,37,Scienze statistiche,M,630
+2006/2007,38,Scienze storiche,F,823
+2006/2007,38,Scienze storiche,M,1209
+2006/2007,39,Scienze del turismo,F,2333
+2006/2007,39,Scienze del turismo,M,881
+2006/2007,4,Scienze dell'architettura e dell'ingegneria edile,F,3837
+2006/2007,4,Scienze dell'architettura e dell'ingegneria edile,M,4161
+2006/2007,4/S,Specialistiche in architettura e ingegneria edile,F,2075
+2006/2007,4/S,Specialistiche in architettura e ingegneria edile,M,1765
+2006/2007,40,Scienze e tecnologie zootecniche e delle produzioni animali,F,724
+2006/2007,40,Scienze e tecnologie zootecniche e delle produzioni animali,M,459
+2006/2007,41,Tecnologie per la conservazione e il restauro dei beni culturali,F,469
+2006/2007,41,Tecnologie per la conservazione e il restauro dei beni culturali,M,156
+2006/2007,42,Disegno industriale,F,1291
+2006/2007,42,Disegno industriale,M,1056
+2006/2007,46/S,Specialistiche in medicina e chirurgia,F,3055
+2006/2007,46/S,Specialistiche in medicina e chirurgia,M,2569
+2006/2007,47/S,Specialistiche in medicina veterinaria,F,646
+2006/2007,47/S,Specialistiche in medicina veterinaria,M,400
+2006/2007,5,Lettere,F,5584
+2006/2007,5,Lettere,M,2050
+2006/2007,52/S,Specialistiche in odontoiatria e protesi dentaria,F,207
+2006/2007,52/S,Specialistiche in odontoiatria e protesi dentaria,M,322
+2006/2007,6,Scienze del servizio sociale,F,3431
+2006/2007,6,Scienze del servizio sociale,M,437
+2006/2007,7,Urbanistica e scienze della pianificazione territoriale e ambientale,F,290
+2006/2007,7,Urbanistica e scienze della pianificazione territoriale e ambientale,M,734
+2006/2007,8,Ingegneria civile e ambientale,F,1762
+2006/2007,8,Ingegneria civile e ambientale,M,4899
+2006/2007,9,Ingegneria dell'informazione,F,1792
+2006/2007,9,Ingegneria dell'informazione,M,9392
+2006/2007,99999,Classe non definita,F,2975
+2006/2007,99999,Classe non definita,M,170
+2006/2007,DS1,Scienze della difesa e della sicurezza,F,46
+2006/2007,DS1,Scienze della difesa e della sicurezza,M,363
+2006/2007,LMG/01,Magistrali in giurisprudenza,F,16761
+2006/2007,LMG/01,Magistrali in giurisprudenza,M,10720
+2006/2007,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,9190
+2006/2007,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3949
+2006/2007,SNT2,Professioni sanitarie della riabilitazione,F,3032
+2006/2007,SNT2,Professioni sanitarie della riabilitazione,M,1262
+2006/2007,SNT3,Professioni sanitarie tecniche,F,1901
+2006/2007,SNT3,Professioni sanitarie tecniche,M,1396
+2006/2007,SNT4,Professioni sanitarie della prevenzione,F,384
+2006/2007,SNT4,Professioni sanitarie della prevenzione,M,645
+2005/2006,1,Biotecnologie,F,2634
+2005/2006,1,Biotecnologie,M,1529
+2005/2006,10,Ingegneria industriale,F,2458
+2005/2006,10,Ingegneria industriale,M,10532
+2005/2006,11,Lingue e culture moderne,F,8516
+2005/2006,11,Lingue e culture moderne,M,1998
+2005/2006,12,Scienze biologiche,F,6519
+2005/2006,12,Scienze biologiche,M,2903
+2005/2006,13,Scienze dei beni culturali,F,5341
+2005/2006,13,Scienze dei beni culturali,M,1789
+2005/2006,14,Scienze della comunicazione,F,7248
+2005/2006,14,Scienze della comunicazione,M,4656
+2005/2006,14/S,Specialistiche in farmacia e farmacia industriale,F,4731
+2005/2006,14/S,Specialistiche in farmacia e farmacia industriale,M,2149
+2005/2006,15,Scienze politiche e delle relazioni internazionali,F,5075
+2005/2006,15,Scienze politiche e delle relazioni internazionali,M,6124
+2005/2006,16,Scienze della Terra,F,413
+2005/2006,16,Scienze della Terra,M,789
+2005/2006,17,Scienze dell'economia e della gestione aziendale,F,15483
+2005/2006,17,Scienze dell'economia e della gestione aziendale,M,17834
+2005/2006,18,Scienze dell'educazione e della formazione,F,10517
+2005/2006,18,Scienze dell'educazione e della formazione,M,1330
+2005/2006,19,Scienze dell'amministrazione,F,2056
+2005/2006,19,Scienze dell'amministrazione,M,2188
+2005/2006,2,Scienze dei servizi giuridici,F,1732
+2005/2006,2,Scienze dei servizi giuridici,M,1647
+2005/2006,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",F,1608
+2005/2006,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",M,3179
+2005/2006,21,Scienze e tecnologie chimiche,F,1342
+2005/2006,21,Scienze e tecnologie chimiche,M,1508
+2005/2006,22,Scienze e tecnologie della navigazione marittima e aerea,F,27
+2005/2006,22,Scienze e tecnologie della navigazione marittima e aerea,M,91
+2005/2006,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",F,3143
+2005/2006,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",M,1888
+2005/2006,24,Scienze e tecnologie farmaceutiche,F,1575
+2005/2006,24,Scienze e tecnologie farmaceutiche,M,876
+2005/2006,25,Scienze e tecnologie fisiche,F,689
+2005/2006,25,Scienze e tecnologie fisiche,M,1433
+2005/2006,26,Scienze e tecnologie informatiche,F,741
+2005/2006,26,Scienze e tecnologie informatiche,M,4970
+2005/2006,27,Scienze e tecnologie per l'ambiente e la natura,F,1111
+2005/2006,27,Scienze e tecnologie per l'ambiente e la natura,M,1212
+2005/2006,28,Scienze economiche,F,4995
+2005/2006,28,Scienze economiche,M,5821
+2005/2006,29,Filosofia,F,2143
+2005/2006,29,Filosofia,M,1523
+2005/2006,3,Scienze della mediazione linguistica,F,6107
+2005/2006,3,Scienze della mediazione linguistica,M,1131
+2005/2006,30,Scienze geografiche,F,265
+2005/2006,30,Scienze geografiche,M,298
+2005/2006,31,Scienze giuridiche,F,19097
+2005/2006,31,Scienze giuridiche,M,13269
+2005/2006,32,Scienze matematiche,F,1016
+2005/2006,32,Scienze matematiche,M,889
+2005/2006,33,Scienze delle attivita motorie e sportive,F,1532
+2005/2006,33,Scienze delle attivita motorie e sportive,M,3307
+2005/2006,34,Scienze e tecniche psicologiche,F,8008
+2005/2006,34,Scienze e tecniche psicologiche,M,2256
+2005/2006,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,718
+2005/2006,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,513
+2005/2006,36,Scienze sociologiche,F,2760
+2005/2006,36,Scienze sociologiche,M,1862
+2005/2006,37,Scienze statistiche,F,501
+2005/2006,37,Scienze statistiche,M,663
+2005/2006,38,Scienze storiche,F,936
+2005/2006,38,Scienze storiche,M,1424
+2005/2006,39,Scienze del turismo,F,2425
+2005/2006,39,Scienze del turismo,M,1020
+2005/2006,4,Scienze dell'architettura e dell'ingegneria edile,F,3842
+2005/2006,4,Scienze dell'architettura e dell'ingegneria edile,M,4205
+2005/2006,4/S,Specialistiche in architettura e ingegneria edile,F,1914
+2005/2006,4/S,Specialistiche in architettura e ingegneria edile,M,1661
+2005/2006,40,Scienze e tecnologie zootecniche e delle produzioni animali,F,821
+2005/2006,40,Scienze e tecnologie zootecniche e delle produzioni animali,M,533
+2005/2006,41,Tecnologie per la conservazione e il restauro dei beni culturali,F,628
+2005/2006,41,Tecnologie per la conservazione e il restauro dei beni culturali,M,179
+2005/2006,42,Disegno industriale,F,1293
+2005/2006,42,Disegno industriale,M,1057
+2005/2006,46/S,Specialistiche in medicina e chirurgia,F,3344
+2005/2006,46/S,Specialistiche in medicina e chirurgia,M,2653
+2005/2006,47/S,Specialistiche in medicina veterinaria,F,712
+2005/2006,47/S,Specialistiche in medicina veterinaria,M,328
+2005/2006,5,Lettere,F,5530
+2005/2006,5,Lettere,M,2061
+2005/2006,52/S,Specialistiche in odontoiatria e protesi dentaria,F,219
+2005/2006,52/S,Specialistiche in odontoiatria e protesi dentaria,M,336
+2005/2006,6,Scienze del servizio sociale,F,3676
+2005/2006,6,Scienze del servizio sociale,M,419
+2005/2006,7,Urbanistica e scienze della pianificazione territoriale e ambientale,F,371
+2005/2006,7,Urbanistica e scienze della pianificazione territoriale e ambientale,M,1261
+2005/2006,8,Ingegneria civile e ambientale,F,1578
+2005/2006,8,Ingegneria civile e ambientale,M,4628
+2005/2006,9,Ingegneria dell'informazione,F,1857
+2005/2006,9,Ingegneria dell'informazione,M,10339
+2005/2006,99999,Classe non definita,F,4062
+2005/2006,99999,Classe non definita,M,979
+2005/2006,DS1,Scienze della difesa e della sicurezza,F,62
+2005/2006,DS1,Scienze della difesa e della sicurezza,M,402
+2005/2006,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,9791
+2005/2006,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,4164
+2005/2006,SNT2,Professioni sanitarie della riabilitazione,F,3970
+2005/2006,SNT2,Professioni sanitarie della riabilitazione,M,1845
+2005/2006,SNT3,Professioni sanitarie tecniche,F,2447
+2005/2006,SNT3,Professioni sanitarie tecniche,M,1795
+2005/2006,SNT4,Professioni sanitarie della prevenzione,F,355
+2005/2006,SNT4,Professioni sanitarie della prevenzione,M,550
+2004/2005,1,Biotecnologie,F,2638
+2004/2005,1,Biotecnologie,M,1435
+2004/2005,10,Ingegneria industriale,F,2355
+2004/2005,10,Ingegneria industriale,M,11039
+2004/2005,11,Lingue e culture moderne,F,9113
+2004/2005,11,Lingue e culture moderne,M,2189
+2004/2005,12,Scienze biologiche,F,6063
+2004/2005,12,Scienze biologiche,M,2748
+2004/2005,13,Scienze dei beni culturali,F,6156
+2004/2005,13,Scienze dei beni culturali,M,2053
+2004/2005,14,Scienze della comunicazione,F,8092
+2004/2005,14,Scienze della comunicazione,M,5468
+2004/2005,14/S,Specialistiche in farmacia e farmacia industriale,F,6024
+2004/2005,14/S,Specialistiche in farmacia e farmacia industriale,M,2999
+2004/2005,15,Scienze politiche e delle relazioni internazionali,F,4523
+2004/2005,15,Scienze politiche e delle relazioni internazionali,M,5295
+2004/2005,16,Scienze della Terra,F,393
+2004/2005,16,Scienze della Terra,M,920
+2004/2005,17,Scienze dell'economia e della gestione aziendale,F,14511
+2004/2005,17,Scienze dell'economia e della gestione aziendale,M,16676
+2004/2005,18,Scienze dell'educazione e della formazione,F,12494
+2004/2005,18,Scienze dell'educazione e della formazione,M,1778
+2004/2005,19,Scienze dell'amministrazione,F,1498
+2004/2005,19,Scienze dell'amministrazione,M,1750
+2004/2005,2,Scienze dei servizi giuridici,F,1879
+2004/2005,2,Scienze dei servizi giuridici,M,1678
+2004/2005,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",F,1667
+2004/2005,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",M,3810
+2004/2005,21,Scienze e tecnologie chimiche,F,874
+2004/2005,21,Scienze e tecnologie chimiche,M,1197
+2004/2005,22,Scienze e tecnologie della navigazione marittima e aerea,F,20
+2004/2005,22,Scienze e tecnologie della navigazione marittima e aerea,M,80
+2004/2005,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",F,3527
+2004/2005,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",M,2195
+2004/2005,24,Scienze e tecnologie farmaceutiche,F,1754
+2004/2005,24,Scienze e tecnologie farmaceutiche,M,1072
+2004/2005,25,Scienze e tecnologie fisiche,F,639
+2004/2005,25,Scienze e tecnologie fisiche,M,1401
+2004/2005,26,Scienze e tecnologie informatiche,F,821
+2004/2005,26,Scienze e tecnologie informatiche,M,5759
+2004/2005,27,Scienze e tecnologie per l'ambiente e la natura,F,1096
+2004/2005,27,Scienze e tecnologie per l'ambiente e la natura,M,1372
+2004/2005,28,Scienze economiche,F,4742
+2004/2005,28,Scienze economiche,M,5646
+2004/2005,29,Filosofia,F,1992
+2004/2005,29,Filosofia,M,1602
+2004/2005,3,Scienze della mediazione linguistica,F,6165
+2004/2005,3,Scienze della mediazione linguistica,M,1260
+2004/2005,30,Scienze geografiche,F,324
+2004/2005,30,Scienze geografiche,M,317
+2004/2005,31,Scienze giuridiche,F,20096
+2004/2005,31,Scienze giuridiche,M,14863
+2004/2005,32,Scienze matematiche,F,876
+2004/2005,32,Scienze matematiche,M,790
+2004/2005,33,Scienze delle attivita motorie e sportive,F,1576
+2004/2005,33,Scienze delle attivita motorie e sportive,M,3105
+2004/2005,34,Scienze e tecniche psicologiche,F,7907
+2004/2005,34,Scienze e tecniche psicologiche,M,2635
+2004/2005,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,762
+2004/2005,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,530
+2004/2005,36,Scienze sociologiche,F,2957
+2004/2005,36,Scienze sociologiche,M,1723
+2004/2005,37,Scienze statistiche,F,455
+2004/2005,37,Scienze statistiche,M,656
+2004/2005,38,Scienze storiche,F,929
+2004/2005,38,Scienze storiche,M,1316
+2004/2005,39,Scienze del turismo,F,2631
+2004/2005,39,Scienze del turismo,M,1127
+2004/2005,4,Scienze dell'architettura e dell'ingegneria edile,F,3917
+2004/2005,4,Scienze dell'architettura e dell'ingegneria edile,M,4210
+2004/2005,4/S,Specialistiche in architettura e ingegneria edile,F,1921
+2004/2005,4/S,Specialistiche in architettura e ingegneria edile,M,1662
+2004/2005,40,Scienze e tecnologie zootecniche e delle produzioni animali,F,771
+2004/2005,40,Scienze e tecnologie zootecniche e delle produzioni animali,M,612
+2004/2005,41,Tecnologie per la conservazione e il restauro dei beni culturali,F,613
+2004/2005,41,Tecnologie per la conservazione e il restauro dei beni culturali,M,200
+2004/2005,42,Disegno industriale,F,1445
+2004/2005,42,Disegno industriale,M,1223
+2004/2005,46/S,Specialistiche in medicina e chirurgia,F,3592
+2004/2005,46/S,Specialistiche in medicina e chirurgia,M,2415
+2004/2005,47/S,Specialistiche in medicina veterinaria,F,752
+2004/2005,47/S,Specialistiche in medicina veterinaria,M,365
+2004/2005,5,Lettere,F,5542
+2004/2005,5,Lettere,M,2268
+2004/2005,52/S,Specialistiche in odontoiatria e protesi dentaria,F,278
+2004/2005,52/S,Specialistiche in odontoiatria e protesi dentaria,M,345
+2004/2005,6,Scienze del servizio sociale,F,3997
+2004/2005,6,Scienze del servizio sociale,M,550
+2004/2005,7,Urbanistica e scienze della pianificazione territoriale e ambientale,F,409
+2004/2005,7,Urbanistica e scienze della pianificazione territoriale e ambientale,M,992
+2004/2005,8,Ingegneria civile e ambientale,F,1667
+2004/2005,8,Ingegneria civile e ambientale,M,4924
+2004/2005,9,Ingegneria dell'informazione,F,2077
+2004/2005,9,Ingegneria dell'informazione,M,11674
+2004/2005,99999,Classe non definita,F,4275
+2004/2005,99999,Classe non definita,M,1243
+2004/2005,DS1,Scienze della difesa e della sicurezza,F,53
+2004/2005,DS1,Scienze della difesa e della sicurezza,M,354
+2004/2005,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,8708
+2004/2005,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3425
+2004/2005,SNT2,Professioni sanitarie della riabilitazione,F,2926
+2004/2005,SNT2,Professioni sanitarie della riabilitazione,M,1458
+2004/2005,SNT3,Professioni sanitarie tecniche,F,2433
+2004/2005,SNT3,Professioni sanitarie tecniche,M,1708
+2004/2005,SNT4,Professioni sanitarie della prevenzione,F,352
+2004/2005,SNT4,Professioni sanitarie della prevenzione,M,504
+2003/2004,1,Biotecnologie,F,2484
+2003/2004,1,Biotecnologie,M,1435
+2003/2004,10,Ingegneria industriale,F,2164
+2003/2004,10,Ingegneria industriale,M,11183
+2003/2004,11,Lingue e culture moderne,F,9351
+2003/2004,11,Lingue e culture moderne,M,2099
+2003/2004,12,Scienze biologiche,F,6509
+2003/2004,12,Scienze biologiche,M,3123
+2003/2004,13,Scienze dei beni culturali,F,6815
+2003/2004,13,Scienze dei beni culturali,M,2358
+2003/2004,14,Scienze della comunicazione,F,9093
+2003/2004,14,Scienze della comunicazione,M,6193
+2003/2004,14/S,Specialistiche in farmacia e farmacia industriale,F,5319
+2003/2004,14/S,Specialistiche in farmacia e farmacia industriale,M,2569
+2003/2004,15,Scienze politiche e delle relazioni internazionali,F,4348
+2003/2004,15,Scienze politiche e delle relazioni internazionali,M,4878
+2003/2004,16,Scienze della Terra,F,475
+2003/2004,16,Scienze della Terra,M,1005
+2003/2004,17,Scienze dell'economia e della gestione aziendale,F,14657
+2003/2004,17,Scienze dell'economia e della gestione aziendale,M,19162
+2003/2004,18,Scienze dell'educazione e della formazione,F,13003
+2003/2004,18,Scienze dell'educazione e della formazione,M,1766
+2003/2004,19,Scienze dell'amministrazione,F,1590
+2003/2004,19,Scienze dell'amministrazione,M,2023
+2003/2004,2,Scienze dei servizi giuridici,F,2069
+2003/2004,2,Scienze dei servizi giuridici,M,1989
+2003/2004,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",F,1468
+2003/2004,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",M,3641
+2003/2004,21,Scienze e tecnologie chimiche,F,729
+2003/2004,21,Scienze e tecnologie chimiche,M,1061
+2003/2004,22,Scienze e tecnologie della navigazione marittima e aerea,F,31
+2003/2004,22,Scienze e tecnologie della navigazione marittima e aerea,M,128
+2003/2004,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",F,3381
+2003/2004,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",M,2408
+2003/2004,24,Scienze e tecnologie farmaceutiche,F,1715
+2003/2004,24,Scienze e tecnologie farmaceutiche,M,959
+2003/2004,25,Scienze e tecnologie fisiche,F,525
+2003/2004,25,Scienze e tecnologie fisiche,M,1303
+2003/2004,26,Scienze e tecnologie informatiche,F,1025
+2003/2004,26,Scienze e tecnologie informatiche,M,6328
+2003/2004,27,Scienze e tecnologie per l'ambiente e la natura,F,1104
+2003/2004,27,Scienze e tecnologie per l'ambiente e la natura,M,1386
+2003/2004,28,Scienze economiche,F,4416
+2003/2004,28,Scienze economiche,M,5095
+2003/2004,29,Filosofia,F,2105
+2003/2004,29,Filosofia,M,1713
+2003/2004,3,Scienze della mediazione linguistica,F,6207
+2003/2004,3,Scienze della mediazione linguistica,M,1119
+2003/2004,30,Scienze geografiche,F,285
+2003/2004,30,Scienze geografiche,M,356
+2003/2004,31,Scienze giuridiche,F,19169
+2003/2004,31,Scienze giuridiche,M,14483
+2003/2004,32,Scienze matematiche,F,940
+2003/2004,32,Scienze matematiche,M,762
+2003/2004,33,Scienze delle attivita motorie e sportive,F,1834
+2003/2004,33,Scienze delle attivita motorie e sportive,M,3468
+2003/2004,34,Scienze e tecniche psicologiche,F,8104
+2003/2004,34,Scienze e tecniche psicologiche,M,2226
+2003/2004,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,942
+2003/2004,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,624
+2003/2004,36,Scienze sociologiche,F,2951
+2003/2004,36,Scienze sociologiche,M,1834
+2003/2004,37,Scienze statistiche,F,508
+2003/2004,37,Scienze statistiche,M,641
+2003/2004,38,Scienze storiche,F,917
+2003/2004,38,Scienze storiche,M,1389
+2003/2004,39,Scienze del turismo,F,2421
+2003/2004,39,Scienze del turismo,M,1108
+2003/2004,4,Scienze dell'architettura e dell'ingegneria edile,F,4478
+2003/2004,4,Scienze dell'architettura e dell'ingegneria edile,M,4757
+2003/2004,4/S,Specialistiche in architettura e ingegneria edile,F,1913
+2003/2004,4/S,Specialistiche in architettura e ingegneria edile,M,1744
+2003/2004,40,Scienze e tecnologie zootecniche e delle produzioni animali,F,688
+2003/2004,40,Scienze e tecnologie zootecniche e delle produzioni animali,M,569
+2003/2004,41,Tecnologie per la conservazione e il restauro dei beni culturali,F,607
+2003/2004,41,Tecnologie per la conservazione e il restauro dei beni culturali,M,211
+2003/2004,42,Disegno industriale,F,1172
+2003/2004,42,Disegno industriale,M,1131
+2003/2004,46/S,Specialistiche in medicina e chirurgia,F,3856
+2003/2004,46/S,Specialistiche in medicina e chirurgia,M,2482
+2003/2004,47/S,Specialistiche in medicina veterinaria,F,837
+2003/2004,47/S,Specialistiche in medicina veterinaria,M,409
+2003/2004,5,Lettere,F,5576
+2003/2004,5,Lettere,M,2261
+2003/2004,52/S,Specialistiche in odontoiatria e protesi dentaria,F,267
+2003/2004,52/S,Specialistiche in odontoiatria e protesi dentaria,M,371
+2003/2004,6,Scienze del servizio sociale,F,3912
+2003/2004,6,Scienze del servizio sociale,M,526
+2003/2004,7,Urbanistica e scienze della pianificazione territoriale e ambientale,F,259
+2003/2004,7,Urbanistica e scienze della pianificazione territoriale e ambientale,M,632
+2003/2004,8,Ingegneria civile e ambientale,F,1586
+2003/2004,8,Ingegneria civile e ambientale,M,4911
+2003/2004,9,Ingegneria dell'informazione,F,2159
+2003/2004,9,Ingegneria dell'informazione,M,12774
+2003/2004,99999,Classe non definita,F,4544
+2003/2004,99999,Classe non definita,M,1252
+2003/2004,DS1,Scienze della difesa e della sicurezza,F,58
+2003/2004,DS1,Scienze della difesa e della sicurezza,M,463
+2003/2004,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,8498
+2003/2004,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,3234
+2003/2004,SNT2,Professioni sanitarie della riabilitazione,F,3544
+2003/2004,SNT2,Professioni sanitarie della riabilitazione,M,1399
+2003/2004,SNT3,Professioni sanitarie tecniche,F,2375
+2003/2004,SNT3,Professioni sanitarie tecniche,M,1412
+2003/2004,SNT4,Professioni sanitarie della prevenzione,F,295
+2003/2004,SNT4,Professioni sanitarie della prevenzione,M,405
+2002/2003,1,Biotecnologie,F,2614
+2002/2003,1,Biotecnologie,M,1404
+2002/2003,10,Ingegneria industriale,F,2092
+2002/2003,10,Ingegneria industriale,M,10780
+2002/2003,104/S,Specialistiche in traduzione letteraria e in traduzione tecnico-scientifica,F,1
+2002/2003,11,Lingue e culture moderne,F,8954
+2002/2003,11,Lingue e culture moderne,M,2066
+2002/2003,12,Scienze biologiche,F,5691
+2002/2003,12,Scienze biologiche,M,2664
+2002/2003,13,Scienze dei beni culturali,F,6868
+2002/2003,13,Scienze dei beni culturali,M,2393
+2002/2003,14,Scienze della comunicazione,F,10327
+2002/2003,14,Scienze della comunicazione,M,6372
+2002/2003,14/S,Specialistiche in farmacia e farmacia industriale,F,4651
+2002/2003,14/S,Specialistiche in farmacia e farmacia industriale,M,2244
+2002/2003,15,Scienze politiche e delle relazioni internazionali,F,4604
+2002/2003,15,Scienze politiche e delle relazioni internazionali,M,5103
+2002/2003,16,Scienze della Terra,F,420
+2002/2003,16,Scienze della Terra,M,864
+2002/2003,16/S,Specialistiche in filologia moderna,F,1
+2002/2003,17,Scienze dell'economia e della gestione aziendale,F,14808
+2002/2003,17,Scienze dell'economia e della gestione aziendale,M,18756
+2002/2003,18,Scienze dell'educazione e della formazione,F,11524
+2002/2003,18,Scienze dell'educazione e della formazione,M,1772
+2002/2003,19,Scienze dell'amministrazione,F,1579
+2002/2003,19,Scienze dell'amministrazione,M,1782
+2002/2003,2,Scienze dei servizi giuridici,F,2098
+2002/2003,2,Scienze dei servizi giuridici,M,1861
+2002/2003,2/S,Specialistiche in archeologia,F,1
+2002/2003,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",F,1570
+2002/2003,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",M,3633
+2002/2003,21,Scienze e tecnologie chimiche,F,667
+2002/2003,21,Scienze e tecnologie chimiche,M,896
+2002/2003,22,Scienze e tecnologie della navigazione marittima e aerea,F,18
+2002/2003,22,Scienze e tecnologie della navigazione marittima e aerea,M,89
+2002/2003,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",F,3761
+2002/2003,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",M,2517
+2002/2003,23/S,Specialistiche in informatica,F,1
+2002/2003,24,Scienze e tecnologie farmaceutiche,F,1329
+2002/2003,24,Scienze e tecnologie farmaceutiche,M,821
+2002/2003,25,Scienze e tecnologie fisiche,F,612
+2002/2003,25,Scienze e tecnologie fisiche,M,1305
+2002/2003,26,Scienze e tecnologie informatiche,F,1137
+2002/2003,26,Scienze e tecnologie informatiche,M,6712
+2002/2003,27,Scienze e tecnologie per l'ambiente e la natura,F,1147
+2002/2003,27,Scienze e tecnologie per l'ambiente e la natura,M,1323
+2002/2003,28,Scienze economiche,F,4474
+2002/2003,28,Scienze economiche,M,5313
+2002/2003,29,Filosofia,F,2097
+2002/2003,29,Filosofia,M,1711
+2002/2003,3,Scienze della mediazione linguistica,F,6543
+2002/2003,3,Scienze della mediazione linguistica,M,1471
+2002/2003,30,Scienze geografiche,F,274
+2002/2003,30,Scienze geografiche,M,298
+2002/2003,31,Scienze giuridiche,F,18841
+2002/2003,31,Scienze giuridiche,M,13530
+2002/2003,32,Scienze matematiche,F,939
+2002/2003,32,Scienze matematiche,M,712
+2002/2003,33,Scienze delle attivita motorie e sportive,F,1751
+2002/2003,33,Scienze delle attivita motorie e sportive,M,3151
+2002/2003,34,Scienze e tecniche psicologiche,F,7952
+2002/2003,34,Scienze e tecniche psicologiche,M,2190
+2002/2003,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,771
+2002/2003,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,650
+2002/2003,36,Scienze sociologiche,F,2827
+2002/2003,36,Scienze sociologiche,M,1556
+2002/2003,37,Scienze statistiche,F,523
+2002/2003,37,Scienze statistiche,M,650
+2002/2003,38,Scienze storiche,F,862
+2002/2003,38,Scienze storiche,M,1336
+2002/2003,39,Scienze del turismo,F,2390
+2002/2003,39,Scienze del turismo,M,1205
+2002/2003,4,Scienze dell'architettura e dell'ingegneria edile,F,4051
+2002/2003,4,Scienze dell'architettura e dell'ingegneria edile,M,4522
+2002/2003,4/S,Specialistiche in architettura e ingegneria edile,F,1589
+2002/2003,4/S,Specialistiche in architettura e ingegneria edile,M,1465
+2002/2003,40,Scienze e tecnologie zootecniche e delle produzioni animali,F,599
+2002/2003,40,Scienze e tecnologie zootecniche e delle produzioni animali,M,521
+2002/2003,41,Tecnologie per la conservazione e il restauro dei beni culturali,F,474
+2002/2003,41,Tecnologie per la conservazione e il restauro dei beni culturali,M,194
+2002/2003,42,Disegno industriale,F,1338
+2002/2003,42,Disegno industriale,M,1210
+2002/2003,42/S,Specialistiche in lingue e letterature moderne euroamericane,F,1
+2002/2003,46/S,Specialistiche in medicina e chirurgia,F,3643
+2002/2003,46/S,Specialistiche in medicina e chirurgia,M,2420
+2002/2003,47/S,Specialistiche in medicina veterinaria,F,799
+2002/2003,47/S,Specialistiche in medicina veterinaria,M,397
+2002/2003,5,Lettere,F,5568
+2002/2003,5,Lettere,M,2163
+2002/2003,52/S,Specialistiche in odontoiatria e protesi dentaria,F,253
+2002/2003,52/S,Specialistiche in odontoiatria e protesi dentaria,M,296
+2002/2003,57/S,Specialistiche in programmazione e gestione delle politiche e dei servizi sociali,F,9
+2002/2003,57/S,Specialistiche in programmazione e gestione delle politiche e dei servizi sociali,M,1
+2002/2003,6,Scienze del servizio sociale,F,4448
+2002/2003,6,Scienze del servizio sociale,M,560
+2002/2003,7,Urbanistica e scienze della pianificazione territoriale e ambientale,F,264
+2002/2003,7,Urbanistica e scienze della pianificazione territoriale e ambientale,M,689
+2002/2003,8,Ingegneria civile e ambientale,F,1438
+2002/2003,8,Ingegneria civile e ambientale,M,4481
+2002/2003,9,Ingegneria dell'informazione,F,2048
+2002/2003,9,Ingegneria dell'informazione,M,13166
+2002/2003,91/S,"Specialistiche in statistica economica, finanziaria ed attuariale",M,1
+2002/2003,95/S,Specialistiche in storia dell'arte,F,1
+2002/2003,99999,Classe non definita,F,4908
+2002/2003,99999,Classe non definita,M,2369
+2002/2003,DS1,Scienze della difesa e della sicurezza,F,58
+2002/2003,DS1,Scienze della difesa e della sicurezza,M,351
+2002/2003,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,7744
+2002/2003,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,2838
+2002/2003,SNT2,Professioni sanitarie della riabilitazione,F,2785
+2002/2003,SNT2,Professioni sanitarie della riabilitazione,M,1327
+2002/2003,SNT3,Professioni sanitarie tecniche,F,2023
+2002/2003,SNT3,Professioni sanitarie tecniche,M,1317
+2002/2003,SNT4,Professioni sanitarie della prevenzione,F,219
+2002/2003,SNT4,Professioni sanitarie della prevenzione,M,405
+2001/2002,1,Biotecnologie,F,2556
+2001/2002,1,Biotecnologie,M,1400
+2001/2002,10,Ingegneria industriale,F,2242
+2001/2002,10,Ingegneria industriale,M,10531
+2001/2002,11,Lingue e culture moderne,F,8749
+2001/2002,11,Lingue e culture moderne,M,2117
+2001/2002,12,Scienze biologiche,F,5091
+2001/2002,12,Scienze biologiche,M,2573
+2001/2002,13,Scienze dei beni culturali,F,6719
+2001/2002,13,Scienze dei beni culturali,M,2275
+2001/2002,13/S,"Specialistiche in editoria, comunicazione multimediale e giornalismo",F,1
+2001/2002,14,Scienze della comunicazione,F,12121
+2001/2002,14,Scienze della comunicazione,M,6733
+2001/2002,14/S,Specialistiche in farmacia e farmacia industriale,F,4046
+2001/2002,14/S,Specialistiche in farmacia e farmacia industriale,M,1966
+2001/2002,15,Scienze politiche e delle relazioni internazionali,F,4869
+2001/2002,15,Scienze politiche e delle relazioni internazionali,M,5195
+2001/2002,16,Scienze della Terra,F,492
+2001/2002,16,Scienze della Terra,M,802
+2001/2002,17,Scienze dell'economia e della gestione aziendale,F,14608
+2001/2002,17,Scienze dell'economia e della gestione aziendale,M,16487
+2001/2002,18,Scienze dell'educazione e della formazione,F,10782
+2001/2002,18,Scienze dell'educazione e della formazione,M,1652
+2001/2002,19,Scienze dell'amministrazione,F,1585
+2001/2002,19,Scienze dell'amministrazione,M,1573
+2001/2002,2,Scienze dei servizi giuridici,F,1771
+2001/2002,2,Scienze dei servizi giuridici,M,1624
+2001/2002,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",F,1445
+2001/2002,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",M,3296
+2001/2002,20/S,Specialistiche in fisica,F,1
+2001/2002,21,Scienze e tecnologie chimiche,F,635
+2001/2002,21,Scienze e tecnologie chimiche,M,898
+2001/2002,22,Scienze e tecnologie della navigazione marittima e aerea,F,22
+2001/2002,22,Scienze e tecnologie della navigazione marittima e aerea,M,75
+2001/2002,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",F,3646
+2001/2002,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",M,2572
+2001/2002,24,Scienze e tecnologie farmaceutiche,F,1040
+2001/2002,24,Scienze e tecnologie farmaceutiche,M,587
+2001/2002,25,Scienze e tecnologie fisiche,F,594
+2001/2002,25,Scienze e tecnologie fisiche,M,1232
+2001/2002,26,Scienze e tecnologie informatiche,F,1564
+2001/2002,26,Scienze e tecnologie informatiche,M,6844
+2001/2002,27,Scienze e tecnologie per l'ambiente e la natura,F,1212
+2001/2002,27,Scienze e tecnologie per l'ambiente e la natura,M,1266
+2001/2002,28,Scienze economiche,F,4987
+2001/2002,28,Scienze economiche,M,5547
+2001/2002,28/S,Specialistiche in ingegneria civile,M,3
+2001/2002,29,Filosofia,F,1808
+2001/2002,29,Filosofia,M,1528
+2001/2002,3,Scienze della mediazione linguistica,F,6208
+2001/2002,3,Scienze della mediazione linguistica,M,1240
+2001/2002,30,Scienze geografiche,F,189
+2001/2002,30,Scienze geografiche,M,186
+2001/2002,30/S,Specialistiche in ingegneria delle telecomunicazioni,F,2
+2001/2002,30/S,Specialistiche in ingegneria delle telecomunicazioni,M,3
+2001/2002,31,Scienze giuridiche,F,17657
+2001/2002,31,Scienze giuridiche,M,13721
+2001/2002,32,Scienze matematiche,F,1118
+2001/2002,32,Scienze matematiche,M,789
+2001/2002,32/S,Specialistiche in ingegneria elettronica,F,3
+2001/2002,32/S,Specialistiche in ingegneria elettronica,M,5
+2001/2002,33,Scienze delle attivita motorie e sportive,F,1508
+2001/2002,33,Scienze delle attivita motorie e sportive,M,2605
+2001/2002,34,Scienze e tecniche psicologiche,F,11362
+2001/2002,34,Scienze e tecniche psicologiche,M,2750
+2001/2002,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",F,624
+2001/2002,35,"Scienze sociali per la cooperazione, lo sviluppo e la pace",M,502
+2001/2002,35/S,Specialistiche in ingegneria informatica,F,21
+2001/2002,35/S,Specialistiche in ingegneria informatica,M,75
+2001/2002,36,Scienze sociologiche,F,2727
+2001/2002,36,Scienze sociologiche,M,1511
+2001/2002,36/S,Specialistiche in ingegneria meccanica,M,2
+2001/2002,37,Scienze statistiche,F,500
+2001/2002,37,Scienze statistiche,M,619
+2001/2002,38,Scienze storiche,F,791
+2001/2002,38,Scienze storiche,M,1105
+2001/2002,38/S,Specialistiche in ingegneria per l'ambiente e il territorio,F,1
+2001/2002,38/S,Specialistiche in ingegneria per l'ambiente e il territorio,M,2
+2001/2002,39,Scienze del turismo,F,1966
+2001/2002,39,Scienze del turismo,M,940
+2001/2002,4,Scienze dell'architettura e dell'ingegneria edile,F,2830
+2001/2002,4,Scienze dell'architettura e dell'ingegneria edile,M,3379
+2001/2002,4/S,Specialistiche in architettura e ingegneria edile,F,1674
+2001/2002,4/S,Specialistiche in architettura e ingegneria edile,M,1540
+2001/2002,40,Scienze e tecnologie zootecniche e delle produzioni animali,F,489
+2001/2002,40,Scienze e tecnologie zootecniche e delle produzioni animali,M,396
+2001/2002,41,Tecnologie per la conservazione e il restauro dei beni culturali,F,331
+2001/2002,41,Tecnologie per la conservazione e il restauro dei beni culturali,M,143
+2001/2002,42,Disegno industriale,F,949
+2001/2002,42,Disegno industriale,M,924
+2001/2002,46/S,Specialistiche in medicina e chirurgia,F,2889
+2001/2002,46/S,Specialistiche in medicina e chirurgia,M,1809
+2001/2002,47/S,Specialistiche in medicina veterinaria,F,775
+2001/2002,47/S,Specialistiche in medicina veterinaria,M,398
+2001/2002,5,Lettere,F,5996
+2001/2002,5,Lettere,M,2405
+2001/2002,52/S,Specialistiche in odontoiatria e protesi dentaria,F,258
+2001/2002,52/S,Specialistiche in odontoiatria e protesi dentaria,M,253
+2001/2002,6,Scienze del servizio sociale,F,3560
+2001/2002,6,Scienze del servizio sociale,M,444
+2001/2002,7,Urbanistica e scienze della pianificazione territoriale e ambientale,F,199
+2001/2002,7,Urbanistica e scienze della pianificazione territoriale e ambientale,M,448
+2001/2002,8,Ingegneria civile e ambientale,F,1592
+2001/2002,8,Ingegneria civile e ambientale,M,4125
+2001/2002,9,Ingegneria dell'informazione,F,2282
+2001/2002,9,Ingegneria dell'informazione,M,14038
+2001/2002,99999,Classe non definita,F,5433
+2001/2002,99999,Classe non definita,M,3532
+2001/2002,DS1,Scienze della difesa e della sicurezza,F,43
+2001/2002,DS1,Scienze della difesa e della sicurezza,M,813
+2001/2002,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",F,5603
+2001/2002,SNT1,"Professioni sanitarie, infermieristiche e professione sanitaria ostetrica",M,1891
+2001/2002,SNT2,Professioni sanitarie della riabilitazione,F,2203
+2001/2002,SNT2,Professioni sanitarie della riabilitazione,M,906
+2001/2002,SNT3,Professioni sanitarie tecniche,F,1511
+2001/2002,SNT3,Professioni sanitarie tecniche,M,899
+2001/2002,SNT4,Professioni sanitarie della prevenzione,F,107
+2001/2002,SNT4,Professioni sanitarie della prevenzione,M,103
+2000/2001,1,Biotecnologie,F,53
+2000/2001,1,Biotecnologie,M,35
+2000/2001,10,Ingegneria industriale,F,420
+2000/2001,10,Ingegneria industriale,M,2866
+2000/2001,11,Lingue e culture moderne,F,188
+2000/2001,11,Lingue e culture moderne,M,54
+2000/2001,12,Scienze biologiche,F,336
+2000/2001,12,Scienze biologiche,M,140
+2000/2001,13,Scienze dei beni culturali,F,96
+2000/2001,13,Scienze dei beni culturali,M,35
+2000/2001,14,Scienze della comunicazione,F,733
+2000/2001,14,Scienze della comunicazione,M,329
+2000/2001,15,Scienze politiche e delle relazioni internazionali,F,235
+2000/2001,15,Scienze politiche e delle relazioni internazionali,M,192
+2000/2001,16,Scienze della Terra,F,20
+2000/2001,16,Scienze della Terra,M,25
+2000/2001,17,Scienze dell'economia e della gestione aziendale,F,549
+2000/2001,17,Scienze dell'economia e della gestione aziendale,M,523
+2000/2001,18,Scienze dell'educazione e della formazione,F,867
+2000/2001,18,Scienze dell'educazione e della formazione,M,148
+2000/2001,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",F,132
+2000/2001,20,"Scienze e tecnologie agrarie, agroalimentari e forestali",M,223
+2000/2001,21,Scienze e tecnologie chimiche,F,45
+2000/2001,21,Scienze e tecnologie chimiche,M,78
+2000/2001,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",F,468
+2000/2001,23,"Scienze e tecnologie delle arti figurative, della musica, dello spettacolo e della moda",M,309
+2000/2001,24,Scienze e tecnologie farmaceutiche,F,54
+2000/2001,24,Scienze e tecnologie farmaceutiche,M,31
+2000/2001,25,Scienze e tecnologie fisiche,F,37
+2000/2001,25,Scienze e tecnologie fisiche,M,75
+2000/2001,26,Scienze e tecnologie informatiche,F,77
+2000/2001,26,Scienze e tecnologie informatiche,M,207
+2000/2001,27,Scienze e tecnologie per l'ambiente e la natura,F,65
+2000/2001,27,Scienze e tecnologie per l'ambiente e la natura,M,52
+2000/2001,28,Scienze economiche,F,71
+2000/2001,28,Scienze economiche,M,87
+2000/2001,29,Filosofia,F,76
+2000/2001,29,Filosofia,M,57
+2000/2001,3,Scienze della mediazione linguistica,F,87
+2000/2001,3,Scienze della mediazione linguistica,M,12
+2000/2001,31,Scienze giuridiche,F,135
+2000/2001,31,Scienze giuridiche,M,101
+2000/2001,32,Scienze matematiche,F,60
+2000/2001,32,Scienze matematiche,M,45
+2000/2001,33,Scienze delle attivita motorie e sportive,F,26
+2000/2001,33,Scienze delle attivita motorie e sportive,M,36
+2000/2001,34,Scienze e tecniche psicologiche,F,693
+2000/2001,34,Scienze e tecniche psicologiche,M,158
+2000/2001,37,Scienze statistiche,F,37
+2000/2001,37,Scienze statistiche,M,55
+2000/2001,38,Scienze storiche,F,46
+2000/2001,38,Scienze storiche,M,62
+2000/2001,39,Scienze del turismo,F,22
+2000/2001,39,Scienze del turismo,M,11
+2000/2001,4,Scienze dell'architettura e dell'ingegneria edile,F,322
+2000/2001,4,Scienze dell'architettura e dell'ingegneria edile,M,595
+2000/2001,40,Scienze e tecnologie zootecniche e delle produzioni animali,F,16
+2000/2001,40,Scienze e tecnologie zootecniche e delle produzioni animali,M,18
+2000/2001,42,Disegno industriale,F,385
+2000/2001,42,Disegno industriale,M,420
+2000/2001,5,Lettere,F,276
+2000/2001,5,Lettere,M,136
+2000/2001,6,Scienze del servizio sociale,F,116
+2000/2001,6,Scienze del servizio sociale,M,10
+2000/2001,7,Urbanistica e scienze della pianificazione territoriale e ambientale,F,66
+2000/2001,7,Urbanistica e scienze della pianificazione territoriale e ambientale,M,105
+2000/2001,8,Ingegneria civile e ambientale,F,358
+2000/2001,8,Ingegneria civile e ambientale,M,1074
+2000/2001,9,Ingegneria dell'informazione,F,381
+2000/2001,9,Ingegneria dell'informazione,M,3304
+2000/2001,99999,Classe non definita,F,149399
+2000/2001,99999,Classe non definita,M,115587
+1999/2000,99999,Classe non definita,F,152844
+1999/2000,99999,Classe non definita,M,125535
+1998/1999,99999,Classe non definita,F,154942
+1998/1999,99999,Classe non definita,M,123992

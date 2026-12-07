@@ -1,0 +1,289 @@
+ANNO_ACCADEMICO,COD_ATENEO,NOME_ATENEO,CODICE_ESONERO_PARZIALE,DESCRIZIONE_ESONERO_PARZIALE,ESONERO_PARZIALE_LAUREA,ESONERO_PARZIALE_DOTTORATO,ESONERO_PARZIALE_SPECIALIZZAZIONE,ESONERO_PARZIALE_MASTER
+2015-2016,00101,Torino - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",105,0,0,
+2015-2016,00101,Torino - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,00101,Torino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,643,0,0,12
+2015-2016,00102,Torino - Politecnico,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,00102,Torino - Politecnico,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,00102,Torino - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,9,0,0,0
+2015-2016,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",18,0,0,
+2015-2016,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",15 ,Altre tipologie non comprese nelle precedenti voci,36,0,0,20
+2015-2016,00401,Bra (CN) - Università di Scienze Gastronomiche,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,00401,Bra (CN) - Università di Scienze Gastronomiche,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,00401,Bra (CN) - Università di Scienze Gastronomiche,15 ,Altre tipologie non comprese nelle precedenti voci,5,0,0,0
+2015-2016,00701,Aosta - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",3,0,0,
+2015-2016,00701,Aosta - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,00701,Aosta - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,11,0,0,0
+2015-2016,01001,Genova - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",58,0,N,
+2015-2016,01001,Genova - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01001,Genova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,7682,2,0,0
+2015-2016,01201,"Castellanza - Università ""Carlo Cattaneo""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,01201,"Castellanza - Università ""Carlo Cattaneo""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01201,"Castellanza - Università ""Carlo Cattaneo""",15 ,Altre tipologie non comprese nelle precedenti voci,1,0,0,0
+2015-2016,01202,Varese - Università dell' Insubria,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,01202,Varese - Università dell' Insubria,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01202,Varese - Università dell' Insubria,15 ,Altre tipologie non comprese nelle precedenti voci,543,0,0,0
+2015-2016,01301,"Novedrate (CO) - Università telematica ""e-Campus""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,01301,"Novedrate (CO) - Università telematica ""e-Campus""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01301,"Novedrate (CO) - Università telematica ""e-Campus""",15 ,Altre tipologie non comprese nelle precedenti voci,580,0,0,17
+2015-2016,01501,Milano - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",9,0,0,
+2015-2016,01501,Milano - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01501,Milano - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,7869,0,0,0
+2015-2016,01502,Milano - Politecnico,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,01502,Milano - Politecnico,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01502,Milano - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,7308,0,2,637
+2015-2016,01503,"Milano - Università commerciale ""Luigi Bocconi""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,01503,"Milano - Università commerciale ""Luigi Bocconi""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01503,"Milano - Università commerciale ""Luigi Bocconi""",15 ,Altre tipologie non comprese nelle precedenti voci,1127,3,0,25
+2015-2016,01504,"Milano - Università Cattolica del ""Sacro Cuore""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,01504,"Milano - Università Cattolica del ""Sacro Cuore""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01504,"Milano - Università Cattolica del ""Sacro Cuore""",15 ,Altre tipologie non comprese nelle precedenti voci,3055,0,0,0
+2015-2016,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),15 ,Altre tipologie non comprese nelle precedenti voci,20,0,0,0
+2015-2016,01508,Milano - Università Vita-Salute San Raffaele,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,01508,Milano - Università Vita-Salute San Raffaele,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01508,Milano - Università Vita-Salute San Raffaele,15 ,Altre tipologie non comprese nelle precedenti voci,1,0,0,0
+2015-2016,01509,Milano-Bicocca - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",8,0,0,
+2015-2016,01509,Milano-Bicocca - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01509,Milano-Bicocca - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,353,0,0,0
+2015-2016,01510,Rozzano (MI) Humanitas University,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,01510,Rozzano (MI) Humanitas University,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01510,Rozzano (MI) Humanitas University,15 ,Altre tipologie non comprese nelle precedenti voci,8,0,0,0
+2015-2016,01601,Bergamo - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",30,N,0,
+2015-2016,01601,Bergamo - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",58,0,0,
+2015-2016,01601,Bergamo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,281,0,0,0
+2015-2016,01701,Brescia - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,01701,Brescia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01701,Brescia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,112,0,0,0
+2015-2016,01801,Pavia - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,01801,Pavia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",624,0,0,
+2015-2016,01801,Pavia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,478,0,0,0
+2015-2016,01802,Pavia - Istituto universitario di studi superiori,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,01802,Pavia - Istituto universitario di studi superiori,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,01802,Pavia - Istituto universitario di studi superiori,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,22
+2015-2016,02101,Bolzano - Libera Università,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,02101,Bolzano - Libera Università,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,02101,Bolzano - Libera Università,15 ,Altre tipologie non comprese nelle precedenti voci,9,0,0,0
+2015-2016,02201,Trento - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,02201,Trento - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,02201,Trento - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,78,0,0,0
+2015-2016,02301,Verona - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",53,0,0,
+2015-2016,02301,Verona - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",2358,0,0,
+2015-2016,02301,Verona - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,122,102,1,0
+2015-2016,02701,"Venezia - Università degli studi ""Cà Foscari""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,02701,"Venezia - Università degli studi ""Cà Foscari""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,02701,"Venezia - Università degli studi ""Cà Foscari""",15 ,Altre tipologie non comprese nelle precedenti voci,13,0,0,0
+2015-2016,02702,Venezia - Università IUAV,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,02702,Venezia - Università IUAV,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,02702,Venezia - Università IUAV,15 ,Altre tipologie non comprese nelle precedenti voci,35,0,0,0
+2015-2016,02801,Padova - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",11,0,0,
+2015-2016,02801,Padova - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,02801,Padova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,13113,0,0,15
+2015-2016,03001,Udine - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,03001,Udine - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03001,Udine - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,331,0,0,0
+2015-2016,03201,Trieste - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",23,0,N,
+2015-2016,03201,Trieste - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03201,Trieste - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1338,2,32,0
+2015-2016,03202,Trieste - Scuola internazionale superiore di studi avanzati,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,03202,Trieste - Scuola internazionale superiore di studi avanzati,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03202,Trieste - Scuola internazionale superiore di studi avanzati,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,03401,Parma - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,03401,Parma - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03401,Parma - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1618,0,0,3
+2015-2016,03601,Modena e Reggio Emilia - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,03601,Modena e Reggio Emilia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03601,Modena e Reggio Emilia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,282,0,0,0
+2015-2016,03701,Bologna - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,03701,Bologna - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03701,Bologna - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,684,297,0,69
+2015-2016,03801,Ferrara - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",25,0,0,
+2015-2016,03801,Ferrara - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,03801,Ferrara - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2461,48,0,0
+2015-2016,04101,"Urbino - Università degli studi ""Carlo Bo""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",34,0,0,
+2015-2016,04101,"Urbino - Università degli studi ""Carlo Bo""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04101,"Urbino - Università degli studi ""Carlo Bo""",15 ,Altre tipologie non comprese nelle precedenti voci,351,1,0,5
+2015-2016,04201,Ancona - Università Politecnica delle Marche,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",31,0,0,
+2015-2016,04201,Ancona - Università Politecnica delle Marche,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04201,Ancona - Università Politecnica delle Marche,15 ,Altre tipologie non comprese nelle precedenti voci,694,0,0,3
+2015-2016,04301,Macerata - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",4,0,0,
+2015-2016,04301,Macerata - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",155,0,0,
+2015-2016,04301,Macerata - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,668,0,3,0
+2015-2016,04302,Camerino - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",8,0,0,
+2015-2016,04302,Camerino - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04302,Camerino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,452,23,0,127
+2015-2016,04601,Lucca - Scuola IMT Alti Studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,04601,Lucca - Scuola IMT Alti Studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04601,Lucca - Scuola IMT Alti Studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,04801,Firenze - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,04801,Firenze - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04801,Firenze - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,12051,0,0,0
+2015-2016,04804,"Firenze - Università telematica ""Italian University line""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",3,0,0,
+2015-2016,04804,"Firenze - Università telematica ""Italian University line""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,04804,"Firenze - Università telematica ""Italian University line""",15 ,Altre tipologie non comprese nelle precedenti voci,3,0,0,28
+2015-2016,05001,Pisa - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05001,Pisa - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05001,Pisa - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,5088,15,2,338
+2015-2016,05002,Pisa - Scuola normale superiore,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05002,Pisa - Scuola normale superiore,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05002,Pisa - Scuola normale superiore,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,3
+2015-2016,05201,Siena - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05201,Siena - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05201,Siena - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,138,0,0,0
+2015-2016,05202,Siena - Università per stranieri,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05202,Siena - Università per stranieri,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05202,Siena - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,546,0,0,0
+2015-2016,05401,Perugia - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05401,Perugia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05401,Perugia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2863,0,0,0
+2015-2016,05403,Perugia - Università per stranieri,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05403,Perugia - Università per stranieri,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05403,Perugia - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,86,3,0,0
+2015-2016,05601,Viterbo - Università della Tuscia,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",28,N,0,
+2015-2016,05601,Viterbo - Università della Tuscia,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05601,Viterbo - Università della Tuscia,15 ,Altre tipologie non comprese nelle precedenti voci,484,0,0,8
+2015-2016,05801,"Roma - Università degli studi ""La Sapienza""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05801,"Roma - Università degli studi ""La Sapienza""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05801,"Roma - Università degli studi ""La Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,895,0,0,0
+2015-2016,05802,"Roma - Università degli studi di ""Tor Vergata""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",25,0,0,
+2015-2016,05802,"Roma - Università degli studi di ""Tor Vergata""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05802,"Roma - Università degli studi di ""Tor Vergata""",15 ,Altre tipologie non comprese nelle precedenti voci,37,0,0,190
+2015-2016,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),15 ,Altre tipologie non comprese nelle precedenti voci,34,0,0,146
+2015-2016,05806,"Roma - Università degli studi del ""Foro Italico""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",16,0,0,
+2015-2016,05806,"Roma - Università degli studi del ""Foro Italico""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05806,"Roma - Università degli studi del ""Foro Italico""",15 ,Altre tipologie non comprese nelle precedenti voci,13,0,0,0
+2015-2016,05807,Roma - III Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",40,0,0,
+2015-2016,05807,Roma - III Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05807,Roma - III Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,793,0,0,153
+2015-2016,05808,"Roma - Università ""Campus Bio-Medico""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05808,"Roma - Università ""Campus Bio-Medico""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05808,"Roma - Università ""Campus Bio-Medico""",15 ,Altre tipologie non comprese nelle precedenti voci,40,0,0,9
+2015-2016,05809,Roma - Università degli Studi Internazionali – UNINT,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05809,Roma - Università degli Studi Internazionali – UNINT,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05809,Roma - Università degli Studi Internazionali – UNINT,15 ,Altre tipologie non comprese nelle precedenti voci,502,0,0,4
+2015-2016,05810,"Roma - Università telematica ""Guglielmo Marconi""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05810,"Roma - Università telematica ""Guglielmo Marconi""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05810,"Roma - Università telematica ""Guglielmo Marconi""",15 ,Altre tipologie non comprese nelle precedenti voci,4217,0,0,0
+2015-2016,05811,"Roma - Università telematica ""Unitelma Sapienza""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05811,"Roma - Università telematica ""Unitelma Sapienza""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05811,"Roma - Università telematica ""Unitelma Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,1735,0,0,270
+2015-2016,05812,Roma - Università Europea,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05812,Roma - Università Europea,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05812,Roma - Università Europea,15 ,Altre tipologie non comprese nelle precedenti voci,213,0,0,0
+2015-2016,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,05814,Roma - Universitas Mercatorum,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05814,Roma - Universitas Mercatorum,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05814,Roma - Universitas Mercatorum,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,05815,Roma - Università telematica Niccolò Cusano (già UNISU),09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05815,Roma - Università telematica Niccolò Cusano (già UNISU),10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05815,Roma - Università telematica Niccolò Cusano (già UNISU),15 ,Altre tipologie non comprese nelle precedenti voci,4444,0,0,0
+2015-2016,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",15 ,Altre tipologie non comprese nelle precedenti voci,389,0,0,0
+2015-2016,05817,Roma - Link Campus University,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,05817,Roma - Link Campus University,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,05817,Roma - Link Campus University,15 ,Altre tipologie non comprese nelle precedenti voci,820,0,0,94
+2015-2016,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",59,0,0,
+2015-2016,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,15 ,Altre tipologie non comprese nelle precedenti voci,930,0,0,0
+2015-2016,06201,Benevento - Università degli studi del Sannio,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",30,0,0,
+2015-2016,06201,Benevento - Università degli studi del Sannio,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06201,Benevento - Università degli studi del Sannio,15 ,Altre tipologie non comprese nelle precedenti voci,283,0,0,0
+2015-2016,06202,"Benevento - Università telematica ""Giustino Fortunato""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,06202,"Benevento - Università telematica ""Giustino Fortunato""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06202,"Benevento - Università telematica ""Giustino Fortunato""",15 ,Altre tipologie non comprese nelle precedenti voci,137,0,0,21
+2015-2016,06301,"Napoli - Università degli studi ""Federico II""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",478,N,N,
+2015-2016,06301,"Napoli - Università degli studi ""Federico II""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06301,"Napoli - Università degli studi ""Federico II""",15 ,Altre tipologie non comprese nelle precedenti voci,19745,0,0,0
+2015-2016,06302,"Napoli - Università degli studi ""Parthenope""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",66,0,0,
+2015-2016,06302,"Napoli - Università degli studi ""Parthenope""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06302,"Napoli - Università degli studi ""Parthenope""",15 ,Altre tipologie non comprese nelle precedenti voci,1375,2,0,0
+2015-2016,06303,"Napoli - Università degli studi ""L' Orientale""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",36,0,0,
+2015-2016,06303,"Napoli - Università degli studi ""L' Orientale""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06303,"Napoli - Università degli studi ""L' Orientale""",15 ,Altre tipologie non comprese nelle precedenti voci,278,0,0,0
+2015-2016,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",15 ,Altre tipologie non comprese nelle precedenti voci,603,0,15,0
+2015-2016,06306,Napoli - Seconda Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",98,N,0,
+2015-2016,06306,Napoli - Seconda Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",25,0,0,
+2015-2016,06306,Napoli - Seconda Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,06307,"Napoli - Università telematica ""Pegaso""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,-3,-3,
+2015-2016,06307,"Napoli - Università telematica ""Pegaso""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,-3,-3,
+2015-2016,06307,"Napoli - Università telematica ""Pegaso""",15 ,Altre tipologie non comprese nelle precedenti voci,0,-3,-3,-3
+2015-2016,06501,Salerno - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,06501,Salerno - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06501,Salerno - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2075,0,0,0
+2015-2016,06601,L'Aquila - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",34,0,0,
+2015-2016,06601,L'Aquila - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06601,L'Aquila - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,06701,Teramo - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,06701,Teramo - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",30,0,0,
+2015-2016,06701,Teramo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,157,0,2,2
+2015-2016,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",66,0,0,
+2015-2016,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,15 ,Altre tipologie non comprese nelle precedenti voci,3292,0,0,0
+2015-2016,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,07001,Campobasso - Università degli studi del Molise,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,07001,Campobasso - Università degli studi del Molise,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07001,Campobasso - Università degli studi del Molise,15 ,Altre tipologie non comprese nelle precedenti voci,31,0,0,0
+2015-2016,07101,Foggia - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",38,N,0,
+2015-2016,07101,Foggia - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07101,Foggia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,13,0,0,0
+2015-2016,07201,Bari - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",167,0,N,
+2015-2016,07201,Bari - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07201,Bari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,96,0,0,3
+2015-2016,07202,Bari - Politecnico,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,07202,Bari - Politecnico,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07202,Bari - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,115,0,0,0
+2015-2016,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",15 ,Altre tipologie non comprese nelle precedenti voci,72,0,0,0
+2015-2016,07501,Lecce - Università del Salento,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",50,N,0,
+2015-2016,07501,Lecce - Università del Salento,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07501,Lecce - Università del Salento,15 ,Altre tipologie non comprese nelle precedenti voci,194,0,0,0
+2015-2016,07601,Potenza - Università degli studi della Basilicata,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",30,N,0,
+2015-2016,07601,Potenza - Università degli studi della Basilicata,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07601,Potenza - Università degli studi della Basilicata,15 ,Altre tipologie non comprese nelle precedenti voci,0,6,0,0
+2015-2016,07801,Arcavacata di Rende - Università della Calabria,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,07801,Arcavacata di Rende - Università della Calabria,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07801,Arcavacata di Rende - Università della Calabria,15 ,Altre tipologie non comprese nelle precedenti voci,248,0,0,6
+2015-2016,07901,"Catanzaro - Università degli studi ""Magna Grecia""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,07901,"Catanzaro - Università degli studi ""Magna Grecia""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,07901,"Catanzaro - Università degli studi ""Magna Grecia""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2015-2016,08001,Reggio Calabria - Università degli studi Mediterranea,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",3,N,0,
+2015-2016,08001,Reggio Calabria - Università degli studi Mediterranea,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,08001,Reggio Calabria - Università degli studi Mediterranea,15 ,Altre tipologie non comprese nelle precedenti voci,13,0,0,0
+2015-2016,08003,Reggio Calabria - Università per Stranieri,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,08003,Reggio Calabria - Università per Stranieri,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,08003,Reggio Calabria - Università per Stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,17,0,0,0
+2015-2016,08201,Palermo - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,08201,Palermo - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,08201,Palermo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,194,0,0,0
+2015-2016,08301,Messina - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",93,0,0,
+2015-2016,08301,Messina - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,08301,Messina - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,443,0,0,0
+2015-2016,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",15 ,Altre tipologie non comprese nelle precedenti voci,487,0,0,0
+2015-2016,08701,Catania - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,08701,Catania - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",117,0,0,
+2015-2016,08701,Catania - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1745,0,0,0
+2015-2016,09001,Sassari - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,09001,Sassari - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,09001,Sassari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,15,0,0,0
+2015-2016,09201,Cagliari - Università degli studi,09 ,"Studenti in situazione di handicap con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2015-2016,09201,Cagliari - Università degli studi,10a,"Studenti che concludono gli studi entro i termini previsti e studenti che hanno conseguito annualmente tutti i crediti previsti  (d.lgs. 68/12 art. 9, c. 7b)",0,0,0,
+2015-2016,09201,Cagliari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,5020,0,0,0

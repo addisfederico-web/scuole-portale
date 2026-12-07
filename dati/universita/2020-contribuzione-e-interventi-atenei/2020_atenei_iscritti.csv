@@ -1,0 +1,393 @@
+ANNO_ACCADEMICO,COD_ATENEO,NOME_ATENEO,CODICE_ISCRIZIONE,DESCRIZIONE_ISCRIZIONE,ISCRITTI_LAUREA,ISCRITTI_DOTTORATO,ISCRITTI_SPECIALIZZAZIONE,ISCRITTI_MASTER
+2019-2020,00101,Torino - Università degli studi,T1 ,Totale iscritti,73084,918,1114,1912
+2019-2020,00101,Torino - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,757,,
+2019-2020,00101,Torino - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,00101,Torino - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,694,,,
+2019-2020,00102,Torino - Politecnico,T1 ,Totale iscritti,33671,762,0,256
+2019-2020,00102,Torino - Politecnico,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,677,,
+2019-2020,00102,Torino - Politecnico,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,00102,Torino - Politecnico,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,2804,,,
+2019-2020,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",T1 ,Totale iscritti,12934,130,511,246
+2019-2020,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,97,,
+2019-2020,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,17,0,0,0
+2019-2020,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,40,,,
+2019-2020,00401,Bra (CN) - Università di Scienze Gastronomiche,T1 ,Totale iscritti,367,7,0,81
+2019-2020,00401,Bra (CN) - Università di Scienze Gastronomiche,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,6,,
+2019-2020,00401,Bra (CN) - Università di Scienze Gastronomiche,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,00401,Bra (CN) - Università di Scienze Gastronomiche,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,00701,Aosta - Università degli studi,T1 ,Totale iscritti,1001,0,0,0
+2019-2020,00701,Aosta - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2019-2020,00701,Aosta - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,00701,Aosta - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,01001,Genova - Università degli studi,T1 ,Totale iscritti,29987,984,1123,309
+2019-2020,01001,Genova - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,797,,
+2019-2020,01001,Genova - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01001,Genova - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1348,,,
+2019-2020,01201,"Castellanza - Università ""Carlo Cattaneo""",T1 ,Totale iscritti,2463,20,0,130
+2019-2020,01201,"Castellanza - Università ""Carlo Cattaneo""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,17,,
+2019-2020,01201,"Castellanza - Università ""Carlo Cattaneo""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01201,"Castellanza - Università ""Carlo Cattaneo""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,01202,Varese - Università dell' Insubria,T1 ,Totale iscritti,11095,200,426,121
+2019-2020,01202,Varese - Università dell' Insubria,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,165,,
+2019-2020,01202,Varese - Università dell' Insubria,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01202,Varese - Università dell' Insubria,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,409,,,
+2019-2020,01301,"Novedrate (CO) - Università telematica ""e-Campus""",T1 ,Totale iscritti,20015,0,0,28190
+2019-2020,01301,"Novedrate (CO) - Università telematica ""e-Campus""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2019-2020,01301,"Novedrate (CO) - Università telematica ""e-Campus""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01301,"Novedrate (CO) - Università telematica ""e-Campus""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,01501,Milano - Università degli studi,T1 ,Totale iscritti,59046,932,1896,273
+2019-2020,01501,Milano - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,819,,
+2019-2020,01501,Milano - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01501,Milano - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1108,,,
+2019-2020,01502,Milano - Politecnico,T1 ,Totale iscritti,45040,1375,0,2426
+2019-2020,01502,Milano - Politecnico,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,1265,,
+2019-2020,01502,Milano - Politecnico,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01502,Milano - Politecnico,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,6505,,,
+2019-2020,01503,"Milano - Università commerciale ""Luigi Bocconi""",T1 ,Totale iscritti,13449,160,0,855
+2019-2020,01503,"Milano - Università commerciale ""Luigi Bocconi""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,142,,
+2019-2020,01503,"Milano - Università commerciale ""Luigi Bocconi""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,20
+2019-2020,01503,"Milano - Università commerciale ""Luigi Bocconi""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,01504,"Milano - Università Cattolica del ""Sacro Cuore""",T1 ,Totale iscritti,41184,507,1254,2714
+2019-2020,01504,"Milano - Università Cattolica del ""Sacro Cuore""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,421,,
+2019-2020,01504,"Milano - Università Cattolica del ""Sacro Cuore""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01504,"Milano - Università Cattolica del ""Sacro Cuore""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,74,,,
+2019-2020,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),T1 ,Totale iscritti,6738,29,0,498
+2019-2020,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,24,,
+2019-2020,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,41,,,
+2019-2020,01508,Milano - Università Vita-Salute San Raffaele,T1 ,Totale iscritti,2961,153,408,31
+2019-2020,01508,Milano - Università Vita-Salute San Raffaele,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,129,,
+2019-2020,01508,Milano - Università Vita-Salute San Raffaele,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01508,Milano - Università Vita-Salute San Raffaele,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,01509,Milano-Bicocca - Università degli studi,T1 ,Totale iscritti,33216,605,852,560
+2019-2020,01509,Milano-Bicocca - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,532,,
+2019-2020,01509,Milano-Bicocca - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01509,Milano-Bicocca - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,01510,Rozzano (MI) Humanitas University,T1 ,Totale iscritti,1134,41,287,9
+2019-2020,01510,Rozzano (MI) Humanitas University,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,38,,
+2019-2020,01510,Rozzano (MI) Humanitas University,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01510,Rozzano (MI) Humanitas University,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,01601,Bergamo - Università degli studi,T1 ,Totale iscritti,20965,163,0,200
+2019-2020,01601,Bergamo - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,141,,
+2019-2020,01601,Bergamo - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01601,Bergamo - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,361,,,
+2019-2020,01701,Brescia - Università degli studi,T1 ,Totale iscritti,14296,229,927,40
+2019-2020,01701,Brescia - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,189,,
+2019-2020,01701,Brescia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01701,Brescia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,113,,,
+2019-2020,01801,Pavia - Università degli studi,T1 ,Totale iscritti,22917,492,1100,795
+2019-2020,01801,Pavia - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,414,,
+2019-2020,01801,Pavia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01801,Pavia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,84,,,
+2019-2020,01802,Pavia - Istituto universitario di studi superiori,T1 ,Totale iscritti,0,65,0,0
+2019-2020,01802,Pavia - Istituto universitario di studi superiori,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,57,,
+2019-2020,01802,Pavia - Istituto universitario di studi superiori,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,01802,Pavia - Istituto universitario di studi superiori,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,02101,Bolzano - Libera Università,T1 ,Totale iscritti,3892,200,0,34
+2019-2020,02101,Bolzano - Libera Università,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,177,,
+2019-2020,02101,Bolzano - Libera Università,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,02101,Bolzano - Libera Università,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,02201,Trento - Università degli studi,T1 ,Totale iscritti,16888,677,0,77
+2019-2020,02201,Trento - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,641,,
+2019-2020,02201,Trento - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,28,0,0,0
+2019-2020,02201,Trento - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,180,,,
+2019-2020,02301,Verona - Università degli studi,T1 ,Totale iscritti,21305,387,1598,858
+2019-2020,02301,Verona - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,326,,
+2019-2020,02301,Verona - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,02301,Verona - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,547,,,
+2019-2020,02701,"Venezia - Università degli studi ""Cà Foscari""",T1 ,Totale iscritti,20352,306,0,602
+2019-2020,02701,"Venezia - Università degli studi ""Cà Foscari""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,281,,
+2019-2020,02701,"Venezia - Università degli studi ""Cà Foscari""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,02701,"Venezia - Università degli studi ""Cà Foscari""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,02702,Venezia - Università IUAV,T1 ,Totale iscritti,3690,117,25,189
+2019-2020,02702,Venezia - Università IUAV,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,93,,
+2019-2020,02702,Venezia - Università IUAV,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,02702,Venezia - Università IUAV,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,02801,Padova - Università degli studi,T1 ,Totale iscritti,60496,1358,2251,826
+2019-2020,02801,Padova - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,1231,,
+2019-2020,02801,Padova - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,02801,Padova - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,538,,,
+2019-2020,03001,Udine - Università degli studi,T1 ,Totale iscritti,14318,231,420,301
+2019-2020,03001,Udine - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,209,,
+2019-2020,03001,Udine - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,03001,Udine - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,114,,,
+2019-2020,03201,Trieste - Università degli studi,T1 ,Totale iscritti,14968,336,648,187
+2019-2020,03201,Trieste - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,304,,
+2019-2020,03201,Trieste - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,03201,Trieste - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,7,,,
+2019-2020,03202,Trieste - Scuola internazionale superiore di studi avanzati,T1 ,Totale iscritti,0,292,0,0
+2019-2020,03202,Trieste - Scuola internazionale superiore di studi avanzati,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,292,,
+2019-2020,03202,Trieste - Scuola internazionale superiore di studi avanzati,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,03202,Trieste - Scuola internazionale superiore di studi avanzati,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,03401,Parma - Università degli studi,T1 ,Totale iscritti,26192,422,751,547
+2019-2020,03401,Parma - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,375,,
+2019-2020,03401,Parma - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,03401,Parma - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,302,,,
+2019-2020,03601,Modena e Reggio Emilia - Università degli studi,T1 ,Totale iscritti,26304,416,1009,586
+2019-2020,03601,Modena e Reggio Emilia - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,324,,
+2019-2020,03601,Modena e Reggio Emilia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,03601,Modena e Reggio Emilia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,362,,,
+2019-2020,03701,Bologna - Università degli studi,T1 ,Totale iscritti,78819,1622,1799,1516
+2019-2020,03701,Bologna - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,1556,,
+2019-2020,03701,Bologna - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,03701,Bologna - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1007,,,
+2019-2020,03801,Ferrara - Università degli studi,T1 ,Totale iscritti,22582,348,593,373
+2019-2020,03801,Ferrara - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,303,,
+2019-2020,03801,Ferrara - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,12
+2019-2020,03801,Ferrara - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,04101,"Urbino - Università degli studi ""Carlo Bo""",T1 ,Totale iscritti,14196,117,0,215
+2019-2020,04101,"Urbino - Università degli studi ""Carlo Bo""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,99,,
+2019-2020,04101,"Urbino - Università degli studi ""Carlo Bo""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,04101,"Urbino - Università degli studi ""Carlo Bo""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,113,,,
+2019-2020,04201,Ancona - Università Politecnica delle Marche,T1 ,Totale iscritti,14112,334,588,186
+2019-2020,04201,Ancona - Università Politecnica delle Marche,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,277,,
+2019-2020,04201,Ancona - Università Politecnica delle Marche,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,04201,Ancona - Università Politecnica delle Marche,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,117,,,
+2019-2020,04301,Macerata - Università degli studi,T1 ,Totale iscritti,9720,120,51,130
+2019-2020,04301,Macerata - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,97,,
+2019-2020,04301,Macerata - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,3
+2019-2020,04301,Macerata - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,953,,,
+2019-2020,04302,Camerino - Università degli studi,T1 ,Totale iscritti,5983,165,168,271
+2019-2020,04302,Camerino - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,143,,
+2019-2020,04302,Camerino - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,04302,Camerino - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,15,,,
+2019-2020,04601,Lucca - Scuola IMT Alti Studi,T1 ,Totale iscritti,0,162,0,0
+2019-2020,04601,Lucca - Scuola IMT Alti Studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,105,,
+2019-2020,04601,Lucca - Scuola IMT Alti Studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,04601,Lucca - Scuola IMT Alti Studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,04801,Firenze - Università degli studi,T1 ,Totale iscritti,49800,913,837,707
+2019-2020,04801,Firenze - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,751,,
+2019-2020,04801,Firenze - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,04801,Firenze - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1009,,,
+2019-2020,04804,"Firenze - Università telematica ""Italian University line""",T1 ,Totale iscritti,395,0,0,604
+2019-2020,04804,"Firenze - Università telematica ""Italian University line""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2019-2020,04804,"Firenze - Università telematica ""Italian University line""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,04804,"Firenze - Università telematica ""Italian University line""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05001,Pisa - Università degli studi,T1 ,Totale iscritti,44561,800,1107,1098
+2019-2020,05001,Pisa - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,644,,
+2019-2020,05001,Pisa - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,4,0,0,32
+2019-2020,05001,Pisa - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,102,,,
+2019-2020,05002,Pisa - Scuola normale superiore,T1 ,Totale iscritti,0,311,0,0
+2019-2020,05002,Pisa - Scuola normale superiore,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,311,,
+2019-2020,05002,Pisa - Scuola normale superiore,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05002,Pisa - Scuola normale superiore,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",T1 ,Totale iscritti,0,246,0,157
+2019-2020,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,246,,
+2019-2020,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05201,Siena - Università degli studi,T1 ,Totale iscritti,15351,450,90,395
+2019-2020,05201,Siena - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,374,,
+2019-2020,05201,Siena - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,5
+2019-2020,05201,Siena - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,156,,,
+2019-2020,05202,Siena - Università per stranieri,T1 ,Totale iscritti,2096,35,33,35
+2019-2020,05202,Siena - Università per stranieri,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,29,,
+2019-2020,05202,Siena - Università per stranieri,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05202,Siena - Università per stranieri,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1,,,
+2019-2020,05401,Perugia - Università degli studi,T1 ,Totale iscritti,22749,389,89,96
+2019-2020,05401,Perugia - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,318,,
+2019-2020,05401,Perugia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,12
+2019-2020,05401,Perugia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,55,,,
+2019-2020,05403,Perugia - Università per stranieri,T1 ,Totale iscritti,1006,26,0,41
+2019-2020,05403,Perugia - Università per stranieri,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,18,,
+2019-2020,05403,Perugia - Università per stranieri,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05403,Perugia - Università per stranieri,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05601,Viterbo - Università della Tuscia,T1 ,Totale iscritti,7585,171,0,19
+2019-2020,05601,Viterbo - Università della Tuscia,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,140,,
+2019-2020,05601,Viterbo - Università della Tuscia,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,1034,0,0,0
+2019-2020,05601,Viterbo - Università della Tuscia,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,14,,,
+2019-2020,05801,"Roma - Università degli studi ""La Sapienza""",T1 ,Totale iscritti,101437,2938,3096,2162
+2019-2020,05801,"Roma - Università degli studi ""La Sapienza""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,2256,,
+2019-2020,05801,"Roma - Università degli studi ""La Sapienza""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05801,"Roma - Università degli studi ""La Sapienza""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1614,,,
+2019-2020,05802,"Roma - Università degli studi di ""Tor Vergata""",T1 ,Totale iscritti,25737,1028,24,939
+2019-2020,05802,"Roma - Università degli studi di ""Tor Vergata""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,745,,
+2019-2020,05802,"Roma - Università degli studi di ""Tor Vergata""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05802,"Roma - Università degli studi di ""Tor Vergata""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,317,,,
+2019-2020,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),T1 ,Totale iscritti,6071,54,40,969
+2019-2020,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,42,,
+2019-2020,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,40,0,0,15
+2019-2020,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,9,,,
+2019-2020,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,T1 ,Totale iscritti,9454,84,11,1371
+2019-2020,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,80,,
+2019-2020,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05806,"Roma - Università degli studi del ""Foro Italico""",T1 ,Totale iscritti,2019,27,0,0
+2019-2020,05806,"Roma - Università degli studi del ""Foro Italico""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,24,,
+2019-2020,05806,"Roma - Università degli studi del ""Foro Italico""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05806,"Roma - Università degli studi del ""Foro Italico""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,5,,,
+2019-2020,05807,Roma - III Università degli studi,T1 ,Totale iscritti,30571,499,1,8
+2019-2020,05807,Roma - III Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,418,,
+2019-2020,05807,Roma - III Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05807,Roma - III Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,387,,,
+2019-2020,05808,"Roma - Università ""Campus Bio-Medico""",T1 ,Totale iscritti,2041,75,353,182
+2019-2020,05808,"Roma - Università ""Campus Bio-Medico""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,58,,
+2019-2020,05808,"Roma - Università ""Campus Bio-Medico""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05808,"Roma - Università ""Campus Bio-Medico""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05809,Roma - Università degli Studi Internazionali – UNINT,T1 ,Totale iscritti,1718,5,0,477
+2019-2020,05809,Roma - Università degli Studi Internazionali – UNINT,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,3,,
+2019-2020,05809,Roma - Università degli Studi Internazionali – UNINT,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05809,Roma - Università degli Studi Internazionali – UNINT,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,23,,,
+2019-2020,05810,"Roma - Università telematica ""Guglielmo Marconi""",T1 ,Totale iscritti,8159,123,180,649
+2019-2020,05810,"Roma - Università telematica ""Guglielmo Marconi""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,25,,
+2019-2020,05810,"Roma - Università telematica ""Guglielmo Marconi""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05810,"Roma - Università telematica ""Guglielmo Marconi""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05811,"Roma - Università telematica ""Unitelma Sapienza""",T1 ,Totale iscritti,3002,0,0,4289
+2019-2020,05811,"Roma - Università telematica ""Unitelma Sapienza""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2019-2020,05811,"Roma - Università telematica ""Unitelma Sapienza""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05811,"Roma - Università telematica ""Unitelma Sapienza""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05812,Roma - Università Europea,T1 ,Totale iscritti,1481,19,0,56
+2019-2020,05812,Roma - Università Europea,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,18,,
+2019-2020,05812,Roma - Università Europea,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05812,Roma - Università Europea,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",T1 ,Totale iscritti,9371,15,0,636
+2019-2020,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,7,,
+2019-2020,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05814,Roma - Universitas telematica Mercatorum,T1 ,Totale iscritti,3567,0,0,0
+2019-2020,05814,Roma - Universitas telematica Mercatorum,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2019-2020,05814,Roma - Universitas telematica Mercatorum,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05814,Roma - Universitas telematica Mercatorum,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05815,Roma - Università telematica Niccolò Cusano (già UNISU),T1 ,Totale iscritti,-3,-3,-3,-3
+2019-2020,05815,Roma - Università telematica Niccolò Cusano (già UNISU),T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,-3,,
+2019-2020,05815,Roma - Università telematica Niccolò Cusano (già UNISU),T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,-3,-3,-3,-3
+2019-2020,05815,Roma - Università telematica Niccolò Cusano (già UNISU),T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,-3,,,
+2019-2020,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",T1 ,Totale iscritti,6451,0,0,0
+2019-2020,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2019-2020,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,4,0,0,0
+2019-2020,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05817,Roma - Link Campus University,T1 ,Totale iscritti,598,0,0,145
+2019-2020,05817,Roma - Link Campus University,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2019-2020,05817,Roma - Link Campus University,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05817,Roma - Link Campus University,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,05818,Roma - Saint Camillus International,T1 ,Totale iscritti,663,0,0,125
+2019-2020,05818,Roma - Saint Camillus International,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2019-2020,05818,Roma - Saint Camillus International,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,05818,Roma - Saint Camillus International,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,T1 ,Totale iscritti,6914,99,0,107
+2019-2020,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,73,,
+2019-2020,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,981,,,
+2019-2020,06201,Benevento - Università degli studi del Sannio,T1 ,Totale iscritti,4132,115,0,0
+2019-2020,06201,Benevento - Università degli studi del Sannio,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,94,,
+2019-2020,06201,Benevento - Università degli studi del Sannio,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06201,Benevento - Università degli studi del Sannio,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,4,,,
+2019-2020,06202,"Benevento - Università telematica ""Giustino Fortunato""",T1 ,Totale iscritti,1044,0,0,2303
+2019-2020,06202,"Benevento - Università telematica ""Giustino Fortunato""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2019-2020,06202,"Benevento - Università telematica ""Giustino Fortunato""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06202,"Benevento - Università telematica ""Giustino Fortunato""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,06301,"Napoli - Università degli studi ""Federico II""",T1 ,Totale iscritti,71188,993,1411,623
+2019-2020,06301,"Napoli - Università degli studi ""Federico II""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,795,,
+2019-2020,06301,"Napoli - Università degli studi ""Federico II""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06301,"Napoli - Università degli studi ""Federico II""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,06302,"Napoli - Università degli studi ""Parthenope""",T1 ,Totale iscritti,10290,169,0,223
+2019-2020,06302,"Napoli - Università degli studi ""Parthenope""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,133,,
+2019-2020,06302,"Napoli - Università degli studi ""Parthenope""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06302,"Napoli - Università degli studi ""Parthenope""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,3,,,
+2019-2020,06303,"Napoli - Università degli studi ""L' Orientale""",T1 ,Totale iscritti,11191,98,0,34
+2019-2020,06303,"Napoli - Università degli studi ""L' Orientale""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,89,,
+2019-2020,06303,"Napoli - Università degli studi ""L' Orientale""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06303,"Napoli - Università degli studi ""L' Orientale""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",T1 ,Totale iscritti,8249,33,93,505
+2019-2020,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,30,,
+2019-2020,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",T1 ,Totale iscritti,21337,551,792,92
+2019-2020,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,429,,
+2019-2020,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,95,,,
+2019-2020,06307,"Napoli - Università telematica ""Pegaso""",T1 ,Totale iscritti,-1,-1,-1,-1
+2019-2020,06307,"Napoli - Università telematica ""Pegaso""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,-1,,
+2019-2020,06307,"Napoli - Università telematica ""Pegaso""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,-1,-1,-1,-1
+2019-2020,06307,"Napoli - Università telematica ""Pegaso""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,-1,,,
+2019-2020,06501,Salerno - Università degli studi,T1 ,Totale iscritti,34823,529,341,233
+2019-2020,06501,Salerno - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,409,,
+2019-2020,06501,Salerno - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06501,Salerno - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,11,,,
+2019-2020,06601,L'Aquila - Università degli studi,T1 ,Totale iscritti,15033,223,384,294
+2019-2020,06601,L'Aquila - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,187,,
+2019-2020,06601,L'Aquila - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06601,L'Aquila - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,95,,,
+2019-2020,06603,L'Aquila - Gran Sasso Science Institute,T1 ,Totale iscritti,0,99,0,0
+2019-2020,06603,L'Aquila - Gran Sasso Science Institute,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,99,,
+2019-2020,06603,L'Aquila - Gran Sasso Science Institute,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06603,L'Aquila - Gran Sasso Science Institute,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,06701,Teramo - Università degli studi,T1 ,Totale iscritti,5311,150,173,77
+2019-2020,06701,Teramo - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,126,,
+2019-2020,06701,Teramo - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06701,Teramo - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,247,,,
+2019-2020,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,T1 ,Totale iscritti,21919,280,461,231
+2019-2020,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,271,,
+2019-2020,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,168,,,
+2019-2020,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",T1 ,Totale iscritti,40,0,0,1
+2019-2020,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,0,,
+2019-2020,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,07001,Campobasso - Università degli studi del Molise,T1 ,Totale iscritti,6397,112,19,197
+2019-2020,07001,Campobasso - Università degli studi del Molise,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,93,,
+2019-2020,07001,Campobasso - Università degli studi del Molise,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,07001,Campobasso - Università degli studi del Molise,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,106,,,
+2019-2020,07101,Foggia - Università degli studi,T1 ,Totale iscritti,9752,61,9,0
+2019-2020,07101,Foggia - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,49,,
+2019-2020,07101,Foggia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,07101,Foggia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,12,,,
+2019-2020,07201,Bari - Università degli studi,T1 ,Totale iscritti,41064,515,1498,873
+2019-2020,07201,Bari - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,470,,
+2019-2020,07201,Bari - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,07201,Bari - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,244,,,
+2019-2020,07202,Bari - Politecnico,T1 ,Totale iscritti,9617,173,18,7
+2019-2020,07202,Bari - Politecnico,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,148,,
+2019-2020,07202,Bari - Politecnico,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,07202,Bari - Politecnico,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,42,,,
+2019-2020,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",T1 ,Totale iscritti,1574,25,11,610
+2019-2020,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,21,,
+2019-2020,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,1
+2019-2020,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,07501,Lecce - Università del Salento,T1 ,Totale iscritti,16714,263,66,90
+2019-2020,07501,Lecce - Università del Salento,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,234,,
+2019-2020,07501,Lecce - Università del Salento,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,07501,Lecce - Università del Salento,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,07601,Potenza - Università degli studi della Basilicata,T1 ,Totale iscritti,5929,134,35,0
+2019-2020,07601,Potenza - Università degli studi della Basilicata,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,116,,
+2019-2020,07601,Potenza - Università degli studi della Basilicata,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,07601,Potenza - Università degli studi della Basilicata,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,07801,Arcavacata di Rende - Università della Calabria,T1 ,Totale iscritti,24300,286,0,182
+2019-2020,07801,Arcavacata di Rende - Università della Calabria,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,233,,
+2019-2020,07801,Arcavacata di Rende - Università della Calabria,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,4
+2019-2020,07801,Arcavacata di Rende - Università della Calabria,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,07901,"Catanzaro - Università degli studi ""Magna Grecia""",T1 ,Totale iscritti,10594,122,556,12
+2019-2020,07901,"Catanzaro - Università degli studi ""Magna Grecia""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,110,,
+2019-2020,07901,"Catanzaro - Università degli studi ""Magna Grecia""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,07901,"Catanzaro - Università degli studi ""Magna Grecia""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,08001,Reggio Calabria - Università degli studi Mediterranea,T1 ,Totale iscritti,4832,117,35,0
+2019-2020,08001,Reggio Calabria - Università degli studi Mediterranea,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,98,,
+2019-2020,08001,Reggio Calabria - Università degli studi Mediterranea,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,08001,Reggio Calabria - Università degli studi Mediterranea,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,3,,,
+2019-2020,08003,Reggio Calabria - Università per Stranieri,T1 ,Totale iscritti,628,16,0,15515
+2019-2020,08003,Reggio Calabria - Università per Stranieri,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,11,,
+2019-2020,08003,Reggio Calabria - Università per Stranieri,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,08003,Reggio Calabria - Università per Stranieri,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,08201,Palermo - Università degli studi,T1 ,Totale iscritti,41095,491,1052,242
+2019-2020,08201,Palermo - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,440,,
+2019-2020,08201,Palermo - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,08201,Palermo - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,4356,,,
+2019-2020,08301,Messina - Università degli studi,T1 ,Totale iscritti,21831,307,923,194
+2019-2020,08301,Messina - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,254,,
+2019-2020,08301,Messina - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,08301,Messina - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",T1 ,Totale iscritti,4693,61,18,0
+2019-2020,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,48,,
+2019-2020,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,08701,Catania - Università degli studi,T1 ,Totale iscritti,37590,478,758,275
+2019-2020,08701,Catania - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,412,,
+2019-2020,08701,Catania - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,08701,Catania - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,433,,,
+2019-2020,09001,Sassari - Università degli studi,T1 ,Totale iscritti,13024,214,149,0
+2019-2020,09001,Sassari - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,187,,
+2019-2020,09001,Sassari - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,09001,Sassari - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,
+2019-2020,09201,Cagliari - Università degli studi,T1 ,Totale iscritti,23778,329,444,13
+2019-2020,09201,Cagliari - Università degli studi,T1a,Totale iscritti - di cui dottorandi con supporto finanziario,,284,,
+2019-2020,09201,Cagliari - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2019-2020,09201,Cagliari - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,381,,,

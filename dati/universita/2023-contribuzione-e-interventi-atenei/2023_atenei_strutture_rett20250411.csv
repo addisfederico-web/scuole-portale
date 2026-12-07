@@ -1,0 +1,1090 @@
+DATA,COD_Ateneo,NOME_ATENEO,CODICE_STRUTTURA,DESCRIZIONE_STRUTTURA,NUMERO_STRUTTURE,POSTI_DISPONIBILI
+01/11/2023,00101,Torino - Università degli studi,01 ,Mense,0,0
+01/11/2023,00101,Torino - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,00101,Torino - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,00101,Torino - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,00101,Torino - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,00101,Torino - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,00101,Torino - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,00101,Torino - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,00101,Torino - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,00101,Torino - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,00101,Torino - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,00102,Torino - Politecnico,01 ,Mense,0,0
+01/11/2023,00102,Torino - Politecnico,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,00102,Torino - Politecnico,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,00102,Torino - Politecnico,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,00102,Torino - Politecnico,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,00102,Torino - Politecnico,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,00102,Torino - Politecnico,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,00102,Torino - Politecnico,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,00102,Torino - Politecnico,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,00102,Torino - Politecnico,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,00102,Torino - Politecnico,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",01 ,Mense,0,0
+01/11/2023,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,00401,Bra (CN) - Università di Scienze Gastronomiche,01 ,Mense,1,135
+01/11/2023,00401,Bra (CN) - Università di Scienze Gastronomiche,02 ,Residenze direttamente gestite dall'istituto (*),8,38
+01/11/2023,00401,Bra (CN) - Università di Scienze Gastronomiche,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,19
+01/11/2023,00401,Bra (CN) - Università di Scienze Gastronomiche,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,00401,Bra (CN) - Università di Scienze Gastronomiche,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,00401,Bra (CN) - Università di Scienze Gastronomiche,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,00401,Bra (CN) - Università di Scienze Gastronomiche,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,00401,Bra (CN) - Università di Scienze Gastronomiche,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,00401,Bra (CN) - Università di Scienze Gastronomiche,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,00401,Bra (CN) - Università di Scienze Gastronomiche,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,00401,Bra (CN) - Università di Scienze Gastronomiche,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,00701,Aosta - Università degli studi,01 ,Mense,0,0
+01/11/2023,00701,Aosta - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,00701,Aosta - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,00701,Aosta - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,00701,Aosta - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,00701,Aosta - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,00701,Aosta - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,00701,Aosta - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,00701,Aosta - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,00701,Aosta - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,00701,Aosta - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01001,Genova - Università degli studi,01 ,Mense,0,0
+01/11/2023,01001,Genova - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01001,Genova - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01001,Genova - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01001,Genova - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01001,Genova - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01001,Genova - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01001,Genova - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01001,Genova - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01001,Genova - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01001,Genova - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01201,"Castellanza - Università ""Carlo Cattaneo""",01 ,Mense,0,0
+01/11/2023,01201,"Castellanza - Università ""Carlo Cattaneo""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01201,"Castellanza - Università ""Carlo Cattaneo""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01201,"Castellanza - Università ""Carlo Cattaneo""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01201,"Castellanza - Università ""Carlo Cattaneo""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01201,"Castellanza - Università ""Carlo Cattaneo""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01201,"Castellanza - Università ""Carlo Cattaneo""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),1,342
+01/11/2023,01201,"Castellanza - Università ""Carlo Cattaneo""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,212
+01/11/2023,01201,"Castellanza - Università ""Carlo Cattaneo""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,107
+01/11/2023,01201,"Castellanza - Università ""Carlo Cattaneo""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01201,"Castellanza - Università ""Carlo Cattaneo""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01202,Varese - Università dell' Insubria,01 ,Mense,0,0
+01/11/2023,01202,Varese - Università dell' Insubria,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01202,Varese - Università dell' Insubria,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01202,Varese - Università dell' Insubria,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01202,Varese - Università dell' Insubria,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01202,Varese - Università dell' Insubria,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01202,Varese - Università dell' Insubria,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01202,Varese - Università dell' Insubria,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01202,Varese - Università dell' Insubria,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01202,Varese - Università dell' Insubria,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01202,Varese - Università dell' Insubria,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01301,"Novedrate (CO) - Università telematica ""e-Campus""",01 ,Mense,0,0
+01/11/2023,01301,"Novedrate (CO) - Università telematica ""e-Campus""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01301,"Novedrate (CO) - Università telematica ""e-Campus""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01301,"Novedrate (CO) - Università telematica ""e-Campus""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01301,"Novedrate (CO) - Università telematica ""e-Campus""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01301,"Novedrate (CO) - Università telematica ""e-Campus""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01301,"Novedrate (CO) - Università telematica ""e-Campus""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01301,"Novedrate (CO) - Università telematica ""e-Campus""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01301,"Novedrate (CO) - Università telematica ""e-Campus""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01301,"Novedrate (CO) - Università telematica ""e-Campus""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01301,"Novedrate (CO) - Università telematica ""e-Campus""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01501,Milano - Università degli studi,01 ,Mense,0,0
+01/11/2023,01501,Milano - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01501,Milano - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01501,Milano - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01501,Milano - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01501,Milano - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01501,Milano - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01501,Milano - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01501,Milano - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01501,Milano - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01501,Milano - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01502,Milano - Politecnico,01 ,Mense,0,0
+01/11/2023,01502,Milano - Politecnico,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01502,Milano - Politecnico,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01502,Milano - Politecnico,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01502,Milano - Politecnico,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01502,Milano - Politecnico,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01502,Milano - Politecnico,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01502,Milano - Politecnico,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01502,Milano - Politecnico,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01502,Milano - Politecnico,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01502,Milano - Politecnico,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01503,"Milano - Università commerciale ""Luigi Bocconi""",01 ,Mense,0,0
+01/11/2023,01503,"Milano - Università commerciale ""Luigi Bocconi""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01503,"Milano - Università commerciale ""Luigi Bocconi""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01503,"Milano - Università commerciale ""Luigi Bocconi""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01503,"Milano - Università commerciale ""Luigi Bocconi""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01503,"Milano - Università commerciale ""Luigi Bocconi""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01503,"Milano - Università commerciale ""Luigi Bocconi""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),1,352
+01/11/2023,01503,"Milano - Università commerciale ""Luigi Bocconi""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01503,"Milano - Università commerciale ""Luigi Bocconi""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01503,"Milano - Università commerciale ""Luigi Bocconi""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01503,"Milano - Università commerciale ""Luigi Bocconi""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01504,"Milano - Università Cattolica del ""Sacro Cuore""",01 ,Mense,0,0
+01/11/2023,01504,"Milano - Università Cattolica del ""Sacro Cuore""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01504,"Milano - Università Cattolica del ""Sacro Cuore""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01504,"Milano - Università Cattolica del ""Sacro Cuore""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01504,"Milano - Università Cattolica del ""Sacro Cuore""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01504,"Milano - Università Cattolica del ""Sacro Cuore""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01504,"Milano - Università Cattolica del ""Sacro Cuore""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01504,"Milano - Università Cattolica del ""Sacro Cuore""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01504,"Milano - Università Cattolica del ""Sacro Cuore""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01504,"Milano - Università Cattolica del ""Sacro Cuore""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01504,"Milano - Università Cattolica del ""Sacro Cuore""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),01 ,Mense,0,0
+01/11/2023,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01508,Milano - Università Vita-Salute San Raffaele,01 ,Mense,0,0
+01/11/2023,01508,Milano - Università Vita-Salute San Raffaele,02 ,Residenze direttamente gestite dall'istituto (*),2,137
+01/11/2023,01508,Milano - Università Vita-Salute San Raffaele,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,129
+01/11/2023,01508,Milano - Università Vita-Salute San Raffaele,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01508,Milano - Università Vita-Salute San Raffaele,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01508,Milano - Università Vita-Salute San Raffaele,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01508,Milano - Università Vita-Salute San Raffaele,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01508,Milano - Università Vita-Salute San Raffaele,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01508,Milano - Università Vita-Salute San Raffaele,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01508,Milano - Università Vita-Salute San Raffaele,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01508,Milano - Università Vita-Salute San Raffaele,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01509,Milano-Bicocca - Università degli studi,01 ,Mense,0,0
+01/11/2023,01509,Milano-Bicocca - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01509,Milano-Bicocca - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01509,Milano-Bicocca - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01509,Milano-Bicocca - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01509,Milano-Bicocca - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01509,Milano-Bicocca - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01509,Milano-Bicocca - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01509,Milano-Bicocca - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01509,Milano-Bicocca - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01509,Milano-Bicocca - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01510,Rozzano (MI) - Humanitas University,01 ,Mense,1,470
+01/11/2023,01510,Rozzano (MI) - Humanitas University,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01510,Rozzano (MI) - Humanitas University,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01510,Rozzano (MI) - Humanitas University,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01510,Rozzano (MI) - Humanitas University,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01510,Rozzano (MI) - Humanitas University,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01510,Rozzano (MI) - Humanitas University,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),1,240
+01/11/2023,01510,Rozzano (MI) - Humanitas University,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,172
+01/11/2023,01510,Rozzano (MI) - Humanitas University,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01510,Rozzano (MI) - Humanitas University,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01510,Rozzano (MI) - Humanitas University,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01601,Bergamo - Università degli studi,01 ,Mense,0,0
+01/11/2023,01601,Bergamo - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01601,Bergamo - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01601,Bergamo - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01601,Bergamo - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01601,Bergamo - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01601,Bergamo - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01601,Bergamo - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01601,Bergamo - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01601,Bergamo - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01601,Bergamo - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01701,Brescia - Università degli studi,01 ,Mense,0,0
+01/11/2023,01701,Brescia - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01701,Brescia - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01701,Brescia - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01701,Brescia - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01701,Brescia - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01701,Brescia - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01701,Brescia - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01701,Brescia - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01701,Brescia - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01701,Brescia - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01801,Pavia - Università degli studi,01 ,Mense,0,0
+01/11/2023,01801,Pavia - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01801,Pavia - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01801,Pavia - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01801,Pavia - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01801,Pavia - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01801,Pavia - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01801,Pavia - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01801,Pavia - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01801,Pavia - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01801,Pavia - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01802,Pavia - Istituto universitario di studi superiori,01 ,Mense,0,0
+01/11/2023,01802,Pavia - Istituto universitario di studi superiori,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,01802,Pavia - Istituto universitario di studi superiori,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,01802,Pavia - Istituto universitario di studi superiori,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,01802,Pavia - Istituto universitario di studi superiori,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,01802,Pavia - Istituto universitario di studi superiori,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,01802,Pavia - Istituto universitario di studi superiori,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,01802,Pavia - Istituto universitario di studi superiori,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,01802,Pavia - Istituto universitario di studi superiori,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,01802,Pavia - Istituto universitario di studi superiori,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,01802,Pavia - Istituto universitario di studi superiori,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,02101,Bolzano - Libera Università,01 ,Mense,0,0
+01/11/2023,02101,Bolzano - Libera Università,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,02101,Bolzano - Libera Università,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,02101,Bolzano - Libera Università,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,02101,Bolzano - Libera Università,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,02101,Bolzano - Libera Università,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,02101,Bolzano - Libera Università,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,02101,Bolzano - Libera Università,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,02101,Bolzano - Libera Università,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,02101,Bolzano - Libera Università,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,02101,Bolzano - Libera Università,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,02201,Trento - Università degli studi,01 ,Mense,0,0
+01/11/2023,02201,Trento - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),1,107
+01/11/2023,02201,Trento - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,73
+01/11/2023,02201,Trento - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,02201,Trento - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,02201,Trento - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,02201,Trento - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,02201,Trento - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,02201,Trento - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,02201,Trento - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,02201,Trento - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,02301,Verona - Università degli studi,01 ,Mense,0,0
+01/11/2023,02301,Verona - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,02301,Verona - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,02301,Verona - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,02301,Verona - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,02301,Verona - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,02301,Verona - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,02301,Verona - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,02301,Verona - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,02301,Verona - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,02301,Verona - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,02701,Venezia - Università Ca' Foscari Venezia,01 ,Mense,0,0
+01/11/2023,02701,Venezia - Università Ca' Foscari Venezia,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,02701,Venezia - Università Ca' Foscari Venezia,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,02701,Venezia - Università Ca' Foscari Venezia,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,02701,Venezia - Università Ca' Foscari Venezia,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,02701,Venezia - Università Ca' Foscari Venezia,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,02701,Venezia - Università Ca' Foscari Venezia,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),14,842
+01/11/2023,02701,Venezia - Università Ca' Foscari Venezia,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,436
+01/11/2023,02701,Venezia - Università Ca' Foscari Venezia,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,228
+01/11/2023,02701,Venezia - Università Ca' Foscari Venezia,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,02701,Venezia - Università Ca' Foscari Venezia,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,02702,Venezia - Università IUAV,01 ,Mense,0,0
+01/11/2023,02702,Venezia - Università IUAV,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,02702,Venezia - Università IUAV,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,02702,Venezia - Università IUAV,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,02702,Venezia - Università IUAV,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,02702,Venezia - Università IUAV,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,02702,Venezia - Università IUAV,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,02702,Venezia - Università IUAV,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,02702,Venezia - Università IUAV,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,02702,Venezia - Università IUAV,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,02702,Venezia - Università IUAV,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,02801,Padova - Università degli studi,01 ,Mense,0,0
+01/11/2023,02801,Padova - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),14,179
+01/11/2023,02801,Padova - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,101
+01/11/2023,02801,Padova - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,02801,Padova - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,02801,Padova - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,02801,Padova - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),11,66
+01/11/2023,02801,Padova - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,24
+01/11/2023,02801,Padova - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,42
+01/11/2023,02801,Padova - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),1,24
+01/11/2023,02801,Padova - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,24
+01/11/2023,03001,Udine - Università degli studi,01 ,Mense,0,0
+01/11/2023,03001,Udine - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),1,94
+01/11/2023,03001,Udine - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,92
+01/11/2023,03001,Udine - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,03001,Udine - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,03001,Udine - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03001,Udine - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,03001,Udine - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,03001,Udine - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,03001,Udine - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,03001,Udine - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03201,Trieste - Università degli studi,01 ,Mense,0,0
+01/11/2023,03201,Trieste - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,03201,Trieste - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,03201,Trieste - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,03201,Trieste - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,03201,Trieste - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03201,Trieste - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,03201,Trieste - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,03201,Trieste - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,03201,Trieste - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,03201,Trieste - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03202,Trieste - Scuola internazionale superiore di studi avanzati,01 ,Mense,0,0
+01/11/2023,03202,Trieste - Scuola internazionale superiore di studi avanzati,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,03202,Trieste - Scuola internazionale superiore di studi avanzati,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,03202,Trieste - Scuola internazionale superiore di studi avanzati,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,03202,Trieste - Scuola internazionale superiore di studi avanzati,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,03202,Trieste - Scuola internazionale superiore di studi avanzati,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03202,Trieste - Scuola internazionale superiore di studi avanzati,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,03202,Trieste - Scuola internazionale superiore di studi avanzati,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,03202,Trieste - Scuola internazionale superiore di studi avanzati,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,03202,Trieste - Scuola internazionale superiore di studi avanzati,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,03202,Trieste - Scuola internazionale superiore di studi avanzati,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03401,Parma - Università degli studi,01 ,Mense,0,0
+01/11/2023,03401,Parma - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,03401,Parma - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,03401,Parma - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,03401,Parma - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,03401,Parma - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03401,Parma - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,03401,Parma - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,03401,Parma - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,03401,Parma - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,03401,Parma - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03601,Modena e Reggio Emilia - Università degli studi,01 ,Mense,0,0
+01/11/2023,03601,Modena e Reggio Emilia - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),2,21
+01/11/2023,03601,Modena e Reggio Emilia - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,21
+01/11/2023,03601,Modena e Reggio Emilia - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,03601,Modena e Reggio Emilia - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,03601,Modena e Reggio Emilia - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03601,Modena e Reggio Emilia - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,03601,Modena e Reggio Emilia - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,03601,Modena e Reggio Emilia - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,03601,Modena e Reggio Emilia - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,03601,Modena e Reggio Emilia - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03701,Bologna - Università degli studi,01 ,Mense,0,0
+01/11/2023,03701,Bologna - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,03701,Bologna - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,03701,Bologna - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,03701,Bologna - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,03701,Bologna - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03701,Bologna - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,03701,Bologna - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,03701,Bologna - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,03701,Bologna - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,03701,Bologna - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03801,Ferrara - Università degli studi,01 ,Mense,0,0
+01/11/2023,03801,Ferrara - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,03801,Ferrara - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,03801,Ferrara - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,03801,Ferrara - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,03801,Ferrara - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,03801,Ferrara - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),1,23
+01/11/2023,03801,Ferrara - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,23
+01/11/2023,03801,Ferrara - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,03801,Ferrara - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,03801,Ferrara - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04101,"Urbino - Università degli studi ""Carlo Bo""",01 ,Mense,0,0
+01/11/2023,04101,"Urbino - Università degli studi ""Carlo Bo""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,04101,"Urbino - Università degli studi ""Carlo Bo""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,04101,"Urbino - Università degli studi ""Carlo Bo""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,04101,"Urbino - Università degli studi ""Carlo Bo""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,04101,"Urbino - Università degli studi ""Carlo Bo""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04101,"Urbino - Università degli studi ""Carlo Bo""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,04101,"Urbino - Università degli studi ""Carlo Bo""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,04101,"Urbino - Università degli studi ""Carlo Bo""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,04101,"Urbino - Università degli studi ""Carlo Bo""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,04101,"Urbino - Università degli studi ""Carlo Bo""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04201,Ancona - Università Politecnica delle Marche,01 ,Mense,0,0
+01/11/2023,04201,Ancona - Università Politecnica delle Marche,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,04201,Ancona - Università Politecnica delle Marche,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,04201,Ancona - Università Politecnica delle Marche,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,04201,Ancona - Università Politecnica delle Marche,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,04201,Ancona - Università Politecnica delle Marche,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04201,Ancona - Università Politecnica delle Marche,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,04201,Ancona - Università Politecnica delle Marche,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,04201,Ancona - Università Politecnica delle Marche,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,04201,Ancona - Università Politecnica delle Marche,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,04201,Ancona - Università Politecnica delle Marche,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04301,Macerata - Università degli studi,01 ,Mense,0,0
+01/11/2023,04301,Macerata - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,04301,Macerata - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,04301,Macerata - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,04301,Macerata - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,04301,Macerata - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04301,Macerata - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),7,215
+01/11/2023,04301,Macerata - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,108
+01/11/2023,04301,Macerata - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,19
+01/11/2023,04301,Macerata - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,04301,Macerata - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04302,Camerino - Università degli studi,01 ,Mense,0,0
+01/11/2023,04302,Camerino - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,04302,Camerino - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,04302,Camerino - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,04302,Camerino - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,04302,Camerino - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04302,Camerino - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,04302,Camerino - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,04302,Camerino - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,04302,Camerino - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,04302,Camerino - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04601,Lucca - Scuola IMT Alti Studi,01 ,Mense,1,124
+01/11/2023,04601,Lucca - Scuola IMT Alti Studi,02 ,Residenze direttamente gestite dall'istituto (*),2,195
+01/11/2023,04601,Lucca - Scuola IMT Alti Studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,101
+01/11/2023,04601,Lucca - Scuola IMT Alti Studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,1
+01/11/2023,04601,Lucca - Scuola IMT Alti Studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,04601,Lucca - Scuola IMT Alti Studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04601,Lucca - Scuola IMT Alti Studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,04601,Lucca - Scuola IMT Alti Studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,04601,Lucca - Scuola IMT Alti Studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,04601,Lucca - Scuola IMT Alti Studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,04601,Lucca - Scuola IMT Alti Studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04801,Firenze - Università degli studi,01 ,Mense,0,0
+01/11/2023,04801,Firenze - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,04801,Firenze - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,04801,Firenze - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,04801,Firenze - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,04801,Firenze - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04801,Firenze - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,04801,Firenze - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,04801,Firenze - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,04801,Firenze - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,04801,Firenze - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04804,"Firenze - Università telematica ""Italian University line""",01 ,Mense,0,0
+01/11/2023,04804,"Firenze - Università telematica ""Italian University line""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,04804,"Firenze - Università telematica ""Italian University line""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,04804,"Firenze - Università telematica ""Italian University line""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,04804,"Firenze - Università telematica ""Italian University line""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,04804,"Firenze - Università telematica ""Italian University line""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,04804,"Firenze - Università telematica ""Italian University line""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,04804,"Firenze - Università telematica ""Italian University line""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,04804,"Firenze - Università telematica ""Italian University line""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,04804,"Firenze - Università telematica ""Italian University line""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,04804,"Firenze - Università telematica ""Italian University line""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05001,Pisa - Università degli studi,01 ,Mense,0,0
+01/11/2023,05001,Pisa - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05001,Pisa - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05001,Pisa - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05001,Pisa - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05001,Pisa - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05001,Pisa - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05001,Pisa - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05001,Pisa - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05001,Pisa - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05001,Pisa - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05002,Pisa - Scuola normale superiore,01 ,Mense,1,350
+01/11/2023,05002,Pisa - Scuola normale superiore,02 ,Residenze direttamente gestite dall'istituto (*),3,217
+01/11/2023,05002,Pisa - Scuola normale superiore,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,196
+01/11/2023,05002,Pisa - Scuola normale superiore,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,1
+01/11/2023,05002,Pisa - Scuola normale superiore,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05002,Pisa - Scuola normale superiore,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05002,Pisa - Scuola normale superiore,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),2,33
+01/11/2023,05002,Pisa - Scuola normale superiore,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,19
+01/11/2023,05002,Pisa - Scuola normale superiore,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,8
+01/11/2023,05002,Pisa - Scuola normale superiore,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05002,Pisa - Scuola normale superiore,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",01 ,Mense,1,156
+01/11/2023,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",02 ,Residenze direttamente gestite dall'istituto (*),6,309
+01/11/2023,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,309
+01/11/2023,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),2,62
+01/11/2023,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05201,Siena - Università degli studi,01 ,Mense,0,0
+01/11/2023,05201,Siena - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05201,Siena - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05201,Siena - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05201,Siena - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05201,Siena - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05201,Siena - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05201,Siena - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05201,Siena - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05201,Siena - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05201,Siena - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05202,Siena - Università per stranieri,01 ,Mense,0,0
+01/11/2023,05202,Siena - Università per stranieri,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05202,Siena - Università per stranieri,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05202,Siena - Università per stranieri,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05202,Siena - Università per stranieri,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05202,Siena - Università per stranieri,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05202,Siena - Università per stranieri,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),1,33
+01/11/2023,05202,Siena - Università per stranieri,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,31
+01/11/2023,05202,Siena - Università per stranieri,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,2
+01/11/2023,05202,Siena - Università per stranieri,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05202,Siena - Università per stranieri,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05401,Perugia - Università degli studi,01 ,Mense,0,0
+01/11/2023,05401,Perugia - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05401,Perugia - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05401,Perugia - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05401,Perugia - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05401,Perugia - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05401,Perugia - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05401,Perugia - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05401,Perugia - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05401,Perugia - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05401,Perugia - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05403,Perugia - Università per stranieri,01 ,Mense,0,0
+01/11/2023,05403,Perugia - Università per stranieri,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05403,Perugia - Università per stranieri,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05403,Perugia - Università per stranieri,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05403,Perugia - Università per stranieri,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05403,Perugia - Università per stranieri,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05403,Perugia - Università per stranieri,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05403,Perugia - Università per stranieri,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05403,Perugia - Università per stranieri,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05403,Perugia - Università per stranieri,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05403,Perugia - Università per stranieri,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05601,Viterbo - Università della Tuscia,01 ,Mense,0,0
+01/11/2023,05601,Viterbo - Università della Tuscia,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05601,Viterbo - Università della Tuscia,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05601,Viterbo - Università della Tuscia,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05601,Viterbo - Università della Tuscia,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05601,Viterbo - Università della Tuscia,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05601,Viterbo - Università della Tuscia,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),3,56
+01/11/2023,05601,Viterbo - Università della Tuscia,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,56
+01/11/2023,05601,Viterbo - Università della Tuscia,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05601,Viterbo - Università della Tuscia,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05601,Viterbo - Università della Tuscia,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05801,"Roma - Università degli studi ""La Sapienza""",01 ,Mense,0,0
+01/11/2023,05801,"Roma - Università degli studi ""La Sapienza""",02 ,Residenze direttamente gestite dall'istituto (*),1,240
+01/11/2023,05801,"Roma - Università degli studi ""La Sapienza""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,87
+01/11/2023,05801,"Roma - Università degli studi ""La Sapienza""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,2
+01/11/2023,05801,"Roma - Università degli studi ""La Sapienza""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05801,"Roma - Università degli studi ""La Sapienza""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05801,"Roma - Università degli studi ""La Sapienza""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),1,42
+01/11/2023,05801,"Roma - Università degli studi ""La Sapienza""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,9
+01/11/2023,05801,"Roma - Università degli studi ""La Sapienza""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05801,"Roma - Università degli studi ""La Sapienza""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05801,"Roma - Università degli studi ""La Sapienza""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05802,"Roma - Università degli studi di ""Tor Vergata""",01 ,Mense,0,0
+01/11/2023,05802,"Roma - Università degli studi di ""Tor Vergata""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05802,"Roma - Università degli studi di ""Tor Vergata""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05802,"Roma - Università degli studi di ""Tor Vergata""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05802,"Roma - Università degli studi di ""Tor Vergata""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05802,"Roma - Università degli studi di ""Tor Vergata""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05802,"Roma - Università degli studi di ""Tor Vergata""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05802,"Roma - Università degli studi di ""Tor Vergata""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05802,"Roma - Università degli studi di ""Tor Vergata""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05802,"Roma - Università degli studi di ""Tor Vergata""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05802,"Roma - Università degli studi di ""Tor Vergata""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),01 ,Mense,0,0
+01/11/2023,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),02 ,Residenze direttamente gestite dall'istituto (*),2,60
+01/11/2023,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,57
+01/11/2023,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,1
+01/11/2023,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,01 ,Mense,3,732
+01/11/2023,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,02 ,Residenze direttamente gestite dall'istituto (*),5,416
+01/11/2023,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,406
+01/11/2023,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,10
+01/11/2023,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),5,158
+01/11/2023,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,158
+01/11/2023,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05806,"Roma - Università degli studi del ""Foro Italico""",01 ,Mense,0,0
+01/11/2023,05806,"Roma - Università degli studi del ""Foro Italico""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05806,"Roma - Università degli studi del ""Foro Italico""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05806,"Roma - Università degli studi del ""Foro Italico""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05806,"Roma - Università degli studi del ""Foro Italico""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05806,"Roma - Università degli studi del ""Foro Italico""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05806,"Roma - Università degli studi del ""Foro Italico""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05806,"Roma - Università degli studi del ""Foro Italico""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05806,"Roma - Università degli studi del ""Foro Italico""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05806,"Roma - Università degli studi del ""Foro Italico""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05806,"Roma - Università degli studi del ""Foro Italico""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05807,Roma - III Università degli studi,01 ,Mense,0,0
+01/11/2023,05807,Roma - III Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),1,29
+01/11/2023,05807,Roma - III Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05807,Roma - III Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05807,Roma - III Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05807,Roma - III Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05807,Roma - III Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05807,Roma - III Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05807,Roma - III Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05807,Roma - III Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05807,Roma - III Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05808,"Roma - Università ""Campus Bio-Medico""",01 ,Mense,3,790
+01/11/2023,05808,"Roma - Università ""Campus Bio-Medico""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05808,"Roma - Università ""Campus Bio-Medico""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05808,"Roma - Università ""Campus Bio-Medico""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05808,"Roma - Università ""Campus Bio-Medico""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05808,"Roma - Università ""Campus Bio-Medico""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05808,"Roma - Università ""Campus Bio-Medico""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),3,24
+01/11/2023,05808,"Roma - Università ""Campus Bio-Medico""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05808,"Roma - Università ""Campus Bio-Medico""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05808,"Roma - Università ""Campus Bio-Medico""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05808,"Roma - Università ""Campus Bio-Medico""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05809,Roma - Università degli Studi Internazionali – UNINT,01 ,Mense,0,0
+01/11/2023,05809,Roma - Università degli Studi Internazionali – UNINT,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05809,Roma - Università degli Studi Internazionali – UNINT,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05809,Roma - Università degli Studi Internazionali – UNINT,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05809,Roma - Università degli Studi Internazionali – UNINT,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05809,Roma - Università degli Studi Internazionali – UNINT,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05809,Roma - Università degli Studi Internazionali – UNINT,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05809,Roma - Università degli Studi Internazionali – UNINT,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05809,Roma - Università degli Studi Internazionali – UNINT,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05809,Roma - Università degli Studi Internazionali – UNINT,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05809,Roma - Università degli Studi Internazionali – UNINT,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05810,"Roma - Università telematica ""Guglielmo Marconi""",01 ,Mense,0,0
+01/11/2023,05810,"Roma - Università telematica ""Guglielmo Marconi""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05810,"Roma - Università telematica ""Guglielmo Marconi""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05810,"Roma - Università telematica ""Guglielmo Marconi""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05810,"Roma - Università telematica ""Guglielmo Marconi""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05810,"Roma - Università telematica ""Guglielmo Marconi""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05810,"Roma - Università telematica ""Guglielmo Marconi""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05810,"Roma - Università telematica ""Guglielmo Marconi""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05810,"Roma - Università telematica ""Guglielmo Marconi""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05810,"Roma - Università telematica ""Guglielmo Marconi""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05810,"Roma - Università telematica ""Guglielmo Marconi""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05811,"Roma - Università telematica ""Unitelma Sapienza""",01 ,Mense,0,0
+01/11/2023,05811,"Roma - Università telematica ""Unitelma Sapienza""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05811,"Roma - Università telematica ""Unitelma Sapienza""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05811,"Roma - Università telematica ""Unitelma Sapienza""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05811,"Roma - Università telematica ""Unitelma Sapienza""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05811,"Roma - Università telematica ""Unitelma Sapienza""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05811,"Roma - Università telematica ""Unitelma Sapienza""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05811,"Roma - Università telematica ""Unitelma Sapienza""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05811,"Roma - Università telematica ""Unitelma Sapienza""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05811,"Roma - Università telematica ""Unitelma Sapienza""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05811,"Roma - Università telematica ""Unitelma Sapienza""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05812,Roma - Università Europea,01 ,Mense,1,120
+01/11/2023,05812,Roma - Università Europea,02 ,Residenze direttamente gestite dall'istituto (*),1,101
+01/11/2023,05812,Roma - Università Europea,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,83
+01/11/2023,05812,Roma - Università Europea,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,18
+01/11/2023,05812,Roma - Università Europea,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05812,Roma - Università Europea,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05812,Roma - Università Europea,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05812,Roma - Università Europea,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05812,Roma - Università Europea,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05812,Roma - Università Europea,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05812,Roma - Università Europea,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",01 ,Mense,0,0
+01/11/2023,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05814,Roma - Universitas telematica Mercatorum,01 ,Mense,0,0
+01/11/2023,05814,Roma - Universitas telematica Mercatorum,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05814,Roma - Universitas telematica Mercatorum,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05814,Roma - Universitas telematica Mercatorum,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05814,Roma - Universitas telematica Mercatorum,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05814,Roma - Universitas telematica Mercatorum,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05814,Roma - Universitas telematica Mercatorum,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05814,Roma - Universitas telematica Mercatorum,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05814,Roma - Universitas telematica Mercatorum,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05814,Roma - Universitas telematica Mercatorum,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05814,Roma - Universitas telematica Mercatorum,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05815,Roma - Università telematica Niccolò Cusano (già UNISU),01 ,Mense,0,0
+01/11/2023,05815,Roma - Università telematica Niccolò Cusano (già UNISU),02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05815,Roma - Università telematica Niccolò Cusano (già UNISU),02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05815,Roma - Università telematica Niccolò Cusano (già UNISU),02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05815,Roma - Università telematica Niccolò Cusano (già UNISU),02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05815,Roma - Università telematica Niccolò Cusano (già UNISU),02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05815,Roma - Università telematica Niccolò Cusano (già UNISU),03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05815,Roma - Università telematica Niccolò Cusano (già UNISU),03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05815,Roma - Università telematica Niccolò Cusano (già UNISU),03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05815,Roma - Università telematica Niccolò Cusano (già UNISU),03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05815,Roma - Università telematica Niccolò Cusano (già UNISU),03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",01 ,Mense,0,0
+01/11/2023,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05817,Roma - Link Campus University,01 ,Mense,0,0
+01/11/2023,05817,Roma - Link Campus University,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05817,Roma - Link Campus University,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05817,Roma - Link Campus University,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05817,Roma - Link Campus University,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05817,Roma - Link Campus University,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05817,Roma - Link Campus University,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05817,Roma - Link Campus University,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05817,Roma - Link Campus University,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05817,Roma - Link Campus University,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05817,Roma - Link Campus University,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05818,Roma - Saint Camillus International,01 ,Mense,0,0
+01/11/2023,05818,Roma - Saint Camillus International,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,05818,Roma - Saint Camillus International,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,05818,Roma - Saint Camillus International,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,05818,Roma - Saint Camillus International,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,05818,Roma - Saint Camillus International,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,05818,Roma - Saint Camillus International,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,05818,Roma - Saint Camillus International,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,05818,Roma - Saint Camillus International,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,05818,Roma - Saint Camillus International,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,05818,Roma - Saint Camillus International,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,01 ,Mense,0,0
+01/11/2023,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),2,36
+01/11/2023,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,26
+01/11/2023,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,10
+01/11/2023,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),1,24
+01/11/2023,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,24
+01/11/2023,06201,Benevento - Università degli studi del Sannio,01 ,Mense,0,0
+01/11/2023,06201,Benevento - Università degli studi del Sannio,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06201,Benevento - Università degli studi del Sannio,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06201,Benevento - Università degli studi del Sannio,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06201,Benevento - Università degli studi del Sannio,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06201,Benevento - Università degli studi del Sannio,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06201,Benevento - Università degli studi del Sannio,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),1,50
+01/11/2023,06201,Benevento - Università degli studi del Sannio,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,28
+01/11/2023,06201,Benevento - Università degli studi del Sannio,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,22
+01/11/2023,06201,Benevento - Università degli studi del Sannio,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06201,Benevento - Università degli studi del Sannio,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06202,"Benevento - Università telematica ""Giustino Fortunato""",01 ,Mense,0,0
+01/11/2023,06202,"Benevento - Università telematica ""Giustino Fortunato""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06202,"Benevento - Università telematica ""Giustino Fortunato""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06202,"Benevento - Università telematica ""Giustino Fortunato""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06202,"Benevento - Università telematica ""Giustino Fortunato""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06202,"Benevento - Università telematica ""Giustino Fortunato""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06202,"Benevento - Università telematica ""Giustino Fortunato""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,06202,"Benevento - Università telematica ""Giustino Fortunato""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,06202,"Benevento - Università telematica ""Giustino Fortunato""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06202,"Benevento - Università telematica ""Giustino Fortunato""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06202,"Benevento - Università telematica ""Giustino Fortunato""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06301,"Napoli - Università degli studi ""Federico II""",01 ,Mense,0,0
+01/11/2023,06301,"Napoli - Università degli studi ""Federico II""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06301,"Napoli - Università degli studi ""Federico II""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06301,"Napoli - Università degli studi ""Federico II""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06301,"Napoli - Università degli studi ""Federico II""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06301,"Napoli - Università degli studi ""Federico II""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06301,"Napoli - Università degli studi ""Federico II""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,06301,"Napoli - Università degli studi ""Federico II""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,06301,"Napoli - Università degli studi ""Federico II""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06301,"Napoli - Università degli studi ""Federico II""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06301,"Napoli - Università degli studi ""Federico II""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06302,"Napoli - Università degli studi ""Parthenope""",01 ,Mense,0,0
+01/11/2023,06302,"Napoli - Università degli studi ""Parthenope""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06302,"Napoli - Università degli studi ""Parthenope""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06302,"Napoli - Università degli studi ""Parthenope""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06302,"Napoli - Università degli studi ""Parthenope""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06302,"Napoli - Università degli studi ""Parthenope""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06302,"Napoli - Università degli studi ""Parthenope""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,06302,"Napoli - Università degli studi ""Parthenope""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,06302,"Napoli - Università degli studi ""Parthenope""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06302,"Napoli - Università degli studi ""Parthenope""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06302,"Napoli - Università degli studi ""Parthenope""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06303,"Napoli - Università degli studi ""L' Orientale""",01 ,Mense,0,0
+01/11/2023,06303,"Napoli - Università degli studi ""L' Orientale""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06303,"Napoli - Università degli studi ""L' Orientale""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06303,"Napoli - Università degli studi ""L' Orientale""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06303,"Napoli - Università degli studi ""L' Orientale""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06303,"Napoli - Università degli studi ""L' Orientale""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06303,"Napoli - Università degli studi ""L' Orientale""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,06303,"Napoli - Università degli studi ""L' Orientale""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,06303,"Napoli - Università degli studi ""L' Orientale""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06303,"Napoli - Università degli studi ""L' Orientale""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06303,"Napoli - Università degli studi ""L' Orientale""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",01 ,Mense,0,0
+01/11/2023,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",02 ,Residenze direttamente gestite dall'istituto (*),1,76
+01/11/2023,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,25
+01/11/2023,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,13
+01/11/2023,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",01 ,Mense,0,0
+01/11/2023,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06307,"Napoli - Università telematica ""Pegaso""",01 ,Mense,0,0
+01/11/2023,06307,"Napoli - Università telematica ""Pegaso""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06307,"Napoli - Università telematica ""Pegaso""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06307,"Napoli - Università telematica ""Pegaso""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06307,"Napoli - Università telematica ""Pegaso""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06307,"Napoli - Università telematica ""Pegaso""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06307,"Napoli - Università telematica ""Pegaso""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,06307,"Napoli - Università telematica ""Pegaso""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,06307,"Napoli - Università telematica ""Pegaso""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06307,"Napoli - Università telematica ""Pegaso""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06307,"Napoli - Università telematica ""Pegaso""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06308,Napoli - Scuola Superiore Meridionale,01 ,Mense,0,0
+01/11/2023,06308,Napoli - Scuola Superiore Meridionale,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06308,Napoli - Scuola Superiore Meridionale,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06308,Napoli - Scuola Superiore Meridionale,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06308,Napoli - Scuola Superiore Meridionale,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06308,Napoli - Scuola Superiore Meridionale,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06308,Napoli - Scuola Superiore Meridionale,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),1,153
+01/11/2023,06308,Napoli - Scuola Superiore Meridionale,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,153
+01/11/2023,06308,Napoli - Scuola Superiore Meridionale,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06308,Napoli - Scuola Superiore Meridionale,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06308,Napoli - Scuola Superiore Meridionale,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06501,Salerno - Università degli studi,01 ,Mense,0,0
+01/11/2023,06501,Salerno - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06501,Salerno - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06501,Salerno - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06501,Salerno - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06501,Salerno - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06501,Salerno - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,06501,Salerno - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,06501,Salerno - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06501,Salerno - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06501,Salerno - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06601,L'Aquila - Università degli studi,01 ,Mense,0,0
+01/11/2023,06601,L'Aquila - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06601,L'Aquila - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06601,L'Aquila - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06601,L'Aquila - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06601,L'Aquila - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06601,L'Aquila - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,06601,L'Aquila - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,06601,L'Aquila - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06601,L'Aquila - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06601,L'Aquila - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06603,L'Aquila - Gran Sasso Science Institute,01 ,Mense,0,0
+01/11/2023,06603,L'Aquila - Gran Sasso Science Institute,02 ,Residenze direttamente gestite dall'istituto (*),1,35
+01/11/2023,06603,L'Aquila - Gran Sasso Science Institute,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,26
+01/11/2023,06603,L'Aquila - Gran Sasso Science Institute,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06603,L'Aquila - Gran Sasso Science Institute,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06603,L'Aquila - Gran Sasso Science Institute,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06603,L'Aquila - Gran Sasso Science Institute,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,06603,L'Aquila - Gran Sasso Science Institute,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,06603,L'Aquila - Gran Sasso Science Institute,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06603,L'Aquila - Gran Sasso Science Institute,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06603,L'Aquila - Gran Sasso Science Institute,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06701,Teramo - Università degli studi,01 ,Mense,2,110
+01/11/2023,06701,Teramo - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06701,Teramo - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06701,Teramo - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06701,Teramo - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06701,Teramo - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06701,Teramo - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),1,60
+01/11/2023,06701,Teramo - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,60
+01/11/2023,06701,Teramo - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06701,Teramo - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06701,Teramo - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,01 ,Mense,0,0
+01/11/2023,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",01 ,Mense,0,0
+01/11/2023,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07001,Campobasso - Università degli studi del Molise,01 ,Mense,0,0
+01/11/2023,07001,Campobasso - Università degli studi del Molise,02 ,Residenze direttamente gestite dall'istituto (*),3,158
+01/11/2023,07001,Campobasso - Università degli studi del Molise,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,153
+01/11/2023,07001,Campobasso - Università degli studi del Molise,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,5
+01/11/2023,07001,Campobasso - Università degli studi del Molise,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,07001,Campobasso - Università degli studi del Molise,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07001,Campobasso - Università degli studi del Molise,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,07001,Campobasso - Università degli studi del Molise,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,07001,Campobasso - Università degli studi del Molise,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,07001,Campobasso - Università degli studi del Molise,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,07001,Campobasso - Università degli studi del Molise,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07101,Foggia - Università degli studi,01 ,Mense,0,0
+01/11/2023,07101,Foggia - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,07101,Foggia - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,07101,Foggia - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,07101,Foggia - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,07101,Foggia - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07101,Foggia - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,07101,Foggia - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,07101,Foggia - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,07101,Foggia - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,07101,Foggia - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07201,Bari - Università degli studi,01 ,Mense,0,0
+01/11/2023,07201,Bari - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,07201,Bari - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,07201,Bari - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,07201,Bari - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,07201,Bari - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07201,Bari - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,07201,Bari - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,07201,Bari - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,07201,Bari - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,07201,Bari - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07202,Bari - Politecnico,01 ,Mense,0,0
+01/11/2023,07202,Bari - Politecnico,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,07202,Bari - Politecnico,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,07202,Bari - Politecnico,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,07202,Bari - Politecnico,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,07202,Bari - Politecnico,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07202,Bari - Politecnico,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,07202,Bari - Politecnico,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,07202,Bari - Politecnico,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,07202,Bari - Politecnico,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,07202,Bari - Politecnico,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",01 ,Mense,0,0
+01/11/2023,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07501,Lecce - Università del Salento,01 ,Mense,0,0
+01/11/2023,07501,Lecce - Università del Salento,02 ,Residenze direttamente gestite dall'istituto (*),3,176
+01/11/2023,07501,Lecce - Università del Salento,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,83
+01/11/2023,07501,Lecce - Università del Salento,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,22
+01/11/2023,07501,Lecce - Università del Salento,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,07501,Lecce - Università del Salento,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07501,Lecce - Università del Salento,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,07501,Lecce - Università del Salento,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,07501,Lecce - Università del Salento,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,07501,Lecce - Università del Salento,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,07501,Lecce - Università del Salento,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07601,Potenza - Università degli studi della Basilicata,01 ,Mense,0,0
+01/11/2023,07601,Potenza - Università degli studi della Basilicata,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,07601,Potenza - Università degli studi della Basilicata,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,07601,Potenza - Università degli studi della Basilicata,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,07601,Potenza - Università degli studi della Basilicata,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,07601,Potenza - Università degli studi della Basilicata,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07601,Potenza - Università degli studi della Basilicata,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,07601,Potenza - Università degli studi della Basilicata,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,07601,Potenza - Università degli studi della Basilicata,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,07601,Potenza - Università degli studi della Basilicata,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,07601,Potenza - Università degli studi della Basilicata,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07801,Arcavacata di Rende - Università della Calabria,01 ,Mense,0,0
+01/11/2023,07801,Arcavacata di Rende - Università della Calabria,02 ,Residenze direttamente gestite dall'istituto (*),1,37
+01/11/2023,07801,Arcavacata di Rende - Università della Calabria,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,37
+01/11/2023,07801,Arcavacata di Rende - Università della Calabria,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,07801,Arcavacata di Rende - Università della Calabria,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,07801,Arcavacata di Rende - Università della Calabria,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07801,Arcavacata di Rende - Università della Calabria,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,07801,Arcavacata di Rende - Università della Calabria,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,07801,Arcavacata di Rende - Università della Calabria,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,07801,Arcavacata di Rende - Università della Calabria,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,07801,Arcavacata di Rende - Università della Calabria,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07901,"Catanzaro - Università degli studi ""Magna Grecia""",01 ,Mense,0,0
+01/11/2023,07901,"Catanzaro - Università degli studi ""Magna Grecia""",02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,07901,"Catanzaro - Università degli studi ""Magna Grecia""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,07901,"Catanzaro - Università degli studi ""Magna Grecia""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,07901,"Catanzaro - Università degli studi ""Magna Grecia""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,07901,"Catanzaro - Università degli studi ""Magna Grecia""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,07901,"Catanzaro - Università degli studi ""Magna Grecia""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,07901,"Catanzaro - Università degli studi ""Magna Grecia""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,07901,"Catanzaro - Università degli studi ""Magna Grecia""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,07901,"Catanzaro - Università degli studi ""Magna Grecia""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,07901,"Catanzaro - Università degli studi ""Magna Grecia""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,08001,Reggio Calabria - Università degli studi Mediterranea,01 ,Mense,0,0
+01/11/2023,08001,Reggio Calabria - Università degli studi Mediterranea,02 ,Residenze direttamente gestite dall'istituto (*),1,45
+01/11/2023,08001,Reggio Calabria - Università degli studi Mediterranea,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,45
+01/11/2023,08001,Reggio Calabria - Università degli studi Mediterranea,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,08001,Reggio Calabria - Università degli studi Mediterranea,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,08001,Reggio Calabria - Università degli studi Mediterranea,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,08001,Reggio Calabria - Università degli studi Mediterranea,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,08001,Reggio Calabria - Università degli studi Mediterranea,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,08001,Reggio Calabria - Università degli studi Mediterranea,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,08001,Reggio Calabria - Università degli studi Mediterranea,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,08001,Reggio Calabria - Università degli studi Mediterranea,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,08003,Reggio Calabria - Università per Stranieri,01 ,Mense,0,0
+01/11/2023,08003,Reggio Calabria - Università per Stranieri,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,08003,Reggio Calabria - Università per Stranieri,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,08003,Reggio Calabria - Università per Stranieri,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,08003,Reggio Calabria - Università per Stranieri,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,08003,Reggio Calabria - Università per Stranieri,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,08003,Reggio Calabria - Università per Stranieri,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,08003,Reggio Calabria - Università per Stranieri,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,08003,Reggio Calabria - Università per Stranieri,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,08003,Reggio Calabria - Università per Stranieri,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,08003,Reggio Calabria - Università per Stranieri,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,08201,Palermo - Università degli studi,01 ,Mense,0,0
+01/11/2023,08201,Palermo - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,08201,Palermo - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,08201,Palermo - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,08201,Palermo - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,08201,Palermo - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,08201,Palermo - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),2,172
+01/11/2023,08201,Palermo - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,112
+01/11/2023,08201,Palermo - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,5
+01/11/2023,08201,Palermo - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,08201,Palermo - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,08301,Messina - Università degli studi,01 ,Mense,0,0
+01/11/2023,08301,Messina - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),2,144
+01/11/2023,08301,Messina - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,63
+01/11/2023,08301,Messina - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,08301,Messina - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),1,102
+01/11/2023,08301,Messina - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,21
+01/11/2023,08301,Messina - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),1,114
+01/11/2023,08301,Messina - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,114
+01/11/2023,08301,Messina - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,08301,Messina - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,08301,Messina - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",01 ,Mense,0,0
+01/11/2023,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",02 ,Residenze direttamente gestite dall'istituto (*),1,56
+01/11/2023,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,46
+01/11/2023,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),1,56
+01/11/2023,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,46
+01/11/2023,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,08701,Catania - Università degli studi,01 ,Mense,1,68
+01/11/2023,08701,Catania - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),1,98
+01/11/2023,08701,Catania - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,84
+01/11/2023,08701,Catania - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,08701,Catania - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,08701,Catania - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,08701,Catania - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,08701,Catania - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,08701,Catania - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,08701,Catania - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,08701,Catania - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,09001,Sassari - Università degli studi,01 ,Mense,0,0
+01/11/2023,09001,Sassari - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,09001,Sassari - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,09001,Sassari - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,09001,Sassari - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,09001,Sassari - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,09001,Sassari - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,09001,Sassari - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,09001,Sassari - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,09001,Sassari - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,09001,Sassari - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,09201,Cagliari - Università degli studi,01 ,Mense,0,0
+01/11/2023,09201,Cagliari - Università degli studi,02 ,Residenze direttamente gestite dall'istituto (*),0,0
+01/11/2023,09201,Cagliari - Università degli studi,02a,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti dell'ateneo,,0
+01/11/2023,09201,Cagliari - Università degli studi,02b,Residenze direttamente gestite dall'istituto - di cui posti assegnati a studenti in mobilità,,0
+01/11/2023,09201,Cagliari - Università degli studi,02c,(*) Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR),0,0
+01/11/2023,09201,Cagliari - Università degli studi,02d,Residenze direttamente gestite dall'istituto - di cui posti CREATI CON FONDI PNRR (gestione diretta - PNRR) - di cui assegnati a studenti dell'ateneo,,0
+01/11/2023,09201,Cagliari - Università degli studi,03 ,Residenze in strutture convenzionate o affidate in gestione a terzi (**),0,0
+01/11/2023,09201,Cagliari - Università degli studi,03a,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti assegnati a studenti dell'ateneo (in convenzione o a terzi),,0
+01/11/2023,09201,Cagliari - Università degli studi,03b,Residenze in strutture convenzionate o affidate in gestione a terzi- di cui posti assegnati a studenti in mobilità (in convenzione o a terzi),,0
+01/11/2023,09201,Cagliari - Università degli studi,03c,(**) Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR  (convenzione - PNRR),0,0
+01/11/2023,09201,Cagliari - Università degli studi,03d,Residenze in strutture convenzionate o affidate in gestione a terzi - di cui posti CREATI CON FONDI PNRR (convenzione - PNRR) - di cui assegnati a studenti dell'ateneo,,0

@@ -1,0 +1,362 @@
+ANNO_ACCADEMICO,COD_ATENEO,NOME_ATENEO,CODICE_ESONERO_PARZIALE,DESCRIZIONE_ESONERO_PARZIALE,ESONERO_PARZIALE_LAUREA,ESONERO_PARZIALE_DOTTORATO,ESONERO_PARZIALE_SPECIALIZZAZIONE,ESONERO_PARZIALE_MASTER
+2020-2021,00101,Torino - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",124,0,N,
+2020-2021,00101,Torino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,359,187,0,1
+2020-2021,00101,Torino - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,00101,Torino - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),8297,0,0,
+2020-2021,00102,Torino - Politecnico,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,00102,Torino - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,1391,0,0,0
+2020-2021,00102,Torino - Politecnico,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,00102,Torino - Politecnico,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),882,0,0,
+2020-2021,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",18,0,N,
+2020-2021,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",15 ,Altre tipologie non comprese nelle precedenti voci,34,0,0,12
+2020-2021,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),0,0,0,
+2020-2021,00401,Bra (CN) - Università di Scienze Gastronomiche,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,00401,Bra (CN) - Università di Scienze Gastronomiche,15 ,Altre tipologie non comprese nelle precedenti voci,11,0,0,0
+2020-2021,00401,Bra (CN) - Università di Scienze Gastronomiche,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,00701,Aosta - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",N,0,0,
+2020-2021,00701,Aosta - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,34,0,0,0
+2020-2021,00701,Aosta - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01001,Genova - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",36,0,N,
+2020-2021,01001,Genova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1676,0,2,0
+2020-2021,01001,Genova - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01001,Genova - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),2121,0,0,
+2020-2021,01201,"Castellanza - Università ""Carlo Cattaneo""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,01201,"Castellanza - Università ""Carlo Cattaneo""",15 ,Altre tipologie non comprese nelle precedenti voci,6,0,0,4
+2020-2021,01201,"Castellanza - Università ""Carlo Cattaneo""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01202,Varese - Università dell' Insubria,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,01202,Varese - Università dell' Insubria,15 ,Altre tipologie non comprese nelle precedenti voci,79,0,0,1
+2020-2021,01202,Varese - Università dell' Insubria,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01202,Varese - Università dell' Insubria,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1741,0,0,
+2020-2021,01301,"Novedrate (CO) - Università telematica ""e-Campus""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",3,0,0,
+2020-2021,01301,"Novedrate (CO) - Università telematica ""e-Campus""",15 ,Altre tipologie non comprese nelle precedenti voci,124,0,0,0
+2020-2021,01301,"Novedrate (CO) - Università telematica ""e-Campus""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01501,Milano - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",N,0,0,
+2020-2021,01501,Milano - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,6607,0,0,0
+2020-2021,01501,Milano - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01501,Milano - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),3990,0,0,
+2020-2021,01502,Milano - Politecnico,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,01502,Milano - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,4959,0,1,0
+2020-2021,01502,Milano - Politecnico,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01502,Milano - Politecnico,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),4293,0,0,
+2020-2021,01503,"Milano - Università commerciale ""Luigi Bocconi""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,01503,"Milano - Università commerciale ""Luigi Bocconi""",15 ,Altre tipologie non comprese nelle precedenti voci,764,0,0,402
+2020-2021,01503,"Milano - Università commerciale ""Luigi Bocconi""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01504,"Milano - Università Cattolica del ""Sacro Cuore""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,01504,"Milano - Università Cattolica del ""Sacro Cuore""",15 ,Altre tipologie non comprese nelle precedenti voci,4371,0,0,1
+2020-2021,01504,"Milano - Università Cattolica del ""Sacro Cuore""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),15 ,Altre tipologie non comprese nelle precedenti voci,273,0,0,19
+2020-2021,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01508,Milano - Università Vita-Salute San Raffaele,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,01508,Milano - Università Vita-Salute San Raffaele,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,01508,Milano - Università Vita-Salute San Raffaele,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01509,Milano-Bicocca - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",10,0,0,
+2020-2021,01509,Milano-Bicocca - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,537,0,0,0
+2020-2021,01509,Milano-Bicocca - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01509,Milano-Bicocca - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),2604,0,0,
+2020-2021,01510,Rozzano (MI) Humanitas University,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,01510,Rozzano (MI) Humanitas University,15 ,Altre tipologie non comprese nelle precedenti voci,32,0,0,0
+2020-2021,01510,Rozzano (MI) Humanitas University,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01601,Bergamo - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",20,0,0,
+2020-2021,01601,Bergamo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,581,0,0,0
+2020-2021,01601,Bergamo - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,N
+2020-2021,01601,Bergamo - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1738,0,0,
+2020-2021,01701,Brescia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",11,0,0,
+2020-2021,01701,Brescia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,967,0,0,0
+2020-2021,01701,Brescia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01701,Brescia - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),3393,0,0,
+2020-2021,01801,Pavia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,01801,Pavia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,334,0,3,5
+2020-2021,01801,Pavia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01801,Pavia - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),3050,0,0,
+2020-2021,01802,Pavia - Istituto universitario di studi superiori,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,01802,Pavia - Istituto universitario di studi superiori,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,01802,Pavia - Istituto universitario di studi superiori,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,01802,Pavia - Istituto universitario di studi superiori,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),0,0,0,
+2020-2021,02101,Bolzano - Libera Università,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,02101,Bolzano - Libera Università,15 ,Altre tipologie non comprese nelle precedenti voci,11,0,0,0
+2020-2021,02101,Bolzano - Libera Università,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,02201,Trento - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,02201,Trento - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,82,0,0,0
+2020-2021,02201,Trento - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,02201,Trento - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),245,0,0,
+2020-2021,02301,Verona - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",22,0,N,
+2020-2021,02301,Verona - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,138,269,0,26
+2020-2021,02301,Verona - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,N
+2020-2021,02301,Verona - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1491,0,0,
+2020-2021,02701,"Venezia - Università degli studi ""Cà Foscari""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",4,0,0,
+2020-2021,02701,"Venezia - Università degli studi ""Cà Foscari""",15 ,Altre tipologie non comprese nelle precedenti voci,287,0,0,17
+2020-2021,02701,"Venezia - Università degli studi ""Cà Foscari""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,02701,"Venezia - Università degli studi ""Cà Foscari""",24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),2634,0,0,
+2020-2021,02702,Venezia - Università IUAV,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",3,0,0,
+2020-2021,02702,Venezia - Università IUAV,15 ,Altre tipologie non comprese nelle precedenti voci,47,0,0,0
+2020-2021,02702,Venezia - Università IUAV,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,02702,Venezia - Università IUAV,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),548,0,0,
+2020-2021,02801,Padova - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",5,0,0,
+2020-2021,02801,Padova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,3504,0,0,3
+2020-2021,02801,Padova - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,02801,Padova - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),6587,0,0,
+2020-2021,03001,Udine - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,03001,Udine - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,182,0,0,1
+2020-2021,03001,Udine - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,03001,Udine - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1035,0,0,
+2020-2021,03201,Trieste - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",8,0,0,
+2020-2021,03201,Trieste - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2148,309,34,10
+2020-2021,03201,Trieste - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),50,0,0,0
+2020-2021,03201,Trieste - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1036,0,0,
+2020-2021,03202,Trieste - Scuola internazionale superiore di studi avanzati,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,03202,Trieste - Scuola internazionale superiore di studi avanzati,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,03202,Trieste - Scuola internazionale superiore di studi avanzati,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,03202,Trieste - Scuola internazionale superiore di studi avanzati,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),0,0,0,
+2020-2021,03401,Parma - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,03401,Parma - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2310,0,0,10
+2020-2021,03401,Parma - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,03401,Parma - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1608,0,0,
+2020-2021,03601,Modena e Reggio Emilia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",26,0,0,
+2020-2021,03601,Modena e Reggio Emilia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,558,0,0,1
+2020-2021,03601,Modena e Reggio Emilia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,03601,Modena e Reggio Emilia - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1356,0,0,
+2020-2021,03701,Bologna - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,03701,Bologna - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,03701,Bologna - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,03701,Bologna - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),5969,0,0,
+2020-2021,03801,Ferrara - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",31,0,0,
+2020-2021,03801,Ferrara - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,11758,48,0,22
+2020-2021,03801,Ferrara - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,N
+2020-2021,03801,Ferrara - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),2215,0,0,
+2020-2021,04101,"Urbino - Università degli studi ""Carlo Bo""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",24,0,0,
+2020-2021,04101,"Urbino - Università degli studi ""Carlo Bo""",15 ,Altre tipologie non comprese nelle precedenti voci,32,0,0,14
+2020-2021,04101,"Urbino - Università degli studi ""Carlo Bo""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),8,0,0,0
+2020-2021,04101,"Urbino - Università degli studi ""Carlo Bo""",24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),959,0,0,
+2020-2021,04201,Ancona - Università Politecnica delle Marche,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",28,0,0,
+2020-2021,04201,Ancona - Università Politecnica delle Marche,15 ,Altre tipologie non comprese nelle precedenti voci,1387,0,0,0
+2020-2021,04201,Ancona - Università Politecnica delle Marche,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,04201,Ancona - Università Politecnica delle Marche,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),787,0,0,
+2020-2021,04301,Macerata - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",12,0,N,
+2020-2021,04301,Macerata - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1834,0,0,25
+2020-2021,04301,Macerata - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,04301,Macerata - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),737,0,0,
+2020-2021,04302,Camerino - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",13,0,N,
+2020-2021,04302,Camerino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,522,21,29,1
+2020-2021,04302,Camerino - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,4
+2020-2021,04302,Camerino - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),490,0,0,
+2020-2021,04601,Lucca - Scuola IMT Alti Studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,04601,Lucca - Scuola IMT Alti Studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,04601,Lucca - Scuola IMT Alti Studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,04601,Lucca - Scuola IMT Alti Studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),0,0,0,
+2020-2021,04801,Firenze - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,N,
+2020-2021,04801,Firenze - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,76,0,22,0
+2020-2021,04801,Firenze - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,04801,Firenze - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),7179,0,0,
+2020-2021,04804,"Firenze - Università telematica ""Italian University line""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,04804,"Firenze - Università telematica ""Italian University line""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,04804,"Firenze - Università telematica ""Italian University line""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05001,Pisa - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05001,Pisa - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1552,0,0,362
+2020-2021,05001,Pisa - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05001,Pisa - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),9691,0,0,
+2020-2021,05002,Pisa - Scuola normale superiore,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05002,Pisa - Scuola normale superiore,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,05002,Pisa - Scuola normale superiore,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05002,Pisa - Scuola normale superiore,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),0,0,0,
+2020-2021,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,28
+2020-2021,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),0,0,0,
+2020-2021,05201,Siena - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05201,Siena - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,19,0,0,18
+2020-2021,05201,Siena - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05201,Siena - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),2047,0,0,
+2020-2021,05202,Siena - Università per stranieri,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",N,0,0,
+2020-2021,05202,Siena - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,316,6,18,12
+2020-2021,05202,Siena - Università per stranieri,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),N,0,0,0
+2020-2021,05202,Siena - Università per stranieri,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),166,0,0,
+2020-2021,05401,Perugia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05401,Perugia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,3436,0,6,38
+2020-2021,05401,Perugia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05401,Perugia - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),2107,0,0,
+2020-2021,05403,Perugia - Università per stranieri,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05403,Perugia - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,146,0,0,0
+2020-2021,05403,Perugia - Università per stranieri,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),N,0,0,0
+2020-2021,05403,Perugia - Università per stranieri,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),72,0,0,
+2020-2021,05601,Viterbo - Università della Tuscia,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",43,0,0,
+2020-2021,05601,Viterbo - Università della Tuscia,15 ,Altre tipologie non comprese nelle precedenti voci,844,0,0,0
+2020-2021,05601,Viterbo - Università della Tuscia,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05601,Viterbo - Università della Tuscia,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),3070,0,0,
+2020-2021,05801,"Roma - Università degli studi ""La Sapienza""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05801,"Roma - Università degli studi ""La Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,34,0,0,0
+2020-2021,05801,"Roma - Università degli studi ""La Sapienza""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05801,"Roma - Università degli studi ""La Sapienza""",24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),7202,0,0,
+2020-2021,05802,"Roma - Università degli studi di ""Tor Vergata""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",85,0,0,
+2020-2021,05802,"Roma - Università degli studi di ""Tor Vergata""",15 ,Altre tipologie non comprese nelle precedenti voci,961,0,0,8
+2020-2021,05802,"Roma - Università degli studi di ""Tor Vergata""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05802,"Roma - Università degli studi di ""Tor Vergata""",24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1031,0,0,
+2020-2021,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),15 ,Altre tipologie non comprese nelle precedenti voci,184,0,0,37
+2020-2021,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),184,0,0,0
+2020-2021,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,15 ,Altre tipologie non comprese nelle precedenti voci,646,0,0,0
+2020-2021,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05806,"Roma - Università degli studi del ""Foro Italico""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",3,0,0,
+2020-2021,05806,"Roma - Università degli studi del ""Foro Italico""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,05806,"Roma - Università degli studi del ""Foro Italico""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05806,"Roma - Università degli studi del ""Foro Italico""",24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),309,0,0,
+2020-2021,05807,Roma - III Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05807,Roma - III Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,958,0,0,0
+2020-2021,05807,Roma - III Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05807,Roma - III Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),4388,0,0,
+2020-2021,05808,"Roma - Università ""Campus Bio-Medico""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05808,"Roma - Università ""Campus Bio-Medico""",15 ,Altre tipologie non comprese nelle precedenti voci,64,0,0,90
+2020-2021,05808,"Roma - Università ""Campus Bio-Medico""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05809,Roma - Università degli Studi Internazionali – UNINT,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05809,Roma - Università degli Studi Internazionali – UNINT,15 ,Altre tipologie non comprese nelle precedenti voci,407,0,0,185
+2020-2021,05809,Roma - Università degli Studi Internazionali – UNINT,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05810,"Roma - Università telematica ""Guglielmo Marconi""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05810,"Roma - Università telematica ""Guglielmo Marconi""",15 ,Altre tipologie non comprese nelle precedenti voci,8466,94,160,524
+2020-2021,05810,"Roma - Università telematica ""Guglielmo Marconi""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05811,"Roma - Università telematica ""Unitelma Sapienza""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05811,"Roma - Università telematica ""Unitelma Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,3342,0,0,1490
+2020-2021,05811,"Roma - Università telematica ""Unitelma Sapienza""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05812,Roma - Università Europea,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05812,Roma - Università Europea,15 ,Altre tipologie non comprese nelle precedenti voci,345,0,0,34
+2020-2021,05812,Roma - Università Europea,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05814,Roma - Universitas telematica Mercatorum,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",12,0,0,
+2020-2021,05814,Roma - Universitas telematica Mercatorum,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,05814,Roma - Universitas telematica Mercatorum,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),157,0,0,0
+2020-2021,05815,Roma - Università telematica Niccolò Cusano (già UNISU),09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05815,Roma - Università telematica Niccolò Cusano (già UNISU),15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,05815,Roma - Università telematica Niccolò Cusano (già UNISU),19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",59,0,0,
+2020-2021,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",15 ,Altre tipologie non comprese nelle precedenti voci,3892,0,0,7
+2020-2021,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05817,Roma - Link Campus University,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",4,0,0,
+2020-2021,05817,Roma - Link Campus University,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,05817,Roma - Link Campus University,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,05818,Roma - Saint Camillus International,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,05818,Roma - Saint Camillus International,15 ,Altre tipologie non comprese nelle precedenti voci,52,0,0,0
+2020-2021,05818,Roma - Saint Camillus International,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,15 ,Altre tipologie non comprese nelle precedenti voci,6,0,0,4
+2020-2021,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1627,0,0,
+2020-2021,06201,Benevento - Università degli studi del Sannio,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",6,0,0,
+2020-2021,06201,Benevento - Università degli studi del Sannio,15 ,Altre tipologie non comprese nelle precedenti voci,103,0,0,0
+2020-2021,06201,Benevento - Università degli studi del Sannio,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06201,Benevento - Università degli studi del Sannio,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),271,0,0,
+2020-2021,06202,"Benevento - Università telematica ""Giustino Fortunato""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,06202,"Benevento - Università telematica ""Giustino Fortunato""",15 ,Altre tipologie non comprese nelle precedenti voci,465,0,0,47
+2020-2021,06202,"Benevento - Università telematica ""Giustino Fortunato""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06301,"Napoli - Università degli studi ""Federico II""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",35,0,0,
+2020-2021,06301,"Napoli - Università degli studi ""Federico II""",15 ,Altre tipologie non comprese nelle precedenti voci,12448,0,0,0
+2020-2021,06301,"Napoli - Università degli studi ""Federico II""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06301,"Napoli - Università degli studi ""Federico II""",24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),11152,0,0,
+2020-2021,06302,"Napoli - Università degli studi ""Parthenope""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",5,0,0,
+2020-2021,06302,"Napoli - Università degli studi ""Parthenope""",15 ,Altre tipologie non comprese nelle precedenti voci,117,0,0,0
+2020-2021,06302,"Napoli - Università degli studi ""Parthenope""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06302,"Napoli - Università degli studi ""Parthenope""",24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1301,0,0,
+2020-2021,06303,"Napoli - Università degli studi ""L' Orientale""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",19,0,0,
+2020-2021,06303,"Napoli - Università degli studi ""L' Orientale""",15 ,Altre tipologie non comprese nelle precedenti voci,19,0,0,6
+2020-2021,06303,"Napoli - Università degli studi ""L' Orientale""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06303,"Napoli - Università degli studi ""L' Orientale""",24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1036,0,0,
+2020-2021,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",15 ,Altre tipologie non comprese nelle precedenti voci,785,0,19,5
+2020-2021,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",129,0,0,
+2020-2021,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",15 ,Altre tipologie non comprese nelle precedenti voci,33,0,0,0
+2020-2021,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),9,0,0,0
+2020-2021,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1253,0,0,
+2020-2021,06307,"Napoli - Università telematica ""Pegaso""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",-1,-1,-1,
+2020-2021,06307,"Napoli - Università telematica ""Pegaso""",15 ,Altre tipologie non comprese nelle precedenti voci,-1,-1,-1,-1
+2020-2021,06307,"Napoli - Università telematica ""Pegaso""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),-1,-1,-1,-1
+2020-2021,06501,Salerno - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,06501,Salerno - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1220,0,0,32
+2020-2021,06501,Salerno - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06501,Salerno - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),2306,0,0,
+2020-2021,06601,L'Aquila - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",19,0,N,
+2020-2021,06601,L'Aquila - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,14,0,0,0
+2020-2021,06601,L'Aquila - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06601,L'Aquila - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),735,0,0,
+2020-2021,06603,L'Aquila - Gran Sasso Science Institute,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,06603,L'Aquila - Gran Sasso Science Institute,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2020-2021,06603,L'Aquila - Gran Sasso Science Institute,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06603,L'Aquila - Gran Sasso Science Institute,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),0,0,0,
+2020-2021,06701,Teramo - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,06701,Teramo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,628,0,4,1
+2020-2021,06701,Teramo - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06701,Teramo - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),549,0,0,
+2020-2021,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",73,0,0,
+2020-2021,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,15 ,Altre tipologie non comprese nelle precedenti voci,403,0,0,0
+2020-2021,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),2431,0,0,
+2020-2021,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,3
+2020-2021,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,07001,Campobasso - Università degli studi del Molise,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,07001,Campobasso - Università degli studi del Molise,15 ,Altre tipologie non comprese nelle precedenti voci,80,0,0,0
+2020-2021,07001,Campobasso - Università degli studi del Molise,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,07001,Campobasso - Università degli studi del Molise,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),381,0,0,
+2020-2021,07101,Foggia - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",55,0,N,
+2020-2021,07101,Foggia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1694,63,2,0
+2020-2021,07101,Foggia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,07101,Foggia - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1094,0,0,
+2020-2021,07201,Bari - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",90,0,8,
+2020-2021,07201,Bari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1969,0,8,3
+2020-2021,07201,Bari - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),11,0,0,0
+2020-2021,07201,Bari - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1740,0,0,
+2020-2021,07202,Bari - Politecnico,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",3,0,0,
+2020-2021,07202,Bari - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,617,0,0,0
+2020-2021,07202,Bari - Politecnico,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,07202,Bari - Politecnico,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),906,0,0,
+2020-2021,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",15 ,Altre tipologie non comprese nelle precedenti voci,100,0,1,150
+2020-2021,07203,"Casamassima - Libera Università Mediterranea ""Giuseppe Degennaro""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,07501,Lecce - Università del Salento,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",39,0,0,
+2020-2021,07501,Lecce - Università del Salento,15 ,Altre tipologie non comprese nelle precedenti voci,17,0,0,20
+2020-2021,07501,Lecce - Università del Salento,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,07501,Lecce - Università del Salento,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),688,0,0,
+2020-2021,07601,Potenza - Università degli studi della Basilicata,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",19,0,0,
+2020-2021,07601,Potenza - Università degli studi della Basilicata,15 ,Altre tipologie non comprese nelle precedenti voci,38,0,0,0
+2020-2021,07601,Potenza - Università degli studi della Basilicata,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,07601,Potenza - Università degli studi della Basilicata,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),2029,0,0,
+2020-2021,07801,Arcavacata di Rende - Università della Calabria,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",35,0,0,
+2020-2021,07801,Arcavacata di Rende - Università della Calabria,15 ,Altre tipologie non comprese nelle precedenti voci,1798,0,0,34
+2020-2021,07801,Arcavacata di Rende - Università della Calabria,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,07801,Arcavacata di Rende - Università della Calabria,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),2871,0,0,
+2020-2021,07901,"Catanzaro - Università degli studi ""Magna Grecia""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,07901,"Catanzaro - Università degli studi ""Magna Grecia""",15 ,Altre tipologie non comprese nelle precedenti voci,0,124,0,0
+2020-2021,07901,"Catanzaro - Università degli studi ""Magna Grecia""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,07901,"Catanzaro - Università degli studi ""Magna Grecia""",24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),973,0,0,
+2020-2021,08001,Reggio Calabria - Università degli studi Mediterranea,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,08001,Reggio Calabria - Università degli studi Mediterranea,15 ,Altre tipologie non comprese nelle precedenti voci,786,0,0,0
+2020-2021,08001,Reggio Calabria - Università degli studi Mediterranea,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,08001,Reggio Calabria - Università degli studi Mediterranea,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),474,0,0,
+2020-2021,08003,Reggio Calabria - Università per Stranieri,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",N,0,0,
+2020-2021,08003,Reggio Calabria - Università per Stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,162,0,0,0
+2020-2021,08003,Reggio Calabria - Università per Stranieri,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,08201,Palermo - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,08201,Palermo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2074,497,0,0
+2020-2021,08201,Palermo - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,08201,Palermo - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),3467,0,0,
+2020-2021,08301,Messina - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",48,0,0,
+2020-2021,08301,Messina - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1136,8,0,0
+2020-2021,08301,Messina - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,08301,Messina - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1142,0,0,
+2020-2021,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",15 ,Altre tipologie non comprese nelle precedenti voci,238,0,11,0
+2020-2021,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,08701,Catania - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,08701,Catania - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,425,2,7,22
+2020-2021,08701,Catania - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,08701,Catania - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),6434,0,0,
+2020-2021,09001,Sassari - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",10,0,0,
+2020-2021,09001,Sassari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,145,0,0,0
+2020-2021,09001,Sassari - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),50,0,0,0
+2020-2021,09001,Sassari - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1087,0,0,
+2020-2021,09201,Cagliari - Università degli studi,09 ,"Studenti in situazione di disabilità con invalidità inferiore al 66% (d.lgs. 68/12 art. 9, c. 7a)",0,0,0,
+2020-2021,09201,Cagliari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,15,0,0,0
+2020-2021,09201,Cagliari - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti (incluso DSA),0,0,0,0
+2020-2021,09201,Cagliari - Università degli studi,24 ,Studenti con requisiti per ulteriore agevolazione tasse emergenza COVID (normativa vigente),1621,0,0,

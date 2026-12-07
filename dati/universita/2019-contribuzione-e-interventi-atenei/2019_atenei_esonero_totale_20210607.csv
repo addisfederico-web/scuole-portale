@@ -1,0 +1,861 @@
+ANNO_ACCADEMICO,COD_ATENEO,NOME_ATENEO,CODICE_ESONERO_TOTALE,DESCRIZIONE_ESONERO_TOTALE,ESONERO_TOTALE_LAUREA,ESONERO_TOTALE_DOTTORATO,ESONERO_TOTALE_SPECIALIZZAZIONE,ESONERO_TOTALE_MASTER
+2018-2019,00101,Torino - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",3115,1,34,
+2018-2019,00101,Torino - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,00101,Torino - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",686,N,N,
+2018-2019,00101,Torino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,406,0,1,45
+2018-2019,00101,Torino - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",3361,,,
+2018-2019,00101,Torino - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,00101,Torino - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",5579,,,
+2018-2019,00101,Torino - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,00101,Torino - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,00101,Torino - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,00102,Torino - Politecnico,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1675,8,0,
+2018-2019,00102,Torino - Politecnico,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,00102,Torino - Politecnico,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",92,N,0,
+2018-2019,00102,Torino - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,4723,690,0,45
+2018-2019,00102,Torino - Politecnico,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",2716,,,
+2018-2019,00102,Torino - Politecnico,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",2,,,
+2018-2019,00102,Torino - Politecnico,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1819,,,
+2018-2019,00102,Torino - Politecnico,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,00102,Torino - Politecnico,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,00102,Torino - Politecnico,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",572,0,1,
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",138,0,0,
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",15 ,Altre tipologie non comprese nelle precedenti voci,487,0,0,18
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",255,,,
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",876,,,
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,17,0,0,0
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,12,,
+2018-2019,00401,Bra (CN) - Università di Scienze Gastronomiche,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1,0,0,
+2018-2019,00401,Bra (CN) - Università di Scienze Gastronomiche,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,00401,Bra (CN) - Università di Scienze Gastronomiche,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,00401,Bra (CN) - Università di Scienze Gastronomiche,15 ,Altre tipologie non comprese nelle precedenti voci,35,0,0,4
+2018-2019,00401,Bra (CN) - Università di Scienze Gastronomiche,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,00401,Bra (CN) - Università di Scienze Gastronomiche,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,00401,Bra (CN) - Università di Scienze Gastronomiche,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,00701,Aosta - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",125,0,0,
+2018-2019,00701,Aosta - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,00701,Aosta - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",16,0,0,
+2018-2019,00701,Aosta - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,31,0,0,0
+2018-2019,00701,Aosta - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,00701,Aosta - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,00701,Aosta - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,01001,Genova - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",713,11,8,
+2018-2019,01001,Genova - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01001,Genova - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",308,N,5,
+2018-2019,01001,Genova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,559,67,0,0
+2018-2019,01001,Genova - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1833,,,
+2018-2019,01001,Genova - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,01001,Genova - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",2477,,,
+2018-2019,01001,Genova - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01001,Genova - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,752,,
+2018-2019,01001,Genova - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,01201,"Castellanza - Università ""Carlo Cattaneo""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",54,0,0,
+2018-2019,01201,"Castellanza - Università ""Carlo Cattaneo""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",6,0,0,
+2018-2019,01201,"Castellanza - Università ""Carlo Cattaneo""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",7,0,0,
+2018-2019,01201,"Castellanza - Università ""Carlo Cattaneo""",15 ,Altre tipologie non comprese nelle precedenti voci,6,0,0,0
+2018-2019,01201,"Castellanza - Università ""Carlo Cattaneo""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01201,"Castellanza - Università ""Carlo Cattaneo""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,18,,
+2018-2019,01201,"Castellanza - Università ""Carlo Cattaneo""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,2,,
+2018-2019,01202,Varese - Università dell' Insubria,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",171,0,0,
+2018-2019,01202,Varese - Università dell' Insubria,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01202,Varese - Università dell' Insubria,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",113,0,0,
+2018-2019,01202,Varese - Università dell' Insubria,15 ,Altre tipologie non comprese nelle precedenti voci,206,0,0,0
+2018-2019,01202,Varese - Università dell' Insubria,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",204,,,
+2018-2019,01202,Varese - Università dell' Insubria,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,01202,Varese - Università dell' Insubria,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1119,,,
+2018-2019,01202,Varese - Università dell' Insubria,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01202,Varese - Università dell' Insubria,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,162,,
+2018-2019,01202,Varese - Università dell' Insubria,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,38,,
+2018-2019,01301,"Novedrate (CO) - Università telematica ""e-Campus""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01301,"Novedrate (CO) - Università telematica ""e-Campus""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01301,"Novedrate (CO) - Università telematica ""e-Campus""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",153,0,0,
+2018-2019,01301,"Novedrate (CO) - Università telematica ""e-Campus""",15 ,Altre tipologie non comprese nelle precedenti voci,178,0,0,1
+2018-2019,01301,"Novedrate (CO) - Università telematica ""e-Campus""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01301,"Novedrate (CO) - Università telematica ""e-Campus""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,01301,"Novedrate (CO) - Università telematica ""e-Campus""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,01501,Milano - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1654,0,0,
+2018-2019,01501,Milano - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01501,Milano - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",494,N,0,
+2018-2019,01501,Milano - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1170,6,0,0
+2018-2019,01501,Milano - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",2249,,,
+2018-2019,01501,Milano - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,01501,Milano - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",5165,,,
+2018-2019,01501,Milano - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01501,Milano - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,748,,
+2018-2019,01501,Milano - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,145,,
+2018-2019,01502,Milano - Politecnico,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",4004,9,0,
+2018-2019,01502,Milano - Politecnico,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01502,Milano - Politecnico,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",125,0,0,
+2018-2019,01502,Milano - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,1445,0,0,0
+2018-2019,01502,Milano - Politecnico,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",687,,,
+2018-2019,01502,Milano - Politecnico,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,01502,Milano - Politecnico,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1733,,,
+2018-2019,01502,Milano - Politecnico,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01502,Milano - Politecnico,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,01502,Milano - Politecnico,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,01503,"Milano - Università commerciale ""Luigi Bocconi""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",780,3,0,
+2018-2019,01503,"Milano - Università commerciale ""Luigi Bocconi""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",1,0,0,
+2018-2019,01503,"Milano - Università commerciale ""Luigi Bocconi""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",47,0,0,
+2018-2019,01503,"Milano - Università commerciale ""Luigi Bocconi""",15 ,Altre tipologie non comprese nelle precedenti voci,466,8,0,17
+2018-2019,01503,"Milano - Università commerciale ""Luigi Bocconi""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01503,"Milano - Università commerciale ""Luigi Bocconi""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,140,,
+2018-2019,01503,"Milano - Università commerciale ""Luigi Bocconi""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,01504,"Milano - Università Cattolica del ""Sacro Cuore""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",2969,0,3,
+2018-2019,01504,"Milano - Università Cattolica del ""Sacro Cuore""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01504,"Milano - Università Cattolica del ""Sacro Cuore""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",524,0,0,
+2018-2019,01504,"Milano - Università Cattolica del ""Sacro Cuore""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,01504,"Milano - Università Cattolica del ""Sacro Cuore""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01504,"Milano - Università Cattolica del ""Sacro Cuore""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,01504,"Milano - Università Cattolica del ""Sacro Cuore""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",381,0,0,
+2018-2019,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",70,0,0,
+2018-2019,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",72,0,0,
+2018-2019,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),15 ,Altre tipologie non comprese nelle precedenti voci,12,0,0,35
+2018-2019,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,18,,
+2018-2019,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,01508,Milano - Università Vita-Salute San Raffaele,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",57,0,2,
+2018-2019,01508,Milano - Università Vita-Salute San Raffaele,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",17,0,0,
+2018-2019,01508,Milano - Università Vita-Salute San Raffaele,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01508,Milano - Università Vita-Salute San Raffaele,15 ,Altre tipologie non comprese nelle precedenti voci,14,0,1,0
+2018-2019,01508,Milano - Università Vita-Salute San Raffaele,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01508,Milano - Università Vita-Salute San Raffaele,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,01508,Milano - Università Vita-Salute San Raffaele,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,01509,Milano-Bicocca - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1297,1,0,
+2018-2019,01509,Milano-Bicocca - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01509,Milano-Bicocca - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",201,N,N,
+2018-2019,01509,Milano-Bicocca - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,3377,15,0,10
+2018-2019,01509,Milano-Bicocca - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1271,,,
+2018-2019,01509,Milano-Bicocca - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,01509,Milano-Bicocca - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",2554,,,
+2018-2019,01509,Milano-Bicocca - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01509,Milano-Bicocca - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,01509,Milano-Bicocca - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,01510,Rozzano (MI) Humanitas University,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1,0,0,
+2018-2019,01510,Rozzano (MI) Humanitas University,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01510,Rozzano (MI) Humanitas University,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01510,Rozzano (MI) Humanitas University,15 ,Altre tipologie non comprese nelle precedenti voci,0,9,0,0
+2018-2019,01510,Rozzano (MI) Humanitas University,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01510,Rozzano (MI) Humanitas University,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,01510,Rozzano (MI) Humanitas University,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,01601,Bergamo - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",661,4,0,
+2018-2019,01601,Bergamo - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",47,0,0,
+2018-2019,01601,Bergamo - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",133,0,0,
+2018-2019,01601,Bergamo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2009,0,0,0
+2018-2019,01601,Bergamo - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",493,,,
+2018-2019,01601,Bergamo - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",2,,,
+2018-2019,01601,Bergamo - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1883,,,
+2018-2019,01601,Bergamo - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01601,Bergamo - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,01601,Bergamo - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,01701,Brescia - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",595,0,7,
+2018-2019,01701,Brescia - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01701,Brescia - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",78,0,0,
+2018-2019,01701,Brescia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1,0,2,0
+2018-2019,01701,Brescia - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",517,,,
+2018-2019,01701,Brescia - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,01701,Brescia - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1062,,,
+2018-2019,01701,Brescia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01701,Brescia - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,165,,
+2018-2019,01701,Brescia - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,34,,
+2018-2019,01801,Pavia - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",837,3,2,
+2018-2019,01801,Pavia - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01801,Pavia - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",188,0,0,
+2018-2019,01801,Pavia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,4071,0,0,0
+2018-2019,01801,Pavia - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1198,,,
+2018-2019,01801,Pavia - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,01801,Pavia - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",2651,,,
+2018-2019,01801,Pavia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01801,Pavia - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,391,,
+2018-2019,01801,Pavia - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,104,,
+2018-2019,01802,Pavia - Istituto universitario di studi superiori,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01802,Pavia - Istituto universitario di studi superiori,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01802,Pavia - Istituto universitario di studi superiori,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,01802,Pavia - Istituto universitario di studi superiori,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,13
+2018-2019,01802,Pavia - Istituto universitario di studi superiori,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,01802,Pavia - Istituto universitario di studi superiori,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,57,,
+2018-2019,01802,Pavia - Istituto universitario di studi superiori,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,5,,
+2018-2019,02101,Bolzano - Libera Università,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",972,0,0,
+2018-2019,02101,Bolzano - Libera Università,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,02101,Bolzano - Libera Università,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",17,0,0,
+2018-2019,02101,Bolzano - Libera Università,15 ,Altre tipologie non comprese nelle precedenti voci,328,0,0,0
+2018-2019,02101,Bolzano - Libera Università,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,02101,Bolzano - Libera Università,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,02101,Bolzano - Libera Università,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,02201,Trento - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",2207,0,4,
+2018-2019,02201,Trento - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,02201,Trento - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",114,N,0,
+2018-2019,02201,Trento - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,141,34,0,18
+2018-2019,02201,Trento - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,02201,Trento - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,521,,
+2018-2019,02201,Trento - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,51,,
+2018-2019,02301,Verona - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1217,2,0,
+2018-2019,02301,Verona - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,02301,Verona - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",115,0,4,
+2018-2019,02301,Verona - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,59,27,0,13
+2018-2019,02301,Verona - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1160,,,
+2018-2019,02301,Verona - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,02301,Verona - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",802,,,
+2018-2019,02301,Verona - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,14,0,0,N
+2018-2019,02301,Verona - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,02301,Verona - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,43,,
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1161,1,0,
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",132,0,0,
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1219,,,
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",688,,,
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,02701,"Venezia - Università degli studi ""Cà Foscari""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,02702,Venezia - Università IUAV,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",165,1,0,
+2018-2019,02702,Venezia - Università IUAV,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",95,0,0,
+2018-2019,02702,Venezia - Università IUAV,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",12,0,0,
+2018-2019,02702,Venezia - Università IUAV,15 ,Altre tipologie non comprese nelle precedenti voci,115,0,4,0
+2018-2019,02702,Venezia - Università IUAV,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",258,,,
+2018-2019,02702,Venezia - Università IUAV,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,02702,Venezia - Università IUAV,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",159,,,
+2018-2019,02702,Venezia - Università IUAV,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,02702,Venezia - Università IUAV,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,81,,
+2018-2019,02702,Venezia - Università IUAV,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,39,,
+2018-2019,02801,Padova - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",4528,12,0,
+2018-2019,02801,Padova - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,02801,Padova - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",480,0,0,
+2018-2019,02801,Padova - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,314,0,9,19
+2018-2019,02801,Padova - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1650,,,
+2018-2019,02801,Padova - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,02801,Padova - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",2374,,,
+2018-2019,02801,Padova - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,02801,Padova - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,1034,,
+2018-2019,02801,Padova - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,03001,Udine - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1407,4,1,
+2018-2019,03001,Udine - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,03001,Udine - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",147,N,0,
+2018-2019,03001,Udine - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,722,0,0,0
+2018-2019,03001,Udine - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",836,,,
+2018-2019,03001,Udine - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,03001,Udine - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",439,,,
+2018-2019,03001,Udine - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,03001,Udine - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,203,,
+2018-2019,03001,Udine - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,36,,
+2018-2019,03201,Trieste - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1479,0,6,
+2018-2019,03201,Trieste - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,03201,Trieste - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",163,0,0,
+2018-2019,03201,Trieste - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,8,0,0,0
+2018-2019,03201,Trieste - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",958,,,
+2018-2019,03201,Trieste - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,03201,Trieste - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",493,,,
+2018-2019,03201,Trieste - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,3,0,0,0
+2018-2019,03201,Trieste - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,03201,Trieste - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,41,,
+2018-2019,03202,Trieste - Scuola internazionale superiore di studi avanzati,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,03202,Trieste - Scuola internazionale superiore di studi avanzati,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,03202,Trieste - Scuola internazionale superiore di studi avanzati,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,03202,Trieste - Scuola internazionale superiore di studi avanzati,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,03202,Trieste - Scuola internazionale superiore di studi avanzati,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,03202,Trieste - Scuola internazionale superiore di studi avanzati,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,316,,
+2018-2019,03202,Trieste - Scuola internazionale superiore di studi avanzati,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,03401,Parma - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1241,3,2,
+2018-2019,03401,Parma - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,03401,Parma - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",181,0,0,
+2018-2019,03401,Parma - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2127,3,0,2
+2018-2019,03401,Parma - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1883,,,
+2018-2019,03401,Parma - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,03401,Parma - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1657,,,
+2018-2019,03401,Parma - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,43,0,N,N
+2018-2019,03401,Parma - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,339,,
+2018-2019,03401,Parma - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,47,,
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",159,0,2,
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",111,3,0,
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2888,105,0,1
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1860,,,
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",971,,,
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,178,,
+2018-2019,03601,Modena e Reggio Emilia - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,94,,
+2018-2019,03701,Bologna - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",5221,8,37,
+2018-2019,03701,Bologna - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,03701,Bologna - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",535,0,N,
+2018-2019,03701,Bologna - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,5963,1421,2,0
+2018-2019,03701,Bologna - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",6160,,,
+2018-2019,03701,Bologna - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,03701,Bologna - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",3015,,,
+2018-2019,03701,Bologna - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,03701,Bologna - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,03701,Bologna - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,03801,Ferrara - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1191,2,0,
+2018-2019,03801,Ferrara - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,03801,Ferrara - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",143,N,N,
+2018-2019,03801,Ferrara - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2321,3,1,0
+2018-2019,03801,Ferrara - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",947,,,
+2018-2019,03801,Ferrara - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,03801,Ferrara - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1458,,,
+2018-2019,03801,Ferrara - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,03801,Ferrara - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,03801,Ferrara - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,45,,
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1336,2,0,
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",178,0,0,
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",15 ,Altre tipologie non comprese nelle precedenti voci,47,0,0,3
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",437,,,
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1135,,,
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,90,,
+2018-2019,04101,"Urbino - Università degli studi ""Carlo Bo""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,04201,Ancona - Università Politecnica delle Marche,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1126,2,0,
+2018-2019,04201,Ancona - Università Politecnica delle Marche,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,04201,Ancona - Università Politecnica delle Marche,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",127,N,N,
+2018-2019,04201,Ancona - Università Politecnica delle Marche,15 ,Altre tipologie non comprese nelle precedenti voci,202,0,0,0
+2018-2019,04201,Ancona - Università Politecnica delle Marche,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",0,,,
+2018-2019,04201,Ancona - Università Politecnica delle Marche,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,04201,Ancona - Università Politecnica delle Marche,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",978,,,
+2018-2019,04201,Ancona - Università Politecnica delle Marche,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04201,Ancona - Università Politecnica delle Marche,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,269,,
+2018-2019,04201,Ancona - Università Politecnica delle Marche,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,53,,
+2018-2019,04301,Macerata - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",490,1,0,
+2018-2019,04301,Macerata - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,04301,Macerata - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",140,0,0,
+2018-2019,04301,Macerata - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,516,3,2,2
+2018-2019,04301,Macerata - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",704,,,
+2018-2019,04301,Macerata - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,04301,Macerata - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",657,,,
+2018-2019,04301,Macerata - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04301,Macerata - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,26,,
+2018-2019,04301,Macerata - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,23,,
+2018-2019,04302,Camerino - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",541,2,0,
+2018-2019,04302,Camerino - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,04302,Camerino - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",62,0,N,
+2018-2019,04302,Camerino - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,6160,144,0,0
+2018-2019,04302,Camerino - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",0,,,
+2018-2019,04302,Camerino - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,04302,Camerino - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",0,,,
+2018-2019,04302,Camerino - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04302,Camerino - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,04302,Camerino - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,04601,Lucca - Scuola IMT Alti Studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,04601,Lucca - Scuola IMT Alti Studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,04601,Lucca - Scuola IMT Alti Studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,04601,Lucca - Scuola IMT Alti Studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,04601,Lucca - Scuola IMT Alti Studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04601,Lucca - Scuola IMT Alti Studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,04601,Lucca - Scuola IMT Alti Studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,04801,Firenze - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",2263,0,19,
+2018-2019,04801,Firenze - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,04801,Firenze - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",370,0,0,
+2018-2019,04801,Firenze - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,1194,2,1,129
+2018-2019,04801,Firenze - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1769,,,
+2018-2019,04801,Firenze - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,04801,Firenze - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",3809,,,
+2018-2019,04801,Firenze - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04801,Firenze - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,04801,Firenze - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,04804,"Firenze - Università telematica ""Italian University line""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,04804,"Firenze - Università telematica ""Italian University line""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,04804,"Firenze - Università telematica ""Italian University line""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,04804,"Firenze - Università telematica ""Italian University line""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,04804,"Firenze - Università telematica ""Italian University line""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,04804,"Firenze - Università telematica ""Italian University line""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,04804,"Firenze - Università telematica ""Italian University line""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05001,Pisa - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",4022,5,28,
+2018-2019,05001,Pisa - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05001,Pisa - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",706,3,5,
+2018-2019,05001,Pisa - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,5346,23,44,37
+2018-2019,05001,Pisa - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",908,,,
+2018-2019,05001,Pisa - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,05001,Pisa - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1912,,,
+2018-2019,05001,Pisa - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05001,Pisa - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,519,,
+2018-2019,05001,Pisa - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,181,,
+2018-2019,05002,Pisa - Scuola normale superiore,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05002,Pisa - Scuola normale superiore,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05002,Pisa - Scuola normale superiore,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05002,Pisa - Scuola normale superiore,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05002,Pisa - Scuola normale superiore,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05002,Pisa - Scuola normale superiore,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,273,,
+2018-2019,05002,Pisa - Scuola normale superiore,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,21
+2018-2019,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,261,,
+2018-2019,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05201,Siena - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1134,5,6,
+2018-2019,05201,Siena - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05201,Siena - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",110,N,N,
+2018-2019,05201,Siena - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,626,6,2,2
+2018-2019,05201,Siena - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1011,,,
+2018-2019,05201,Siena - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,05201,Siena - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1075,,,
+2018-2019,05201,Siena - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,85,0,0,0
+2018-2019,05201,Siena - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05201,Siena - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05202,Siena - Università per stranieri,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",328,0,5,
+2018-2019,05202,Siena - Università per stranieri,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05202,Siena - Università per stranieri,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",13,0,N,
+2018-2019,05202,Siena - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,311,0,0,2
+2018-2019,05202,Siena - Università per stranieri,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05202,Siena - Università per stranieri,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05202,Siena - Università per stranieri,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05401,Perugia - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",2134,1,16,
+2018-2019,05401,Perugia - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05401,Perugia - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",300,0,3,
+2018-2019,05401,Perugia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,618,0,0,0
+2018-2019,05401,Perugia - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1218,,,
+2018-2019,05401,Perugia - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,05401,Perugia - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1926,,,
+2018-2019,05401,Perugia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05401,Perugia - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,325,,
+2018-2019,05401,Perugia - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05403,Perugia - Università per stranieri,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",355,8,0,
+2018-2019,05403,Perugia - Università per stranieri,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05403,Perugia - Università per stranieri,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05403,Perugia - Università per stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05403,Perugia - Università per stranieri,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05403,Perugia - Università per stranieri,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05403,Perugia - Università per stranieri,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05601,Viterbo - Università della Tuscia,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",226,0,0,
+2018-2019,05601,Viterbo - Università della Tuscia,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05601,Viterbo - Università della Tuscia,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",86,0,0,
+2018-2019,05601,Viterbo - Università della Tuscia,15 ,Altre tipologie non comprese nelle precedenti voci,325,138,0,3
+2018-2019,05601,Viterbo - Università della Tuscia,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",113,,,
+2018-2019,05601,Viterbo - Università della Tuscia,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,05601,Viterbo - Università della Tuscia,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",842,,,
+2018-2019,05601,Viterbo - Università della Tuscia,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05601,Viterbo - Università della Tuscia,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05601,Viterbo - Università della Tuscia,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",4833,0,0,
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",1487,6,13,
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,2366,0,0,0
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",5420,,,
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",10923,,,
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,1621,,
+2018-2019,05801,"Roma - Università degli studi ""La Sapienza""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",769,0,0,
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",405,0,0,
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",15 ,Altre tipologie non comprese nelle precedenti voci,302,334,0,0
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1497,,,
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",4108,,,
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,646,,
+2018-2019,05802,"Roma - Università degli studi di ""Tor Vergata""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",330,0,1,
+2018-2019,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",10,0,0,
+2018-2019,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",23,0,0,
+2018-2019,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,6
+2018-2019,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),19 ,Altre situazioni di disabilità non incluse nelle precedenti,N,0,0,0
+2018-2019,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,30,,
+2018-2019,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",332,0,5,
+2018-2019,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",27,0,0,
+2018-2019,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,15 ,Altre tipologie non comprese nelle precedenti voci,112,0,0,1
+2018-2019,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05805,Roma - LUISS Libera Università internazionale degli studi sociali Guido Carli,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",160,0,0,
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",43,0,0,
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",15 ,Altre tipologie non comprese nelle precedenti voci,16,0,0,0
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",2,,,
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",157,,,
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,25,,
+2018-2019,05806,"Roma - Università degli studi del ""Foro Italico""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05807,Roma - III Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",842,0,2,
+2018-2019,05807,Roma - III Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",1,0,0,
+2018-2019,05807,Roma - III Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",428,0,0,
+2018-2019,05807,Roma - III Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,437,0,4,0
+2018-2019,05807,Roma - III Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1229,,,
+2018-2019,05807,Roma - III Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",1,,,
+2018-2019,05807,Roma - III Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",3314,,,
+2018-2019,05807,Roma - III Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,75,0,0,0
+2018-2019,05807,Roma - III Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05807,Roma - III Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05808,"Roma - Università ""Campus Bio-Medico""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",45,0,0,
+2018-2019,05808,"Roma - Università ""Campus Bio-Medico""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05808,"Roma - Università ""Campus Bio-Medico""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",10,0,0,
+2018-2019,05808,"Roma - Università ""Campus Bio-Medico""",15 ,Altre tipologie non comprese nelle precedenti voci,11,0,1,28
+2018-2019,05808,"Roma - Università ""Campus Bio-Medico""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05808,"Roma - Università ""Campus Bio-Medico""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,55,,
+2018-2019,05808,"Roma - Università ""Campus Bio-Medico""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,12,,
+2018-2019,05809,Roma - Università degli Studi Internazionali – UNINT,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",189,0,0,
+2018-2019,05809,Roma - Università degli Studi Internazionali – UNINT,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05809,Roma - Università degli Studi Internazionali – UNINT,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",11,0,0,
+2018-2019,05809,Roma - Università degli Studi Internazionali – UNINT,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05809,Roma - Università degli Studi Internazionali – UNINT,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05809,Roma - Università degli Studi Internazionali – UNINT,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05809,Roma - Università degli Studi Internazionali – UNINT,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05810,"Roma - Università telematica ""Guglielmo Marconi""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05810,"Roma - Università telematica ""Guglielmo Marconi""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05810,"Roma - Università telematica ""Guglielmo Marconi""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",73,0,0,
+2018-2019,05810,"Roma - Università telematica ""Guglielmo Marconi""",15 ,Altre tipologie non comprese nelle precedenti voci,0,3,0,1
+2018-2019,05810,"Roma - Università telematica ""Guglielmo Marconi""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05810,"Roma - Università telematica ""Guglielmo Marconi""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,3,,
+2018-2019,05810,"Roma - Università telematica ""Guglielmo Marconi""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05811,"Roma - Università telematica ""Unitelma Sapienza""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",18,0,0,
+2018-2019,05811,"Roma - Università telematica ""Unitelma Sapienza""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05811,"Roma - Università telematica ""Unitelma Sapienza""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",3,0,0,
+2018-2019,05811,"Roma - Università telematica ""Unitelma Sapienza""",15 ,Altre tipologie non comprese nelle precedenti voci,49,0,0,0
+2018-2019,05811,"Roma - Università telematica ""Unitelma Sapienza""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05811,"Roma - Università telematica ""Unitelma Sapienza""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05811,"Roma - Università telematica ""Unitelma Sapienza""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05812,Roma - Università Europea,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",29,0,0,
+2018-2019,05812,Roma - Università Europea,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05812,Roma - Università Europea,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",21,0,0,
+2018-2019,05812,Roma - Università Europea,15 ,Altre tipologie non comprese nelle precedenti voci,2,0,0,0
+2018-2019,05812,Roma - Università Europea,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05812,Roma - Università Europea,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,13,,
+2018-2019,05812,Roma - Università Europea,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",474,0,0,
+2018-2019,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,1
+2018-2019,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,127,0,0,0
+2018-2019,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,1,,
+2018-2019,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05814,Roma - Universitas Mercatorum,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05814,Roma - Universitas Mercatorum,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05814,Roma - Universitas Mercatorum,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05814,Roma - Universitas Mercatorum,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05814,Roma - Universitas Mercatorum,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05814,Roma - Universitas Mercatorum,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05814,Roma - Universitas Mercatorum,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05815,Roma - Università telematica Niccolò Cusano (già UNISU),01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05815,Roma - Università telematica Niccolò Cusano (già UNISU),02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05815,Roma - Università telematica Niccolò Cusano (già UNISU),03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05815,Roma - Università telematica Niccolò Cusano (già UNISU),15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05815,Roma - Università telematica Niccolò Cusano (già UNISU),19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05815,Roma - Università telematica Niccolò Cusano (già UNISU),20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05815,Roma - Università telematica Niccolò Cusano (già UNISU),21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",15 ,Altre tipologie non comprese nelle precedenti voci,13,0,0,0
+2018-2019,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05817,Roma - Link Campus University,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05817,Roma - Link Campus University,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05817,Roma - Link Campus University,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05817,Roma - Link Campus University,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05817,Roma - Link Campus University,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05817,Roma - Link Campus University,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05817,Roma - Link Campus University,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,05818,Roma - Saint Camillus International,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05818,Roma - Saint Camillus International,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05818,Roma - Saint Camillus International,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,05818,Roma - Saint Camillus International,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,05818,Roma - Saint Camillus International,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,05818,Roma - Saint Camillus International,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,05818,Roma - Saint Camillus International,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",705,0,0,
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",4,0,0,
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",97,0,0,
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,15 ,Altre tipologie non comprese nelle precedenti voci,225,0,0,2
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",559,,,
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1151,,,
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,71,,
+2018-2019,06001,Cassino - Università degli Studi di Cassino e del Lazio Meridionale,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,27,,
+2018-2019,06201,Benevento - Università degli studi del Sannio,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",64,0,0,
+2018-2019,06201,Benevento - Università degli studi del Sannio,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",56,0,0,
+2018-2019,06201,Benevento - Università degli studi del Sannio,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",42,0,0,
+2018-2019,06201,Benevento - Università degli studi del Sannio,15 ,Altre tipologie non comprese nelle precedenti voci,0,26,0,0
+2018-2019,06201,Benevento - Università degli studi del Sannio,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",123,,,
+2018-2019,06201,Benevento - Università degli studi del Sannio,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",162,,,
+2018-2019,06201,Benevento - Università degli studi del Sannio,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",643,,,
+2018-2019,06201,Benevento - Università degli studi del Sannio,19 ,Altre situazioni di disabilità non incluse nelle precedenti,11,0,0,0
+2018-2019,06201,Benevento - Università degli studi del Sannio,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,32,,
+2018-2019,06201,Benevento - Università degli studi del Sannio,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,14,,
+2018-2019,06202,"Benevento - Università telematica ""Giustino Fortunato""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06202,"Benevento - Università telematica ""Giustino Fortunato""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06202,"Benevento - Università telematica ""Giustino Fortunato""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06202,"Benevento - Università telematica ""Giustino Fortunato""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,06202,"Benevento - Università telematica ""Giustino Fortunato""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06202,"Benevento - Università telematica ""Giustino Fortunato""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,06202,"Benevento - Università telematica ""Giustino Fortunato""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",388,0,0,
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",15 ,Altre tipologie non comprese nelle precedenti voci,3480,0,0,0
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",5301,,,
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",9895,,,
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,15,0,0,0
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,06301,"Napoli - Università degli studi ""Federico II""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",224,0,0,
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",101,0,0,
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",15 ,Altre tipologie non comprese nelle precedenti voci,19,0,0,0
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",953,,,
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1869,,,
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,146,,
+2018-2019,06302,"Napoli - Università degli studi ""Parthenope""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",194,0,0,
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",116,0,0,
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",71,0,0,
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1,,,
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",3437,,,
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,40,0,0,0
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,06303,"Napoli - Università degli studi ""L' Orientale""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",529,0,0,
+2018-2019,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",451,0,0,
+2018-2019,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",201,0,0,
+2018-2019,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",15 ,Altre tipologie non comprese nelle precedenti voci,4,0,2,14
+2018-2019,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,28,,
+2018-2019,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",403,0,0,
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",115,0,0,
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",249,0,0,
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",15 ,Altre tipologie non comprese nelle precedenti voci,2292,0,0,0
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1284,,,
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",354,,,
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",3717,,,
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,362,,
+2018-2019,06306,"Napoli - Università degli studi della Campania ""Luigi Vanvitelli""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,90,,
+2018-2019,06307,"Napoli - Università telematica ""Pegaso""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06307,"Napoli - Università telematica ""Pegaso""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06307,"Napoli - Università telematica ""Pegaso""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06307,"Napoli - Università telematica ""Pegaso""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,06307,"Napoli - Università telematica ""Pegaso""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06307,"Napoli - Università telematica ""Pegaso""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,06307,"Napoli - Università telematica ""Pegaso""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,06501,Salerno - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1739,4,0,
+2018-2019,06501,Salerno - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06501,Salerno - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",255,0,0,
+2018-2019,06501,Salerno - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,837,4,1,49
+2018-2019,06501,Salerno - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",3921,,,
+2018-2019,06501,Salerno - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,06501,Salerno - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",4227,,,
+2018-2019,06501,Salerno - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06501,Salerno - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,391,,
+2018-2019,06501,Salerno - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,06601,L'Aquila - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",572,0,0,
+2018-2019,06601,L'Aquila - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",1,0,0,
+2018-2019,06601,L'Aquila - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",145,0,0,
+2018-2019,06601,L'Aquila - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,961,0,0,0
+2018-2019,06601,L'Aquila - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",499,,,
+2018-2019,06601,L'Aquila - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,06601,L'Aquila - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1164,,,
+2018-2019,06601,L'Aquila - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06601,L'Aquila - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,181,,
+2018-2019,06601,L'Aquila - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,29,,
+2018-2019,06603,L'Aquila - Gran Sasso Science Institute,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06603,L'Aquila - Gran Sasso Science Institute,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06603,L'Aquila - Gran Sasso Science Institute,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06603,L'Aquila - Gran Sasso Science Institute,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,06603,L'Aquila - Gran Sasso Science Institute,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06603,L'Aquila - Gran Sasso Science Institute,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,17,,
+2018-2019,06603,L'Aquila - Gran Sasso Science Institute,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,06701,Teramo - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",111,0,9,
+2018-2019,06701,Teramo - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",67,0,8,
+2018-2019,06701,Teramo - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",72,0,N,
+2018-2019,06701,Teramo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,82,0,1,0
+2018-2019,06701,Teramo - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",190,,,
+2018-2019,06701,Teramo - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",249,,,
+2018-2019,06701,Teramo - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",408,,,
+2018-2019,06701,Teramo - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06701,Teramo - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,114,,
+2018-2019,06701,Teramo - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,38,,
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1421,0,0,
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",287,0,0,
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,15 ,Altre tipologie non comprese nelle precedenti voci,1872,0,2,0
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1912,,,
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",2432,,,
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,238,,
+2018-2019,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,10,,
+2018-2019,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,07001,Campobasso - Università degli studi del Molise,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",237,0,0,
+2018-2019,07001,Campobasso - Università degli studi del Molise,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",25,0,0,
+2018-2019,07001,Campobasso - Università degli studi del Molise,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",91,N,0,
+2018-2019,07001,Campobasso - Università degli studi del Molise,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,07001,Campobasso - Università degli studi del Molise,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",302,,,
+2018-2019,07001,Campobasso - Università degli studi del Molise,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",33,,,
+2018-2019,07001,Campobasso - Università degli studi del Molise,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",754,,,
+2018-2019,07001,Campobasso - Università degli studi del Molise,19 ,Altre situazioni di disabilità non incluse nelle precedenti,12,N,0,4
+2018-2019,07001,Campobasso - Università degli studi del Molise,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,07001,Campobasso - Università degli studi del Molise,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,11,,
+2018-2019,07101,Foggia - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",922,0,7,
+2018-2019,07101,Foggia - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,07101,Foggia - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",130,N,0,
+2018-2019,07101,Foggia - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,42,11,0,0
+2018-2019,07101,Foggia - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1226,,,
+2018-2019,07101,Foggia - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,07101,Foggia - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1133,,,
+2018-2019,07101,Foggia - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07101,Foggia - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,07101,Foggia - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,19,,
+2018-2019,07201,Bari - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",2775,0,33,
+2018-2019,07201,Bari - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,07201,Bari - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",593,0,5,
+2018-2019,07201,Bari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2275,0,4,5
+2018-2019,07201,Bari - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",4717,,,
+2018-2019,07201,Bari - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,07201,Bari - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",3892,,,
+2018-2019,07201,Bari - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07201,Bari - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,07201,Bari - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,07202,Bari - Politecnico,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",802,3,4,
+2018-2019,07202,Bari - Politecnico,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,07202,Bari - Politecnico,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",61,0,0,
+2018-2019,07202,Bari - Politecnico,15 ,Altre tipologie non comprese nelle precedenti voci,293,1,0,0
+2018-2019,07202,Bari - Politecnico,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",701,,,
+2018-2019,07202,Bari - Politecnico,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,07202,Bari - Politecnico,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",528,,,
+2018-2019,07202,Bari - Politecnico,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07202,Bari - Politecnico,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,07202,Bari - Politecnico,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",66,0,6,
+2018-2019,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",6,0,0,
+2018-2019,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",15 ,Altre tipologie non comprese nelle precedenti voci,36,0,0,177
+2018-2019,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,18,,
+2018-2019,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,07501,Lecce - Università del Salento,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1319,2,18,
+2018-2019,07501,Lecce - Università del Salento,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,07501,Lecce - Università del Salento,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",298,0,0,
+2018-2019,07501,Lecce - Università del Salento,15 ,Altre tipologie non comprese nelle precedenti voci,1080,0,0,34
+2018-2019,07501,Lecce - Università del Salento,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",2661,,,
+2018-2019,07501,Lecce - Università del Salento,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,07501,Lecce - Università del Salento,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1820,,,
+2018-2019,07501,Lecce - Università del Salento,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07501,Lecce - Università del Salento,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,198,,
+2018-2019,07501,Lecce - Università del Salento,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,37,,
+2018-2019,07601,Potenza - Università degli studi della Basilicata,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",404,1,0,
+2018-2019,07601,Potenza - Università degli studi della Basilicata,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,07601,Potenza - Università degli studi della Basilicata,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",75,N,0,
+2018-2019,07601,Potenza - Università degli studi della Basilicata,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,07601,Potenza - Università degli studi della Basilicata,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",332,,,
+2018-2019,07601,Potenza - Università degli studi della Basilicata,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,07601,Potenza - Università degli studi della Basilicata,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",17,,,
+2018-2019,07601,Potenza - Università degli studi della Basilicata,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07601,Potenza - Università degli studi della Basilicata,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,07601,Potenza - Università degli studi della Basilicata,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1746,0,0,
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",6,0,0,
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",373,0,0,
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,15 ,Altre tipologie non comprese nelle precedenti voci,757,282,0,12
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",3474,,,
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",3,,,
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",3260,,,
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,19 ,Altre situazioni di disabilità non incluse nelle precedenti,84,0,0,0
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,07801,Arcavacata di Rende - Università della Calabria,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",195,0,7,
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",590,0,19,
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",61,0,0,
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",15 ,Altre tipologie non comprese nelle precedenti voci,829,0,0,0
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",616,,,
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",1032,,,
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",1599,,,
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,54,,
+2018-2019,07901,"Catanzaro - Università degli studi ""Magna Grecia""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",114,4,14,
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",149,0,0,
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",67,0,N,
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,15 ,Altre tipologie non comprese nelle precedenti voci,26,0,2,0
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",475,,,
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",101,,,
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",588,,,
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,08001,Reggio Calabria - Università degli studi Mediterranea,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,16,,
+2018-2019,08003,Reggio Calabria - Università per Stranieri,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,08003,Reggio Calabria - Università per Stranieri,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,08003,Reggio Calabria - Università per Stranieri,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",15,0,0,
+2018-2019,08003,Reggio Calabria - Università per Stranieri,15 ,Altre tipologie non comprese nelle precedenti voci,54,0,0,0
+2018-2019,08003,Reggio Calabria - Università per Stranieri,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,08003,Reggio Calabria - Università per Stranieri,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,08003,Reggio Calabria - Università per Stranieri,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,08201,Palermo - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",2325,2,4,
+2018-2019,08201,Palermo - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",1930,2,1,
+2018-2019,08201,Palermo - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",395,N,3,
+2018-2019,08201,Palermo - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,112,1,3,0
+2018-2019,08201,Palermo - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",2449,,,
+2018-2019,08201,Palermo - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",1233,,,
+2018-2019,08201,Palermo - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",5260,,,
+2018-2019,08201,Palermo - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,08201,Palermo - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,4,,
+2018-2019,08201,Palermo - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,08301,Messina - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",699,0,0,
+2018-2019,08301,Messina - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",392,0,0,
+2018-2019,08301,Messina - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",217,N,3,
+2018-2019,08301,Messina - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,447,0,0,2
+2018-2019,08301,Messina - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1928,,,
+2018-2019,08301,Messina - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",331,,,
+2018-2019,08301,Messina - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",3256,,,
+2018-2019,08301,Messina - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,62,N,0,0
+2018-2019,08301,Messina - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,115,,
+2018-2019,08301,Messina - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,29,,
+2018-2019,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",15 ,Altre tipologie non comprese nelle precedenti voci,0,0,0,0
+2018-2019,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,
+2018-2019,08701,Catania - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",663,0,2,
+2018-2019,08701,Catania - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",942,0,1,
+2018-2019,08701,Catania - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",501,0,0,
+2018-2019,08701,Catania - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,611,0,2,2
+2018-2019,08701,Catania - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",2156,,,
+2018-2019,08701,Catania - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",1758,,,
+2018-2019,08701,Catania - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",4425,,,
+2018-2019,08701,Catania - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,08701,Catania - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,3,,
+2018-2019,08701,Catania - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,55,,
+2018-2019,09001,Sassari - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",1459,1,16,
+2018-2019,09001,Sassari - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",1485,1,0,
+2018-2019,09001,Sassari - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",194,0,0,
+2018-2019,09001,Sassari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,0,0,3,6
+2018-2019,09001,Sassari - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",1134,,,
+2018-2019,09001,Sassari - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",11,,,
+2018-2019,09001,Sassari - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",411,,,
+2018-2019,09001,Sassari - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,208,0,0,0
+2018-2019,09001,Sassari - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,09001,Sassari - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,42,,
+2018-2019,09201,Cagliari - Università degli studi,01 ,"Beneficiari borse studio (d.lgs. 68/12 art. 9, c. 2)",5688,0,9,
+2018-2019,09201,Cagliari - Università degli studi,02 ,"Idonei non beneficiari borse di studio (d.lgs. 68/12 art. 9, c. 2)",0,0,0,
+2018-2019,09201,Cagliari - Università degli studi,03 ,"Studenti in situazione di disabilità con invalidità oltre il 66% (d.lgs. 68/12 art. 9, c. 2)",449,N,6,
+2018-2019,09201,Cagliari - Università degli studi,15 ,Altre tipologie non comprese nelle precedenti voci,2959,0,0,0
+2018-2019,09201,Cagliari - Università degli studi,16 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Beneficiari di borsa di studio d.lgs. 68/12",0,,,
+2018-2019,09201,Cagliari - Università degli studi,17 ,"Studenti con compresenza di requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256) e Idoneità per borsa di studio d.lgs. 68/12",0,,,
+2018-2019,09201,Cagliari - Università degli studi,18 ,"Studenti con requisiti per NO TAX AREA (L. 232/2016, c. 255 e 256)",2091,,,
+2018-2019,09201,Cagliari - Università degli studi,19 ,Altre situazioni di disabilità non incluse nelle precedenti,0,0,0,0
+2018-2019,09201,Cagliari - Università degli studi,20 ,Dottorando titolare di borsa di studio di dottorato di ricerca,,0,,
+2018-2019,09201,Cagliari - Università degli studi,21 ,"Dottorando non beneficiario di borsa (L. 232/2016, c. 262)",,0,,

@@ -1,0 +1,385 @@
+ANNO_ACCADEMICO,COD_ATENEO,NOME_ATENEO,CODICE_ISCRIZIONE,DESCRIZIONE_ISCRIZIONE,ISCRITTI_LAUREA,ISCRITTI_DOTTORATO,ISCRITTI_SPECIALIZZAZIONE,ISCRITTI_MASTER
+2013-2014,00101,Torino - Università degli studi,T1 ,Totale iscritti,64324,1075,1310,1587
+2013-2014,00101,Torino - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,630,,
+2013-2014,00101,Torino - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,00101,Torino - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,5868,,,0
+2013-2014,00102,Torino - Politecnico,T1 ,Totale iscritti,30946,687,19,215
+2013-2014,00102,Torino - Politecnico,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,421,,
+2013-2014,00102,Torino - Politecnico,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,112,0,115
+2013-2014,00102,Torino - Politecnico,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,3867,,,0
+2013-2014,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",T1 ,Totale iscritti,9969,159,252,193
+2013-2014,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,107,,
+2013-2014,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,2,0,0
+2013-2014,00201,"Vercelli - Università degli studi del Piemonte orientale ""A. Avogadro""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,506,,,0
+2013-2014,00401,Bra (CN) - Università di Scienze Gastronomiche,T1 ,Totale iscritti,251,0,0,121
+2013-2014,00401,Bra (CN) - Università di Scienze Gastronomiche,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,00401,Bra (CN) - Università di Scienze Gastronomiche,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,00401,Bra (CN) - Università di Scienze Gastronomiche,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,00701,Aosta - Università degli studi,T1 ,Totale iscritti,1095,0,10,0
+2013-2014,00701,Aosta - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,00701,Aosta - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,00701,Aosta - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,01001,Genova - Università degli studi,T1 ,Totale iscritti,31307,1050,787,250
+2013-2014,01001,Genova - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,667,,
+2013-2014,01001,Genova - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,01001,Genova - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1353,,,0
+2013-2014,01201,"Castellanza - Università ""Carlo Cattaneo""",T1 ,Totale iscritti,1732,37,0,258
+2013-2014,01201,"Castellanza - Università ""Carlo Cattaneo""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,16,,
+2013-2014,01201,"Castellanza - Università ""Carlo Cattaneo""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,45
+2013-2014,01201,"Castellanza - Università ""Carlo Cattaneo""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,01202,Varese - Università dell' Insubria,T1 ,Totale iscritti,8418,234,317,91
+2013-2014,01202,Varese - Università dell' Insubria,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,140,,
+2013-2014,01202,Varese - Università dell' Insubria,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,01202,Varese - Università dell' Insubria,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,398,,,0
+2013-2014,01301,"Novedrate (CO) - Università telematica ""e-Campus""",T1 ,Totale iscritti,6568,0,0,256
+2013-2014,01301,"Novedrate (CO) - Università telematica ""e-Campus""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,01301,"Novedrate (CO) - Università telematica ""e-Campus""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,01301,"Novedrate (CO) - Università telematica ""e-Campus""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,503,,,0
+2013-2014,01501,Milano - Università degli studi,T1 ,Totale iscritti,59612,1306,2725,326
+2013-2014,01501,Milano - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,855,,
+2013-2014,01501,Milano - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,01501,Milano - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,209,,,0
+2013-2014,01502,Milano - Politecnico,T1 ,Totale iscritti,40829,1136,29,1406
+2013-2014,01502,Milano - Politecnico,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,650,,
+2013-2014,01502,Milano - Politecnico,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,38,0,0
+2013-2014,01502,Milano - Politecnico,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,7635,,,0
+2013-2014,01503,"Milano - Università commerciale ""Luigi Bocconi""",T1 ,Totale iscritti,13546,131,0,432
+2013-2014,01503,"Milano - Università commerciale ""Luigi Bocconi""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,104,,
+2013-2014,01503,"Milano - Università commerciale ""Luigi Bocconi""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,30
+2013-2014,01503,"Milano - Università commerciale ""Luigi Bocconi""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,01504,"Milano - Università Cattolica del ""Sacro Cuore""",T1 ,Totale iscritti,37948,608,2397,1957
+2013-2014,01504,"Milano - Università Cattolica del ""Sacro Cuore""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,384,,
+2013-2014,01504,"Milano - Università Cattolica del ""Sacro Cuore""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,100
+2013-2014,01504,"Milano - Università Cattolica del ""Sacro Cuore""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),T1 ,Totale iscritti,4139,41,0,353
+2013-2014,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,29,,
+2013-2014,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,01505,Milano - Libera Università di Lingue e Comunicazione (IULM),T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,01508,Milano - Università Vita-Salute San Raffaele,T1 ,Totale iscritti,2002,144,309,42
+2013-2014,01508,Milano - Università Vita-Salute San Raffaele,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,36,,
+2013-2014,01508,Milano - Università Vita-Salute San Raffaele,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,01508,Milano - Università Vita-Salute San Raffaele,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,01509,Milano-Bicocca - Università degli studi,T1 ,Totale iscritti,32290,604,531,407
+2013-2014,01509,Milano-Bicocca - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,395,,
+2013-2014,01509,Milano-Bicocca - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,01509,Milano-Bicocca - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,31,,,0
+2013-2014,01601,Bergamo - Università degli studi,T1 ,Totale iscritti,14527,253,203,153
+2013-2014,01601,Bergamo - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,168,,
+2013-2014,01601,Bergamo - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,21
+2013-2014,01601,Bergamo - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,359,,,0
+2013-2014,01701,Brescia - Università degli studi,T1 ,Totale iscritti,14534,232,607,10
+2013-2014,01701,Brescia - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,146,,
+2013-2014,01701,Brescia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,01701,Brescia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,34,,,0
+2013-2014,01801,Pavia - Università degli studi,T1 ,Totale iscritti,21188,564,1005,504
+2013-2014,01801,Pavia - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,380,,
+2013-2014,01801,Pavia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,01801,Pavia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,14,,,0
+2013-2014,01802,Pavia - Istituto universitario di studi superiori,T1 ,Totale iscritti,0,82,0,84
+2013-2014,01802,Pavia - Istituto universitario di studi superiori,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,64,,
+2013-2014,01802,Pavia - Istituto universitario di studi superiori,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,01802,Pavia - Istituto universitario di studi superiori,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,02101,Bolzano - Libera Università,T1 ,Totale iscritti,2629,170,0,164
+2013-2014,02101,Bolzano - Libera Università,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,102,,
+2013-2014,02101,Bolzano - Libera Università,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,02101,Bolzano - Libera Università,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,02201,Trento - Università degli studi,T1 ,Totale iscritti,15767,595,198,42
+2013-2014,02201,Trento - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,483,,
+2013-2014,02201,Trento - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,1,0,0,19
+2013-2014,02201,Trento - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,231,,,0
+2013-2014,02301,Verona - Università degli studi,T1 ,Totale iscritti,20795,527,1049,348
+2013-2014,02301,Verona - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,331,,
+2013-2014,02301,Verona - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,02301,Verona - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,480,,,0
+2013-2014,02701,"Venezia - Università degli studi ""Cà Foscari""",T1 ,Totale iscritti,19127,377,0,677
+2013-2014,02701,"Venezia - Università degli studi ""Cà Foscari""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,214,,
+2013-2014,02701,"Venezia - Università degli studi ""Cà Foscari""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,02701,"Venezia - Università degli studi ""Cà Foscari""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,780,,,0
+2013-2014,02702,Venezia - Università IUAV,T1 ,Totale iscritti,4564,128,0,150
+2013-2014,02702,Venezia - Università IUAV,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,75,,
+2013-2014,02702,Venezia - Università IUAV,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,02702,Venezia - Università IUAV,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,02801,Padova - Università degli studi,T1 ,Totale iscritti,58823,1436,1461,867
+2013-2014,02801,Padova - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,1296,,
+2013-2014,02801,Padova - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,02801,Padova - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,362,,,0
+2013-2014,03001,Udine - Università degli studi,T1 ,Totale iscritti,14632,322,349,191
+2013-2014,03001,Udine - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,208,,
+2013-2014,03001,Udine - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,03001,Udine - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,64,,,0
+2013-2014,03201,Trieste - Università degli studi,T1 ,Totale iscritti,16086,387,417,224
+2013-2014,03201,Trieste - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,295,,
+2013-2014,03201,Trieste - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,2
+2013-2014,03201,Trieste - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,6,,,0
+2013-2014,03202,Trieste - Scuola internazionale superiore di studi avanzati,T1 ,Totale iscritti,0,237,0,0
+2013-2014,03202,Trieste - Scuola internazionale superiore di studi avanzati,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,236,,
+2013-2014,03202,Trieste - Scuola internazionale superiore di studi avanzati,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,03202,Trieste - Scuola internazionale superiore di studi avanzati,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,03401,Parma - Università degli studi,T1 ,Totale iscritti,23788,472,632,305
+2013-2014,03401,Parma - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,299,,
+2013-2014,03401,Parma - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,03401,Parma - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,03601,Modena e Reggio Emilia - Università degli studi,T1 ,Totale iscritti,18613,370,592,637
+2013-2014,03601,Modena e Reggio Emilia - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,231,,
+2013-2014,03601,Modena e Reggio Emilia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,401,0,0,0
+2013-2014,03601,Modena e Reggio Emilia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,264,,,0
+2013-2014,03701,Bologna - Università degli studi,T1 ,Totale iscritti,76342,1667,1223,1288
+2013-2014,03701,Bologna - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,981,,
+2013-2014,03701,Bologna - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,03701,Bologna - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,91,,,0
+2013-2014,03801,Ferrara - Università degli studi,T1 ,Totale iscritti,15339,388,440,385
+2013-2014,03801,Ferrara - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,209,,
+2013-2014,03801,Ferrara - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,03801,Ferrara - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,103,,,0
+2013-2014,04101,"Urbino - Università degli studi ""Carlo Bo""",T1 ,Totale iscritti,13552,182,37,277
+2013-2014,04101,"Urbino - Università degli studi ""Carlo Bo""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,82,,
+2013-2014,04101,"Urbino - Università degli studi ""Carlo Bo""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,04101,"Urbino - Università degli studi ""Carlo Bo""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,160,,,0
+2013-2014,04201,Ancona - Università Politecnica delle Marche,T1 ,Totale iscritti,16107,497,467,359
+2013-2014,04201,Ancona - Università Politecnica delle Marche,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,291,,
+2013-2014,04201,Ancona - Università Politecnica delle Marche,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,04201,Ancona - Università Politecnica delle Marche,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,04301,Macerata - Università degli studi,T1 ,Totale iscritti,8994,167,101,70
+2013-2014,04301,Macerata - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,107,,
+2013-2014,04301,Macerata - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,04301,Macerata - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1374,,,0
+2013-2014,04302,Camerino - Università degli studi,T1 ,Totale iscritti,7165,249,163,213
+2013-2014,04302,Camerino - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,187,,
+2013-2014,04302,Camerino - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,31
+2013-2014,04302,Camerino - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,520,,,0
+2013-2014,04601,Lucca - Scuola IMT Alti Studi,T1 ,Totale iscritti,0,137,0,0
+2013-2014,04601,Lucca - Scuola IMT Alti Studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,117,,
+2013-2014,04601,Lucca - Scuola IMT Alti Studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,04601,Lucca - Scuola IMT Alti Studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,04801,Firenze - Università degli studi,T1 ,Totale iscritti,51438,1014,1086,1212
+2013-2014,04801,Firenze - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,557,,
+2013-2014,04801,Firenze - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,101
+2013-2014,04801,Firenze - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,784,,,0
+2013-2014,04803,Firenze - Istituto Italiano di Scienze Umane,T1 ,Totale iscritti,0,0,0,0
+2013-2014,04803,Firenze - Istituto Italiano di Scienze Umane,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,04803,Firenze - Istituto Italiano di Scienze Umane,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,04803,Firenze - Istituto Italiano di Scienze Umane,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,04804,"Firenze - Università telematica ""Italian University line""",T1 ,Totale iscritti,44,0,0,54
+2013-2014,04804,"Firenze - Università telematica ""Italian University line""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,04804,"Firenze - Università telematica ""Italian University line""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,9
+2013-2014,04804,"Firenze - Università telematica ""Italian University line""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,2
+2013-2014,05001,Pisa - Università degli studi,T1 ,Totale iscritti,45195,666,1075,1162
+2013-2014,05001,Pisa - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,405,,
+2013-2014,05001,Pisa - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05001,Pisa - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05002,Pisa - Scuola normale superiore,T1 ,Totale iscritti,278,218,0,0
+2013-2014,05002,Pisa - Scuola normale superiore,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,218,,
+2013-2014,05002,Pisa - Scuola normale superiore,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05002,Pisa - Scuola normale superiore,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",T1 ,Totale iscritti,280,345,0,187
+2013-2014,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,180,,
+2013-2014,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,11
+2013-2014,05003,"Pisa - Scuola superiore studi universitari e perfezionamento ""S. Anna""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05201,Siena - Università degli studi,T1 ,Totale iscritti,15771,405,571,353
+2013-2014,05201,Siena - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,255,,
+2013-2014,05201,Siena - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05201,Siena - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05202,Siena - Università per stranieri,T1 ,Totale iscritti,1191,26,29,72
+2013-2014,05202,Siena - Università per stranieri,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,6,,
+2013-2014,05202,Siena - Università per stranieri,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05202,Siena - Università per stranieri,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05401,Perugia - Università degli studi,T1 ,Totale iscritti,24283,432,582,8
+2013-2014,05401,Perugia - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,254,,
+2013-2014,05401,Perugia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,26,0,0
+2013-2014,05401,Perugia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05403,Perugia - Università per stranieri,T1 ,Totale iscritti,1115,25,0,55
+2013-2014,05403,Perugia - Università per stranieri,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,14,,
+2013-2014,05403,Perugia - Università per stranieri,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05403,Perugia - Università per stranieri,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05601,Viterbo - Università della Tuscia,T1 ,Totale iscritti,7619,310,0,123
+2013-2014,05601,Viterbo - Università della Tuscia,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,199,,
+2013-2014,05601,Viterbo - Università della Tuscia,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05601,Viterbo - Università della Tuscia,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,6,,,0
+2013-2014,05801,"Roma - Università degli studi ""La Sapienza""",T1 ,Totale iscritti,109229,3270,3529,2613
+2013-2014,05801,"Roma - Università degli studi ""La Sapienza""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,2129,,
+2013-2014,05801,"Roma - Università degli studi ""La Sapienza""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05801,"Roma - Università degli studi ""La Sapienza""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,4036,,,0
+2013-2014,05802,"Roma - Università degli studi di ""Tor Vergata""",T1 ,Totale iscritti,32930,1598,1262,2517
+2013-2014,05802,"Roma - Università degli studi di ""Tor Vergata""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,653,,
+2013-2014,05802,"Roma - Università degli studi di ""Tor Vergata""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,265
+2013-2014,05802,"Roma - Università degli studi di ""Tor Vergata""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,51,,,0
+2013-2014,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),T1 ,Totale iscritti,6536,43,62,501
+2013-2014,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,11,,
+2013-2014,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05803,Roma - Libera Università Maria SS.Assunta (LUMSA),T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,27,,,0
+2013-2014,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),T1 ,Totale iscritti,7597,144,201,640
+2013-2014,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,69,,
+2013-2014,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,12
+2013-2014,05805,Roma - Libera Università internazionale degli studi sociali Guido Carli (LUISS),T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05806,"Roma - Università degli studi del ""Foro Italico""",T1 ,Totale iscritti,2101,42,239,9
+2013-2014,05806,"Roma - Università degli studi del ""Foro Italico""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,25,,
+2013-2014,05806,"Roma - Università degli studi del ""Foro Italico""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05806,"Roma - Università degli studi del ""Foro Italico""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,11,,,0
+2013-2014,05807,Roma - III Università degli studi,T1 ,Totale iscritti,34176,647,196,1101
+2013-2014,05807,Roma - III Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,416,,
+2013-2014,05807,Roma - III Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,26
+2013-2014,05807,Roma - III Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,216,,,0
+2013-2014,05808,"Roma - Università ""Campus Bio-Medico""",T1 ,Totale iscritti,1581,76,255,109
+2013-2014,05808,"Roma - Università ""Campus Bio-Medico""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,46,,
+2013-2014,05808,"Roma - Università ""Campus Bio-Medico""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,5,0,0
+2013-2014,05808,"Roma - Università ""Campus Bio-Medico""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05809,Roma - Università degli Studi Internazionali – UNINT,T1 ,Totale iscritti,1158,5,410,559
+2013-2014,05809,Roma - Università degli Studi Internazionali – UNINT,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,2,,
+2013-2014,05809,Roma - Università degli Studi Internazionali – UNINT,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05809,Roma - Università degli Studi Internazionali – UNINT,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05810,"Roma - Università telematica ""Guglielmo Marconi""",T1 ,Totale iscritti,9233,83,59,465
+2013-2014,05810,"Roma - Università telematica ""Guglielmo Marconi""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,15,,
+2013-2014,05810,"Roma - Università telematica ""Guglielmo Marconi""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05810,"Roma - Università telematica ""Guglielmo Marconi""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,584,,,0
+2013-2014,05811,"Roma - Università telematica ""Unitelma Sapienza""",T1 ,Totale iscritti,2029,0,0,2357
+2013-2014,05811,"Roma - Università telematica ""Unitelma Sapienza""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,05811,"Roma - Università telematica ""Unitelma Sapienza""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05811,"Roma - Università telematica ""Unitelma Sapienza""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05812,Roma - Università Europea,T1 ,Totale iscritti,920,34,46,5557
+2013-2014,05812,Roma - Università Europea,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,17,,
+2013-2014,05812,Roma - Università Europea,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05812,Roma - Università Europea,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",T1 ,Totale iscritti,8785,0,0,460
+2013-2014,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05813,"Roma - Università telematica internazionale ""UNINETTUNO""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05814,Roma - Universitas Mercatorum,T1 ,Totale iscritti,181,0,0,0
+2013-2014,05814,Roma - Universitas Mercatorum,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,05814,Roma - Universitas Mercatorum,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05814,Roma - Universitas Mercatorum,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,28,,,0
+2013-2014,05815,Roma - Università telematica Niccolò Cusano (già UNISU),T1 ,Totale iscritti,12976,0,0,1236
+2013-2014,05815,Roma - Università telematica Niccolò Cusano (già UNISU),T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,05815,Roma - Università telematica Niccolò Cusano (già UNISU),T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05815,Roma - Università telematica Niccolò Cusano (già UNISU),T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",T1 ,Totale iscritti,929,0,0,0
+2013-2014,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05816,"Roma - Università telematica ""San Raffaele"" - già ""UNITEL""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,05817,Roma - Link Campus University,T1 ,Totale iscritti,1370,0,0,127
+2013-2014,05817,Roma - Link Campus University,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,05817,Roma - Link Campus University,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,05817,Roma - Link Campus University,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,06001,Cassino - Università degli studi,T1 ,Totale iscritti,8808,182,52,98
+2013-2014,06001,Cassino - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,85,,
+2013-2014,06001,Cassino - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,14
+2013-2014,06001,Cassino - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1064,,,0
+2013-2014,06201,Benevento - Università degli studi del Sannio,T1 ,Totale iscritti,4610,122,0,0
+2013-2014,06201,Benevento - Università degli studi del Sannio,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,70,,
+2013-2014,06201,Benevento - Università degli studi del Sannio,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,06201,Benevento - Università degli studi del Sannio,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,5,,,0
+2013-2014,06202,"Benevento - Università telematica ""Giustino Fortunato""",T1 ,Totale iscritti,556,0,0,403
+2013-2014,06202,"Benevento - Università telematica ""Giustino Fortunato""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,06202,"Benevento - Università telematica ""Giustino Fortunato""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,06202,"Benevento - Università telematica ""Giustino Fortunato""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,06301,"Napoli - Università degli studi ""Federico II""",T1 ,Totale iscritti,81469,1446,1657,695
+2013-2014,06301,"Napoli - Università degli studi ""Federico II""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,890,,
+2013-2014,06301,"Napoli - Università degli studi ""Federico II""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,06301,"Napoli - Università degli studi ""Federico II""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,1364,,,0
+2013-2014,06302,"Napoli - Università degli studi ""Parthenope""",T1 ,Totale iscritti,15513,235,0,76
+2013-2014,06302,"Napoli - Università degli studi ""Parthenope""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,129,,
+2013-2014,06302,"Napoli - Università degli studi ""Parthenope""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,52,0,0,0
+2013-2014,06302,"Napoli - Università degli studi ""Parthenope""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,06303,"Napoli - Università degli studi ""L' Orientale""",T1 ,Totale iscritti,9829,143,0,75
+2013-2014,06303,"Napoli - Università degli studi ""L' Orientale""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,92,,
+2013-2014,06303,"Napoli - Università degli studi ""L' Orientale""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,06303,"Napoli - Università degli studi ""L' Orientale""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",T1 ,Totale iscritti,7993,17,786,443
+2013-2014,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,8,,
+2013-2014,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,157
+2013-2014,06304,"Napoli - Università degli studi ""Suor Orsola Benincasa""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,06306,Napoli - Seconda Università degli studi,T1 ,Totale iscritti,27081,474,927,181
+2013-2014,06306,Napoli - Seconda Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,264,,
+2013-2014,06306,Napoli - Seconda Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,06306,Napoli - Seconda Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,15,,,0
+2013-2014,06307,"Napoli - Università telematica ""Pegaso""",T1 ,Totale iscritti,-3,-3,-3,-3
+2013-2014,06307,"Napoli - Università telematica ""Pegaso""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,-3,,
+2013-2014,06307,"Napoli - Università telematica ""Pegaso""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,-3,-3,-3,-3
+2013-2014,06307,"Napoli - Università telematica ""Pegaso""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,-3,,,-3
+2013-2014,06501,Salerno - Università degli studi,T1 ,Totale iscritti,33877,480,391,249
+2013-2014,06501,Salerno - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,281,,
+2013-2014,06501,Salerno - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,06501,Salerno - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,485,,,0
+2013-2014,06601,L'Aquila - Università degli studi,T1 ,Totale iscritti,24622,320,340,468
+2013-2014,06601,L'Aquila - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,168,,
+2013-2014,06601,L'Aquila - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,10,0,0
+2013-2014,06601,L'Aquila - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,06701,Teramo - Università degli studi,T1 ,Totale iscritti,6398,125,181,291
+2013-2014,06701,Teramo - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,69,,
+2013-2014,06701,Teramo - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,06701,Teramo - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,324,,,0
+2013-2014,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,T1 ,Totale iscritti,28592,371,662,29
+2013-2014,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,233,,
+2013-2014,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,06901,Chieti e Pescara - Università degli studi Gabriele D'Annunzio,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,219,,,0
+2013-2014,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",T1 ,Totale iscritti,307,0,0,239
+2013-2014,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,06902,"Torrevecchia Teatina (CH) - Università telematica ""Leonardo da Vinci""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,07001,Campobasso - Università degli studi del Molise,T1 ,Totale iscritti,7648,116,37,33
+2013-2014,07001,Campobasso - Università degli studi del Molise,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,78,,
+2013-2014,07001,Campobasso - Università degli studi del Molise,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,07001,Campobasso - Università degli studi del Molise,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,38,,,0
+2013-2014,07101,Foggia - Università degli studi,T1 ,Totale iscritti,10117,120,253,95
+2013-2014,07101,Foggia - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,77,,
+2013-2014,07101,Foggia - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,07101,Foggia - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,426,,,0
+2013-2014,07201,Bari - Università degli studi,T1 ,Totale iscritti,45963,656,1435,630
+2013-2014,07201,Bari - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,422,,
+2013-2014,07201,Bari - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,07201,Bari - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,96,,,0
+2013-2014,07202,Bari - Politecnico,T1 ,Totale iscritti,9994,112,9,36
+2013-2014,07202,Bari - Politecnico,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,97,,
+2013-2014,07202,Bari - Politecnico,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,3,0,0,0
+2013-2014,07202,Bari - Politecnico,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,70,,,0
+2013-2014,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",T1 ,Totale iscritti,1295,44,76,927
+2013-2014,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,18,,
+2013-2014,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,07203,"Casamassima - Libera Università Mediterranea ""Jean Monnet""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,07501,Lecce - Università del Salento,T1 ,Totale iscritti,17306,355,171,38
+2013-2014,07501,Lecce - Università del Salento,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,204,,
+2013-2014,07501,Lecce - Università del Salento,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,07501,Lecce - Università del Salento,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,07601,Potenza - Università degli studi della Basilicata,T1 ,Totale iscritti,7285,176,39,7
+2013-2014,07601,Potenza - Università degli studi della Basilicata,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,23,,
+2013-2014,07601,Potenza - Università degli studi della Basilicata,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,07601,Potenza - Università degli studi della Basilicata,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,3,,,0
+2013-2014,07801,Arcavacata di Rende - Università della Calabria,T1 ,Totale iscritti,31068,389,503,312
+2013-2014,07801,Arcavacata di Rende - Università della Calabria,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,211,,
+2013-2014,07801,Arcavacata di Rende - Università della Calabria,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,07801,Arcavacata di Rende - Università della Calabria,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,07901,"Catanzaro - Università degli studi ""Magna Grecia""",T1 ,Totale iscritti,10522,172,485,170
+2013-2014,07901,"Catanzaro - Università degli studi ""Magna Grecia""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,138,,
+2013-2014,07901,"Catanzaro - Università degli studi ""Magna Grecia""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,07901,"Catanzaro - Università degli studi ""Magna Grecia""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,08001,Reggio Calabria - Università degli studi Mediterranea,T1 ,Totale iscritti,8224,125,139,0
+2013-2014,08001,Reggio Calabria - Università degli studi Mediterranea,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,75,,
+2013-2014,08001,Reggio Calabria - Università degli studi Mediterranea,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,08001,Reggio Calabria - Università degli studi Mediterranea,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,08003,Reggio Calabria - Università per Stranieri,T1 ,Totale iscritti,721,0,0,12235
+2013-2014,08003,Reggio Calabria - Università per Stranieri,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,0,,
+2013-2014,08003,Reggio Calabria - Università per Stranieri,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,08003,Reggio Calabria - Università per Stranieri,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,08201,Palermo - Università degli studi,T1 ,Totale iscritti,46198,780,1082,278
+2013-2014,08201,Palermo - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,450,,
+2013-2014,08201,Palermo - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,08201,Palermo - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,4399,,,0
+2013-2014,08301,Messina - Università degli studi,T1 ,Totale iscritti,25216,364,957,303
+2013-2014,08301,Messina - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,238,,
+2013-2014,08301,Messina - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,70
+2013-2014,08301,Messina - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,88,,,0
+2013-2014,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",T1 ,Totale iscritti,5995,49,178,30
+2013-2014,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,16,,
+2013-2014,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,08601,"Enna - Libera Università della Sicilia Centrale ""KORE""",T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,08701,Catania - Università degli studi,T1 ,Totale iscritti,48122,307,1623,108
+2013-2014,08701,Catania - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,135,,
+2013-2014,08701,Catania - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,08701,Catania - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,0,,,0
+2013-2014,09001,Sassari - Università degli studi,T1 ,Totale iscritti,12815,231,463,107
+2013-2014,09001,Sassari - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,171,,
+2013-2014,09001,Sassari - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,09001,Sassari - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,933,,,0
+2013-2014,09201,Cagliari - Università degli studi,T1 ,Totale iscritti,28120,610,991,257
+2013-2014,09201,Cagliari - Università degli studi,T1a,"Totale iscritti - di cui assegnatari di borsa di studio di dottorato di ricerca (DM 30/4/99 n. 224, art 7)",,371,,
+2013-2014,09201,Cagliari - Università degli studi,T1b,Totale iscritti - di cui studenti con parziale copertura delle tasse da enti esterni,0,0,0,0
+2013-2014,09201,Cagliari - Università degli studi,T1c,Totale iscritti - di cui studenti iscritti a tempo parziale,2645,,,0

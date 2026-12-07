@@ -1,6 +1,2355 @@
 {
+ "1999-2011-laureati/2001-2009_laureatixclassexcorso.csv": {
+  "modificato": "2020-02-21T12:15:04.701181",
+  "righe": 35543,
+  "colonne": [
+   "Anno solare",
+   "CLASSE (numero)",
+   "CLASSE",
+   "TIPO del corso di studio",
+   "Nome_Corso",
+   "LAUREATI_FEMMINE",
+   "LAUREATI_MASCHI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8caba27a-8e5f-431f-a926-daaa0a70fcf9/resource/1817f123-deb8-4687-b0a0-36e89f230d3d/download/2001-2009_laureatixclassexcorso.csv",
+  "titolo": "2001-2009 Laureati per Classe di Laurea, Corso di studi e Genere"
+ },
+ "1999-2011-laureati/laureati_1999-2009_ateneoxgenere.csv": {
+  "modificato": "2020-02-21T12:12:31.993628",
+  "righe": 1542,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_ATENEO",
+   "NOME_ATENEO",
+   "Sesso",
+   "LAUREATI_TOTALE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8caba27a-8e5f-431f-a926-daaa0a70fcf9/resource/f5d14e9b-e76d-4836-b1be-5cdc155ac3ca/download/laureati_1999-2009_ateneoxgenere.csv",
+  "titolo": "1999-2009 Laureati per ateneo e genere"
+ },
+ "2009-2013-contribuzione-e-interventi-atenei/2009-2013_classi_contribuzione.csv": {
+  "modificato": "2018-04-11T09:53:06.187962",
+  "righe": 15232,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_PERFEZIONAMENTO_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8a81c905-898b-452a-a437-7c99123ff070/resource/6768f333-9d16-4850-8d86-568d75696f5a/download/2009-2013_classi_contribuzione.csv",
+  "titolo": "2009-2013 Classi contribuzione studenti"
+ },
+ "2009-2013-contribuzione-e-interventi-atenei/2009-2013_contribuzione_media.csv": {
+  "modificato": "2020-08-04T11:42:09.382819",
+  "righe": 459,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8a81c905-898b-452a-a437-7c99123ff070/resource/47f67c1f-2066-4e39-8608-5ebc8c83dfdc/download/2009-2013_contribuzione_media.csv",
+  "titolo": "2009-2013 Contribuzione media per corsi di laurea di I e II livello"
+ },
+ "2009-2013-contribuzione-e-interventi-atenei/2009-2013_esonero_parziale.csv": {
+  "modificato": "2018-04-11T09:54:26.369669",
+  "righe": 1428,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER_PERFEZIONAMENTO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8a81c905-898b-452a-a437-7c99123ff070/resource/3284e8a7-8a7f-42c4-8a43-77d823c3036f/download/2009-2013_esonero_parziale.csv",
+  "titolo": "2009-2013 Esonero parziale atenei"
+ },
+ "2009-2013-contribuzione-e-interventi-atenei/2009-2013_esonero_totale.csv": {
+  "modificato": "2023-02-17T10:54:56.599011",
+  "righe": 2380,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "Nome",
+   "COD_ESONERI",
+   "TIPO_ESONERI",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER_PERFEZIONAMENTO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8a81c905-898b-452a-a437-7c99123ff070/resource/d69b485e-ded4-4221-a21b-1ba508363efc/download/2009-2013_esonero_totale.csv",
+  "titolo": "2009-2013 Esonero totale atenei"
+ },
+ "2009-2013-contribuzione-e-interventi-atenei/2009-2013_gettito_contribuzione.csv": {
+  "modificato": "2018-04-11T09:52:29.663912",
+  "righe": 4380,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONSUNTIVO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8a81c905-898b-452a-a437-7c99123ff070/resource/b1350989-4df7-4dfb-8e0c-63b6a78ea531/download/2009-2013_gettito_contribuzione.csv",
+  "titolo": "2009-2013 Gettito della contribuzione studentesca"
+ },
+ "2009-2013-contribuzione-e-interventi-atenei/2009-2013_iscritti.csv": {
+  "modificato": "2018-11-12T11:31:01.709260",
+  "righe": 954,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER_PERFEZIONAMENTO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8a81c905-898b-452a-a437-7c99123ff070/resource/1299077f-0167-4624-8296-fb1314faca9c/download/2009-2013_iscritti.csv",
+  "titolo": "2009-2013 Iscritti atenei"
+ },
+ "2009-2013-contribuzione-e-interventi-atenei/2009-2013_numero_interventi.csv": {
+  "modificato": "2018-04-11T09:55:01.576559",
+  "righe": 11076,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER_PERFEZIONAMENTO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8a81c905-898b-452a-a437-7c99123ff070/resource/1b86b400-0c91-43e0-a519-813a27e6cbd2/download/2009-2013_numero_interventi.csv",
+  "titolo": "2009-2013 Numero interventi atenei"
+ },
+ "2009-2013-contribuzione-e-interventi-atenei/2009-2013_spesa_interventi.csv": {
+  "modificato": "2018-04-11T09:55:34.038216",
+  "righe": 19614,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_TOTALE",
+   "SPESA_DI_CUI_REGIONALE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8a81c905-898b-452a-a437-7c99123ff070/resource/3777ed97-b01e-4528-9b14-797cb4ca274d/download/2009-2013_spesa_interventi.csv",
+  "titolo": "2009-2013 Spesa interventi atenei"
+ },
+ "2009-2013-contribuzione-e-interventi-atenei/2009-2013_strutture.csv": {
+  "modificato": "2018-04-11T09:55:58.138728",
+  "righe": 1144,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8a81c905-898b-452a-a437-7c99123ff070/resource/ccdf6225-f41b-4e8d-b780-ff7dac12d9e1/download/2009-2013_strutture.csv",
+  "titolo": "2009-2013 Strutture atenei"
+ },
+ "2014-contribuzione-e-interventi-atenei/2014_atenei_classi_contribuzione.csv": {
+  "modificato": "2017-09-04T08:47:35.965298",
+  "righe": 3072,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9ed5dee4-38ad-4c49-a84b-763fc4114e20/resource/22e5a36e-bf5f-49e4-844e-d5def4155ca7/download/2014_atenei_classi_contribuzione.csv",
+  "titolo": "2014 classi contribuzione studenti"
+ },
+ "2014-contribuzione-e-interventi-atenei/2014_atenei_contribuzione_media.csv": {
+  "modificato": "2020-08-04T11:49:24.741714",
+  "righe": 93,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9ed5dee4-38ad-4c49-a84b-763fc4114e20/resource/04394dad-10d2-40ce-9482-05154b5cf6f5/download/2014_atenei_contribuzione_media.csv",
+  "titolo": "2014 Contribuzione media per corsi di laurea di I e II livello"
+ },
+ "2014-contribuzione-e-interventi-atenei/2014_atenei_esonero_parziale.csv": {
+  "modificato": "2017-09-04T09:53:04.623537",
+  "righe": 288,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9ed5dee4-38ad-4c49-a84b-763fc4114e20/resource/3d758bb0-7a7a-407d-9f68-736a5247d844/download/2014_atenei_esonero_parziale.csv",
+  "titolo": "2014 esonero parziale atenei"
+ },
+ "2014-contribuzione-e-interventi-atenei/2014_atenei_esonero_totale.csv": {
+  "modificato": "2023-02-17T11:00:59.882247",
+  "righe": 480,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "Nome",
+   "COD_ESONERI",
+   "TIPO_ESONERI",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9ed5dee4-38ad-4c49-a84b-763fc4114e20/resource/4fa7ac2f-6a2d-4df3-8d73-c88cb8e251a1/download/2014_atenei_esonero_totale.csv",
+  "titolo": "2014 esonero totale atenei"
+ },
+ "2014-contribuzione-e-interventi-atenei/2014_atenei_gettito_contribuzione.csv": {
+  "modificato": "2017-09-04T08:44:21.205774",
+  "righe": 1056,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONSUNTIVO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9ed5dee4-38ad-4c49-a84b-763fc4114e20/resource/a616cad9-a9e1-41eb-9d97-676d315212ba/download/2014_atenei_gettito_contribuzione.csv",
+  "titolo": "2014 gettito contribuzione atenei"
+ },
+ "2014-contribuzione-e-interventi-atenei/2014_atenei_iscritti.csv": {
+  "modificato": "2017-09-04T08:51:23.956637",
+  "righe": 384,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9ed5dee4-38ad-4c49-a84b-763fc4114e20/resource/dcdf4def-975c-4615-80af-eadb3c1a6b1b/download/2014_atenei_iscritti.csv",
+  "titolo": "2014 iscritti atenei"
+ },
+ "2014-contribuzione-e-interventi-atenei/2014_atenei_numero_interventi.csv": {
+  "modificato": "2017-11-03T11:17:01.128516",
+  "righe": 2464,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9ed5dee4-38ad-4c49-a84b-763fc4114e20/resource/b659b9ef-ace6-4477-8142-61056f1cda77/download/2014_atenei_numero_interventi.csv",
+  "titolo": "2014 numero interventi atenei"
+ },
+ "2014-contribuzione-e-interventi-atenei/2014_atenei_spesa_interventi.csv": {
+  "modificato": "2017-09-04T08:50:55.064659",
+  "righe": 4224,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_TOTALE",
+   "SPESA_DI_CUI_REGIONALE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9ed5dee4-38ad-4c49-a84b-763fc4114e20/resource/0f363ba7-6cf7-4fdc-a635-da25a42f8b2b/download/2014_atenei_spesa_interventi.csv",
+  "titolo": "2014 spesa interventi atenei"
+ },
+ "2014-contribuzione-e-interventi-atenei/2014_atenei_strutture.csv": {
+  "modificato": "2017-09-04T08:51:58.736311",
+  "righe": 384,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9ed5dee4-38ad-4c49-a84b-763fc4114e20/resource/d39f8fec-6649-4a32-9305-ef06ad40dd11/download/2014_atenei_strutture.csv",
+  "titolo": "2014 strutture atenei"
+ },
+ "2016-contribuzione-e-interventi-atenei/2016_atenei_classi_contribuzione.csv": {
+  "modificato": "2018-03-23T09:39:11.891164",
+  "righe": 3072,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b33ffa46-f712-4621-bc41-18884e868a37/resource/10fcd112-73b9-4728-9657-c59e3fbf159b/download/2016_atenei_classi_contribuzione.csv",
+  "titolo": "2016 classi contribuzione studenti"
+ },
+ "2016-contribuzione-e-interventi-atenei/2016_atenei_contribuzione_media.csv": {
+  "modificato": "2018-04-23T07:05:58.740338",
+  "righe": 99,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b33ffa46-f712-4621-bc41-18884e868a37/resource/0ff2992a-88a1-41e9-af2b-b7ddc07b98a2/download/2016_atenei_contribuzione_media.csv",
+  "titolo": "2016 contribuzione media"
+ },
+ "2016-contribuzione-e-interventi-atenei/2016_atenei_esonero_parziale.csv": {
+  "modificato": "2017-07-28T09:18:35.235667",
+  "righe": 288,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b33ffa46-f712-4621-bc41-18884e868a37/resource/8b7d551d-3da1-46f5-8a13-126da4da3021/download/2016_atenei_esonero_parziale.csv",
+  "titolo": "2016 esonero parziale atenei"
+ },
+ "2016-contribuzione-e-interventi-atenei/2016_atenei_esonero_totale.csv": {
+  "modificato": "2018-03-23T09:39:50.217319",
+  "righe": 480,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_TOTALE",
+   "DESCRIZIONE_ESONERO_TOTALE",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b33ffa46-f712-4621-bc41-18884e868a37/resource/23d4ea2b-3a22-4131-9975-47d34bc433ab/download/2016_atenei_esonero_totale.csv",
+  "titolo": "2016 esonero totale atenei"
+ },
+ "2016-contribuzione-e-interventi-atenei/2016_atenei_gettito_contribuzione.csv": {
+  "modificato": "2017-07-28T10:02:50.485557",
+  "righe": 1056,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONSUNTIVO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b33ffa46-f712-4621-bc41-18884e868a37/resource/01a64389-e9e9-4db3-92b4-270e8ef204dc/download/2016_atenei_gettito_contribuzione.csv",
+  "titolo": "2016 gettito contribuzione atenei"
+ },
+ "2016-contribuzione-e-interventi-atenei/2016_atenei_iscritti.csv": {
+  "modificato": "2018-03-23T09:59:15.300991",
+  "righe": 384,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b33ffa46-f712-4621-bc41-18884e868a37/resource/82d02aab-f7c3-4944-bc7c-2bcfcf370214/download/2016_atenei_iscritti.csv",
+  "titolo": "2016 iscritti atenei"
+ },
+ "2016-contribuzione-e-interventi-atenei/2016_atenei_numero_interventi.csv": {
+  "modificato": "2017-11-03T11:19:49.767656",
+  "righe": 2464,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b33ffa46-f712-4621-bc41-18884e868a37/resource/8185e6c8-eceb-4f9f-8275-17dacc848b00/download/2016_atenei_numero_interventi.csv",
+  "titolo": "2016 numero interventi atenei "
+ },
+ "2016-contribuzione-e-interventi-atenei/2016_atenei_spesa_interventi.csv": {
+  "modificato": "2018-03-22T08:29:04.408238",
+  "righe": 4224,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_TOTALE",
+   "SPESA_DI_CUI_REGIONALE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b33ffa46-f712-4621-bc41-18884e868a37/resource/5f104a59-06ad-4770-a1c7-0f7033037d00/download/2016_atenei_spesa_interventi.csv",
+  "titolo": "2016 spesa interventi atenei"
+ },
+ "2016-contribuzione-e-interventi-atenei/2016_atenei_strutture.csv": {
+  "modificato": "2018-06-08T10:51:09.089337",
+  "righe": 384,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b33ffa46-f712-4621-bc41-18884e868a37/resource/891629cd-47df-4b7e-b816-45e1a6044da2/download/2016_atenei_strutture.csv",
+  "titolo": "2016 strutture atenei"
+ },
+ "2017-contribuzione-e-interventi-atenei/2017_atenei_classi_contribuzione.csv": {
+  "modificato": "2018-05-28T14:24:39.548664",
+  "righe": 3104,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b6708473-6c15-451e-9c25-ee5a67322268/resource/5b4d6db3-172c-4734-a133-2b71698fb47d/download/2017_atenei_classi_contribuzione.csv",
+  "titolo": "2017 Classi contribuzione studenti"
+ },
+ "2017-contribuzione-e-interventi-atenei/2017_atenei_contribuzione_media.csv": {
+  "modificato": "2018-05-28T14:28:14.526725",
+  "righe": 100,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b6708473-6c15-451e-9c25-ee5a67322268/resource/5f2cf8c5-9346-4eb2-8e9e-812a2938f6da/download/2017_atenei_contribuzione_media.csv",
+  "titolo": "2017 Contribuzione media"
+ },
+ "2017-contribuzione-e-interventi-atenei/2017_atenei_esonero_parziale.csv": {
+  "modificato": "2018-05-28T14:25:40.646116",
+  "righe": 291,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b6708473-6c15-451e-9c25-ee5a67322268/resource/e18ac84b-3441-4eac-93c1-017aa726964a/download/2017_atenei_esonero_parziale.csv",
+  "titolo": "2017 Esonero parziale atenei"
+ },
+ "2017-contribuzione-e-interventi-atenei/2017_atenei_esonero_totale.csv": {
+  "modificato": "2018-05-28T14:25:07.415055",
+  "righe": 485,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_TOTALE",
+   "DESCRIZIONE_ESONERO_TOTALE",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b6708473-6c15-451e-9c25-ee5a67322268/resource/bc24a7b2-1dbe-4640-a74a-f043c00299d9/download/2017_atenei_esonero_totale.csv",
+  "titolo": "2017 Esonero totale atenei"
+ },
+ "2017-contribuzione-e-interventi-atenei/2017_atenei_gettito_contribuzione.csv": {
+  "modificato": "2019-05-03T07:56:30.097815",
+  "righe": 1067,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONTO_ECONOMICO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b6708473-6c15-451e-9c25-ee5a67322268/resource/a648a72f-94c3-4c85-a8c1-98e59b206b03/download/2017_atenei_gettito_contribuzione.csv",
+  "titolo": "2017 Gettito della contribuzione studentesca"
+ },
+ "2017-contribuzione-e-interventi-atenei/2017_atenei_iscritti.csv": {
+  "modificato": "2020-01-31T07:14:43.509864",
+  "righe": 388,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b6708473-6c15-451e-9c25-ee5a67322268/resource/1abf3cf0-5a2c-40bb-ad11-776a93ec4e1f/download/2017_atenei_iscritti.csv",
+  "titolo": "2017 Iscritti atenei"
+ },
+ "2017-contribuzione-e-interventi-atenei/2017_atenei_numero_interventi.csv": {
+  "modificato": "2019-03-15T15:00:55.115222",
+  "righe": 2490,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b6708473-6c15-451e-9c25-ee5a67322268/resource/a3ade394-0f81-4f19-8704-6618cc719528/download/2017_atenei_numero_interventi.csv",
+  "titolo": "2017 Numero interventi atenei"
+ },
+ "2017-contribuzione-e-interventi-atenei/2017_atenei_spesa_interventi.csv": {
+  "modificato": "2018-05-28T14:26:52.881690",
+  "righe": 291,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_TOTALE",
+   "SPESA_DI_CUI_REGIONALE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b6708473-6c15-451e-9c25-ee5a67322268/resource/35482998-d39c-4af0-a319-e28bdf106aa7/download/2017_atenei_spesa_interventi.csv",
+  "titolo": "2017 Spesa interventi atenei"
+ },
+ "2017-contribuzione-e-interventi-atenei/2017_atenei_strutture.csv": {
+  "modificato": "2018-05-28T14:27:32.552051",
+  "righe": 388,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b6708473-6c15-451e-9c25-ee5a67322268/resource/ee6d9bc5-69e2-4c32-a650-4d0d99ae4bd4/download/2017_atenei_strutture.csv",
+  "titolo": "2017 Strutture atenei"
+ },
+ "2018-contribuzione-e-interventi-atenei/2018_atenei_classi_contribuzione.csv": {
+  "modificato": "2019-06-07T06:49:28.449987",
+  "righe": 3104,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6f7a1f74-bcd1-423a-9a13-cd5cde2ac4ca/resource/85813e65-8d8c-40bd-af3a-62c29539c649/download/2018_atenei_classi_contribuzione.csv",
+  "titolo": "2018 Classi contribuzione studenti"
+ },
+ "2018-contribuzione-e-interventi-atenei/2018_atenei_contribuzione_media.csv": {
+  "modificato": "2020-03-02T07:23:51.416965",
+  "righe": 100,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6f7a1f74-bcd1-423a-9a13-cd5cde2ac4ca/resource/1eb81181-c3c4-4d34-9561-83e31ccf3228/download/2018_atenei_contribuzione_media.csv",
+  "titolo": "2018 Contribuzione media per corsi di laurea di I e II livello"
+ },
+ "2018-contribuzione-e-interventi-atenei/2018_atenei_esonero_parziale.csv": {
+  "modificato": "2019-06-07T06:50:27.452110",
+  "righe": 291,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6f7a1f74-bcd1-423a-9a13-cd5cde2ac4ca/resource/4139eb0f-3a62-4de7-bc98-c87a774ed321/download/2018_atenei_esonero_parziale.csv",
+  "titolo": "2018 Esonero parziale atenei"
+ },
+ "2018-contribuzione-e-interventi-atenei/2018_atenei_esonero_totale_20210514.csv": {
+  "modificato": "2021-05-14T12:00:56.342893",
+  "righe": 856,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_TOTALE",
+   "DESCRIZIONE_ESONERO_TOTALE",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6f7a1f74-bcd1-423a-9a13-cd5cde2ac4ca/resource/e82b9908-2a5e-4304-aa9d-cb0deb6a07bd/download/2018_atenei_esonero_totale_20210514.csv",
+  "titolo": "2018 Esonero totale atenei"
+ },
+ "2018-contribuzione-e-interventi-atenei/2018_atenei_gettito_contribuzione_rett.csv": {
+  "modificato": "2020-05-11T09:22:04.939047",
+  "righe": 1067,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONTO_ECONOMICO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6f7a1f74-bcd1-423a-9a13-cd5cde2ac4ca/resource/522ed90b-bc9b-4bc3-94c5-bf5c2d6b0c16/download/2018_atenei_gettito_contribuzione_rett.csv",
+  "titolo": "2018 Gettito della contribuzione studentesca"
+ },
+ "2018-contribuzione-e-interventi-atenei/2018_atenei_iscritti.csv": {
+  "modificato": "2020-01-30T09:21:01.697981",
+  "righe": 388,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6f7a1f74-bcd1-423a-9a13-cd5cde2ac4ca/resource/c0b5b5d3-5e20-40a3-8adc-eac78e580f04/download/2018_atenei_iscritti.csv",
+  "titolo": "2018 Iscritti atenei"
+ },
+ "2018-contribuzione-e-interventi-atenei/2018_atenei_numero_interventi.csv": {
+  "modificato": "2019-06-07T06:50:56.292826",
+  "righe": 2504,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6f7a1f74-bcd1-423a-9a13-cd5cde2ac4ca/resource/dea84a7d-1b9e-402c-82af-09ddd855760a/download/2018_atenei_numero_interventi.csv",
+  "titolo": "2018 Numero interventi atenei"
+ },
+ "2018-contribuzione-e-interventi-atenei/2018_atenei_spesa_interventi.csv": {
+  "modificato": "2019-06-07T06:51:23.134220",
+  "righe": 291,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_TOTALE",
+   "SPESA_DI_CUI_REGIONALE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6f7a1f74-bcd1-423a-9a13-cd5cde2ac4ca/resource/8726bd0d-cd7b-4ad7-a922-8f2ec20a3290/download/2018_atenei_spesa_interventi.csv",
+  "titolo": "2018 Spesa interventi atenei"
+ },
+ "2018-contribuzione-e-interventi-atenei/2018_atenei_strutture.csv": {
+  "modificato": "2019-06-07T06:51:49.924559",
+  "righe": 679,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6f7a1f74-bcd1-423a-9a13-cd5cde2ac4ca/resource/a64c8e15-597c-4aff-949d-84a745d33424/download/2018_atenei_strutture.csv",
+  "titolo": "2018 Strutture atenei"
+ },
+ "2019-contribuzione-e-interventi-atenei/2019_atenei_classi_contribuzione.csv": {
+  "modificato": "2020-05-27T12:13:58.755540",
+  "righe": 3136,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7e1598d6-8f21-4400-9b8b-1dc410f85a8e/resource/0948868b-0956-4b6f-97ab-ef1fe1ce02e7/download/2019_atenei_classi_contribuzione.csv",
+  "titolo": "2019 Classi contribuzione studenti"
+ },
+ "2019-contribuzione-e-interventi-atenei/2019_atenei_contribuzione_media.csv": {
+  "modificato": "2020-05-27T12:17:23.185340",
+  "righe": 95,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7e1598d6-8f21-4400-9b8b-1dc410f85a8e/resource/51f1d268-cea5-4425-8eee-c1378806caca/download/2019_atenei_contribuzione_media.csv",
+  "titolo": "2019 Contribuzione media per corsi di laurea di I e II livello"
+ },
+ "2019-contribuzione-e-interventi-atenei/2019_atenei_esonero_parziale_20210607.csv": {
+  "modificato": "2021-06-07T11:50:06.919764",
+  "righe": 294,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7e1598d6-8f21-4400-9b8b-1dc410f85a8e/resource/1f656286-9edf-4f96-a20e-4d2e7eb5184c/download/2019_atenei_esonero_parziale_20210607.csv",
+  "titolo": "2019 Esonero parziale atenei"
+ },
+ "2019-contribuzione-e-interventi-atenei/2019_atenei_esonero_totale_20210607.csv": {
+  "modificato": "2021-06-07T11:48:00.820210",
+  "righe": 860,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_TOTALE",
+   "DESCRIZIONE_ESONERO_TOTALE",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7e1598d6-8f21-4400-9b8b-1dc410f85a8e/resource/635d26e2-d251-4ccc-8e1a-c97cbf5c17bc/download/2019_atenei_esonero_totale_20210607.csv",
+  "titolo": "2019 Esonero totale atenei"
+ },
+ "2019-contribuzione-e-interventi-atenei/2019_atenei_gettito_contribuzione_20210426.csv": {
+  "modificato": "2021-04-26T12:02:07.709137",
+  "righe": 1078,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONTO_ECONOMICO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7e1598d6-8f21-4400-9b8b-1dc410f85a8e/resource/65e407e2-eaef-4d31-839b-882b2416ec33/download/2019_atenei_gettito_contribuzione_20210426.csv",
+  "titolo": "2019 Gettito della contribuzione studentesca"
+ },
+ "2019-contribuzione-e-interventi-atenei/2019_atenei_iscritti.csv": {
+  "modificato": "2020-05-27T12:19:33.789798",
+  "righe": 392,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7e1598d6-8f21-4400-9b8b-1dc410f85a8e/resource/94302dab-b5e8-4981-98e4-88ddca2eb9b9/download/2019_atenei_iscritti.csv",
+  "titolo": "2019 Iscritti atenei"
+ },
+ "2019-contribuzione-e-interventi-atenei/2019_atenei_numero_interventi.csv": {
+  "modificato": "2020-05-27T12:15:35.169229",
+  "righe": 2530,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7e1598d6-8f21-4400-9b8b-1dc410f85a8e/resource/cd857078-acd9-44ad-879d-29ecd8810e7b/download/2019_atenei_numero_interventi.csv",
+  "titolo": "2019 Numero interventi atenei"
+ },
+ "2019-contribuzione-e-interventi-atenei/2019_atenei_spesa_interventi.csv": {
+  "modificato": "2020-05-27T12:16:25.074729",
+  "righe": 294,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_TOTALE",
+   "SPESA_DI_CUI_REGIONALE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7e1598d6-8f21-4400-9b8b-1dc410f85a8e/resource/a0a126b1-d0ce-4e5a-9432-a133505806ce/download/2019_atenei_spesa_interventi.csv",
+  "titolo": "2019 Spesa interventi atenei"
+ },
+ "2019-contribuzione-e-interventi-atenei/2019_atenei_strutture.csv": {
+  "modificato": "2020-05-27T12:16:50.705935",
+  "righe": 686,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7e1598d6-8f21-4400-9b8b-1dc410f85a8e/resource/d6d2bc77-0c1a-4015-ad22-e4645edcac57/download/2019_atenei_strutture.csv",
+  "titolo": "2019 Strutture atenei"
+ },
+ "2020-contribuzione-e-interventi-atenei/2020_atenei_classi_contribuzione.csv": {
+  "modificato": "2021-06-04T12:16:27.431787",
+  "righe": 3136,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/4ec564fc-10ba-4cf4-b29b-6ef8432590aa/resource/04ce4c3d-581a-4313-9837-2f1f60f6aeb0/download/2020_atenei_classi_contribuzione.csv",
+  "titolo": "2020 Classi contribuzione studenti"
+ },
+ "2020-contribuzione-e-interventi-atenei/2020_atenei_contribuzione_media.csv": {
+  "modificato": "2021-06-04T12:25:00.640052",
+  "righe": 95,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/4ec564fc-10ba-4cf4-b29b-6ef8432590aa/resource/a3653e75-8fcc-4fe2-8705-17a4f2344583/download/2020_atenei_contribuzione_media.csv",
+  "titolo": "2020 Contribuzione media per corsi di laurea di I e II livello"
+ },
+ "2020-contribuzione-e-interventi-atenei/2020_atenei_esonero_parziale.csv": {
+  "modificato": "2021-06-04T12:18:01.153491",
+  "righe": 294,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/4ec564fc-10ba-4cf4-b29b-6ef8432590aa/resource/03783c3a-95a5-45d1-b99d-1e256021e5dd/download/2020_atenei_esonero_parziale.csv",
+  "titolo": "2020 Esonero parziale atenei"
+ },
+ "2020-contribuzione-e-interventi-atenei/2020_atenei_esonero_totale_rett20210621.csv": {
+  "modificato": "2021-06-21T15:21:37.609741",
+  "righe": 860,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_TOTALE",
+   "DESCRIZIONE_ESONERO_TOTALE",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/4ec564fc-10ba-4cf4-b29b-6ef8432590aa/resource/a3eb24c6-c13b-4646-9201-98db13111a24/download/2020_atenei_esonero_totale_rett20210621.csv",
+  "titolo": "2020 Esonero totale atenei"
+ },
+ "2020-contribuzione-e-interventi-atenei/2020_atenei_gettito_contribuzione.csv": {
+  "modificato": "2021-06-04T12:15:33.941923",
+  "righe": 1078,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONTO_ECONOMICO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/4ec564fc-10ba-4cf4-b29b-6ef8432590aa/resource/27c0ce95-6151-4ab4-9320-5f8ffb7e0e94/download/2020_atenei_gettito_contribuzione.csv",
+  "titolo": "2020 Gettito della contribuzione studentesca"
+ },
+ "2020-contribuzione-e-interventi-atenei/2020_atenei_iscritti.csv": {
+  "modificato": "2021-06-04T12:22:51.674933",
+  "righe": 392,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/4ec564fc-10ba-4cf4-b29b-6ef8432590aa/resource/d073f47f-55af-4bf4-90fb-47a33c2ed696/download/2020_atenei_iscritti.csv",
+  "titolo": "2020 Iscritti atenei"
+ },
+ "2020-contribuzione-e-interventi-atenei/2020_atenei_numero_interventi.csv": {
+  "modificato": "2021-06-04T12:18:46.711887",
+  "righe": 2530,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/4ec564fc-10ba-4cf4-b29b-6ef8432590aa/resource/252d2c22-beda-40de-be1a-cc316d3dbd38/download/2020_atenei_numero_interventi.csv",
+  "titolo": "2020 Numero interventi atenei"
+ },
+ "2020-contribuzione-e-interventi-atenei/2020_atenei_spesa_interventi.csv": {
+  "modificato": "2021-06-04T12:19:29.599550",
+  "righe": 294,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_TOTALE",
+   "SPESA_DI_CUI_REGIONALE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/4ec564fc-10ba-4cf4-b29b-6ef8432590aa/resource/138ac74b-899e-4c2b-bc92-79321d1fda02/download/2020_atenei_spesa_interventi.csv",
+  "titolo": "2020 Spesa interventi atenei"
+ },
+ "2020-contribuzione-e-interventi-atenei/2020_atenei_strutture_rett_20240408.csv": {
+  "modificato": "2024-04-08T08:29:52.374017",
+  "righe": 686,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/4ec564fc-10ba-4cf4-b29b-6ef8432590aa/resource/a44466ee-4d4e-4923-bf55-fddc94c15256/download/2020_atenei_strutture_rett_20240408.csv",
+  "titolo": "2020 Strutture atenei"
+ },
+ "2021-contribuzione-e-interventi-atenei/2021_atenei_classi_contribuzione.csv": {
+  "modificato": "2022-05-04T11:03:59.302113",
+  "righe": 3136,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/255b2ab8-2711-4656-b409-30ae74b238bd/resource/71943c4e-cb0f-49d2-b41d-8f093bbe4e42/download/2021_atenei_classi_contribuzione.csv",
+  "titolo": "2021 Classi contribuzione studenti"
+ },
+ "2021-contribuzione-e-interventi-atenei/2021_atenei_contribuzione_media.csv": {
+  "modificato": "2022-05-04T11:17:38.316809",
+  "righe": 95,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/255b2ab8-2711-4656-b409-30ae74b238bd/resource/a55c71eb-6fba-4149-95ca-4e378a470356/download/2021_atenei_contribuzione_media.csv",
+  "titolo": "2021 Contribuzione media per corsi di laurea di I e II livello"
+ },
+ "2021-contribuzione-e-interventi-atenei/2021_atenei_esonero_parziale.csv": {
+  "modificato": "2022-05-04T11:05:38.819972",
+  "righe": 361,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/255b2ab8-2711-4656-b409-30ae74b238bd/resource/cf926140-cf8b-4e6c-86dd-6258ea2a3606/download/2021_atenei_esonero_parziale.csv",
+  "titolo": "2021 Esonero parziale atenei"
+ },
+ "2021-contribuzione-e-interventi-atenei/2021_atenei_esonero_totale.csv": {
+  "modificato": "2022-05-04T11:04:44.653770",
+  "righe": 1052,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_TOTALE",
+   "DESCRIZIONE_ESONERO_TOTALE",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/255b2ab8-2711-4656-b409-30ae74b238bd/resource/4df74371-53e2-438e-9b24-dfb4362a2adf/download/2021_atenei_esonero_totale.csv",
+  "titolo": "2021 Esonero totale atenei"
+ },
+ "2021-contribuzione-e-interventi-atenei/2021_atenei_gettito_contribuzione.csv": {
+  "modificato": "2022-05-04T11:03:10.101522",
+  "righe": 1078,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONTO_ECONOMICO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/255b2ab8-2711-4656-b409-30ae74b238bd/resource/837e6b32-ff68-4649-a029-50f10f7087a8/download/2021_atenei_gettito_contribuzione.csv",
+  "titolo": "2021 Gettito della contribuzione studentesca"
+ },
+ "2021-contribuzione-e-interventi-atenei/2021_atenei_iscritti.csv": {
+  "modificato": "2022-05-04T11:09:08.687026",
+  "righe": 392,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/255b2ab8-2711-4656-b409-30ae74b238bd/resource/f4deb986-5b5b-43b2-aa89-ff5d7b2cee3b/download/2021_atenei_iscritti.csv",
+  "titolo": "2021 Iscritti atenei"
+ },
+ "2021-contribuzione-e-interventi-atenei/2021_atenei_numero_interventi.csv": {
+  "modificato": "2022-05-04T11:06:42.130081",
+  "righe": 2530,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/255b2ab8-2711-4656-b409-30ae74b238bd/resource/426eb254-de5b-4b11-aeef-97127e746783/download/2021_atenei_numero_interventi.csv",
+  "titolo": "2021 Numero interventi atenei"
+ },
+ "2021-contribuzione-e-interventi-atenei/2021_atenei_strutture_rett_20240408.csv": {
+  "modificato": "2024-04-08T08:28:47.750804",
+  "righe": 686,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/255b2ab8-2711-4656-b409-30ae74b238bd/resource/c671a208-4103-4d7f-9c4a-fc7db3992e42/download/2021_atenei_strutture_rett_20240408.csv",
+  "titolo": "2021 Strutture atenei"
+ },
+ "2022-contribuzione-e-interventi-atenei/2022_atenei_classi_contribuzione.csv": {
+  "modificato": "2023-05-11T08:54:55.588590",
+  "righe": 3136,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/5881d11f-3a2f-4d0d-be96-701ffab1302a/resource/6a4abce0-8dcd-493b-8afc-561e917d096a/download/2022_atenei_classi_contribuzione.csv",
+  "titolo": "2022 Classi contribuzione studenti"
+ },
+ "2022-contribuzione-e-interventi-atenei/2022_atenei_contribuzione_media.csv": {
+  "modificato": "2023-06-07T13:29:35.889877",
+  "righe": 392,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/5881d11f-3a2f-4d0d-be96-701ffab1302a/resource/e0c41a94-f7ed-4ca1-a5f9-7361eae3cec3/download/2022_atenei_contribuzione_media.csv",
+  "titolo": "2022 Contribuzione media per corsi di laurea di I e II livello"
+ },
+ "2022-contribuzione-e-interventi-atenei/2022_atenei_esonero_parziale.csv": {
+  "modificato": "2023-05-11T08:56:17.740418",
+  "righe": 361,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/5881d11f-3a2f-4d0d-be96-701ffab1302a/resource/2dbcc464-d4ee-46f5-aae0-7179f8f44076/download/2022_atenei_esonero_parziale.csv",
+  "titolo": "2022 Esonero parziale atenei"
+ },
+ "2022-contribuzione-e-interventi-atenei/2022_atenei_esonero_totale_rett20230531.csv": {
+  "modificato": "2023-05-31T14:31:44.969372",
+  "righe": 1052,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_TOTALE",
+   "DESCRIZIONE_ESONERO_TOTALE",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/5881d11f-3a2f-4d0d-be96-701ffab1302a/resource/1f69110f-f68b-4241-82e5-818439caacb6/download/2022_atenei_esonero_totale_rett20230531.csv",
+  "titolo": "2022 Esonero totale atenei"
+ },
+ "2022-contribuzione-e-interventi-atenei/2022_atenei_gettito_contribuzione.csv": {
+  "modificato": "2023-05-11T08:53:42.551769",
+  "righe": 1078,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONTO_ECONOMICO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/5881d11f-3a2f-4d0d-be96-701ffab1302a/resource/01bcb160-063d-4b78-8742-4cd398781d3e/download/2022_atenei_gettito_contribuzione.csv",
+  "titolo": "2022 Gettito della contribuzione studentesca"
+ },
+ "2022-contribuzione-e-interventi-atenei/2022_atenei_iscritti.csv": {
+  "modificato": "2023-05-11T08:58:36.694671",
+  "righe": 392,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/5881d11f-3a2f-4d0d-be96-701ffab1302a/resource/7d9abc11-556f-4cff-a20e-2de71fce2a99/download/2022_atenei_iscritti.csv",
+  "titolo": "2022 Iscritti atenei"
+ },
+ "2022-contribuzione-e-interventi-atenei/2022_atenei_numero_interventi.csv": {
+  "modificato": "2023-05-11T08:56:54.987017",
+  "righe": 2530,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/5881d11f-3a2f-4d0d-be96-701ffab1302a/resource/34764cae-ef50-4ac8-995c-83af7264d615/download/2022_atenei_numero_interventi.csv",
+  "titolo": "2022 Numero interventi atenei"
+ },
+ "2022-contribuzione-e-interventi-atenei/2022_atenei_strutture_rett20240403.csv": {
+  "modificato": "2024-04-03T08:16:40.081836",
+  "righe": 686,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/5881d11f-3a2f-4d0d-be96-701ffab1302a/resource/9c7cb71c-54c8-4f26-870e-c89574807d1e/download/2022_atenei_strutture_rett20240403.csv",
+  "titolo": "2022 Strutture atenei"
+ },
+ "2023-contribuzione-e-interventi-atenei/2023_atenei_classi_contribuzione.csv": {
+  "modificato": "2024-05-23T12:39:44.217797",
+  "righe": 3136,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b7f7d294-73b7-40d0-bb09-4baa5c7b145a/resource/c993d277-9227-45bf-beaa-d300812e437e/download/2023_atenei_classi_contribuzione.csv",
+  "titolo": "2023 Classi contribuzione studenti"
+ },
+ "2023-contribuzione-e-interventi-atenei/2023_atenei_contribuzione_media.csv": {
+  "modificato": "2024-05-24T13:40:18.118550",
+  "righe": 95,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b7f7d294-73b7-40d0-bb09-4baa5c7b145a/resource/03a53374-ab47-4c2f-8b5a-d0ece18155a5/download/2023_atenei_contribuzione_media.csv",
+  "titolo": "2023 Contribuzione media per corsi di laurea di I e II livello"
+ },
+ "2023-contribuzione-e-interventi-atenei/2023_atenei_esonero_parziale.csv": {
+  "modificato": "2024-05-23T12:40:38.581140",
+  "righe": 361,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b7f7d294-73b7-40d0-bb09-4baa5c7b145a/resource/7e8d122c-ecc6-46a0-bdb0-90f7de2a60dd/download/2023_atenei_esonero_parziale.csv",
+  "titolo": "2023 Esonero parziale atenei"
+ },
+ "2023-contribuzione-e-interventi-atenei/2023_atenei_esonero_totale_rett20241010.csv": {
+  "modificato": "2024-10-10T13:30:30.974362",
+  "righe": 1052,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_TOTALE",
+   "DESCRIZIONE_ESONERO_TOTALE",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b7f7d294-73b7-40d0-bb09-4baa5c7b145a/resource/9b38b085-b6c4-4db7-bb7d-e0ea9ce4a25e/download/2023_atenei_esonero_totale_rett20241010.csv",
+  "titolo": "2023 Esonero totale atenei"
+ },
+ "2023-contribuzione-e-interventi-atenei/2023_atenei_gettito_contribuzione.csv": {
+  "modificato": "2024-05-23T12:39:17.465028",
+  "righe": 1078,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONTO_ECONOMICO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b7f7d294-73b7-40d0-bb09-4baa5c7b145a/resource/852d82df-509e-470d-9783-92de58db9cdb/download/2023_atenei_gettito_contribuzione.csv",
+  "titolo": "2023 Gettito della contribuzione studentesca"
+ },
+ "2023-contribuzione-e-interventi-atenei/2023_atenei_iscritti.csv": {
+  "modificato": "2024-05-23T12:43:02.514920",
+  "righe": 392,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b7f7d294-73b7-40d0-bb09-4baa5c7b145a/resource/4989e18a-abe7-4079-8747-c700148d355a/download/2023_atenei_iscritti.csv",
+  "titolo": "2023 Iscritti atenei"
+ },
+ "2023-contribuzione-e-interventi-atenei/2023_atenei_numero_interventi_rett20250516.csv": {
+  "modificato": "2025-05-16T10:23:49.913995",
+  "righe": 2530,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b7f7d294-73b7-40d0-bb09-4baa5c7b145a/resource/8d1f1a22-4872-496a-858d-684e55f66236/download/2023_atenei_numero_interventi_rett20250516.csv",
+  "titolo": "2023 Numero interventi atenei"
+ },
+ "2023-contribuzione-e-interventi-atenei/2023_atenei_strutture_rett20250411.csv": {
+  "modificato": "2025-04-11T08:01:04.583343",
+  "righe": 1089,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b7f7d294-73b7-40d0-bb09-4baa5c7b145a/resource/3397c20e-2869-48cf-a07d-0070331db9bf/download/2023_atenei_strutture_rett20250411.csv",
+  "titolo": "2023 Strutture atenei"
+ },
+ "2024-contribuzione-e-interventi-atenei/2024_atenei_classi_contribuzione.csv": {
+  "modificato": "2025-05-12T13:29:39.409733",
+  "righe": 3200,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b47de019-4086-4b19-bb6b-4d8bc622b195/resource/36781767-7f8f-4f5c-8792-de43a29b8e41/download/2024_atenei_classi_contribuzione.csv",
+  "titolo": "2024 Classi contribuzione studenti"
+ },
+ "2024-contribuzione-e-interventi-atenei/2024_atenei_contribuzione_media.csv": {
+  "modificato": "2025-05-13T13:53:19.741582",
+  "righe": 95,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b47de019-4086-4b19-bb6b-4d8bc622b195/resource/f6cfefca-4816-43bb-8516-aed2ae8283db/download/2024_atenei_contribuzione_media.csv",
+  "titolo": "2024 Contribuzione media per corsi di laurea di I e II livello "
+ },
+ "2024-contribuzione-e-interventi-atenei/2024_atenei_esonero_parziale.csv": {
+  "modificato": "2025-05-12T13:34:26.120979",
+  "righe": 369,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b47de019-4086-4b19-bb6b-4d8bc622b195/resource/26c70965-113b-4154-b423-41a5df887273/download/2024_atenei_esonero_parziale.csv",
+  "titolo": "2024 Esonero parziale atenei"
+ },
+ "2024-contribuzione-e-interventi-atenei/2024_atenei_esonero_totale.csv": {
+  "modificato": "2025-05-12T13:33:30.920258",
+  "righe": 1066,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_TOTALE",
+   "DESCRIZIONE_ESONERO_TOTALE",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b47de019-4086-4b19-bb6b-4d8bc622b195/resource/50452778-9c18-4e6d-a680-90374c56df7e/download/2024_atenei_esonero_totale.csv",
+  "titolo": "2024 Esonero totale atenei"
+ },
+ "2024-contribuzione-e-interventi-atenei/2024_atenei_gettito_contribuzione.csv": {
+  "modificato": "2025-05-12T13:30:55.133487",
+  "righe": 1100,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONTO_ECONOMICO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b47de019-4086-4b19-bb6b-4d8bc622b195/resource/f3619f14-2e4a-4595-bc69-508b51ce79f8/download/2024_atenei_gettito_contribuzione.csv",
+  "titolo": "2024 Gettito della contribuzione studentesca"
+ },
+ "2024-contribuzione-e-interventi-atenei/2024_atenei_iscritti.csv": {
+  "modificato": "2025-05-12T13:35:29.713230",
+  "righe": 400,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b47de019-4086-4b19-bb6b-4d8bc622b195/resource/4725c990-bd24-40e5-82b9-5273aad3cbc6/download/2024_atenei_iscritti.csv",
+  "titolo": "2024 Iscritti atenei"
+ },
+ "2024-contribuzione-e-interventi-atenei/2024_atenei_numero_interventi.csv": {
+  "modificato": "2025-05-22T10:11:25.263668",
+  "righe": 2582,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b47de019-4086-4b19-bb6b-4d8bc622b195/resource/1222ee23-5947-4a76-b0a3-0d14523055de/download/2024_atenei_numero_interventi.csv",
+  "titolo": "2024 Numero interventi atenei"
+ },
+ "2024-contribuzione-e-interventi-atenei/2024_atenei_strutture_rett20260323.csv": {
+  "modificato": "2026-03-23T14:48:43.149174",
+  "righe": 1100,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b47de019-4086-4b19-bb6b-4d8bc622b195/resource/b8a66d75-b2dd-43d0-88fd-c03f7a9f8dcf/download/2024_atenei_strutture_rett20260323.csv",
+  "titolo": "2024 Strutture atenei"
+ },
+ "2025-contribuzione-e-interventi-atenei/2025_atenei_classi_contribuzione.csv": {
+  "modificato": "2026-05-13T14:44:38.713911",
+  "righe": 3200,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/efb04926-7ff7-43ed-900c-11738f4f7231/resource/2980fd8b-586b-42fe-a087-29ccd6054712/download/2025_atenei_classi_contribuzione.csv",
+  "titolo": "2025 Classi contribuzione studenti"
+ },
+ "2025-contribuzione-e-interventi-atenei/2025_atenei_contribuzione_media.csv": {
+  "modificato": "2026-05-25T10:21:03.160693",
+  "righe": 95,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/efb04926-7ff7-43ed-900c-11738f4f7231/resource/12f6dcbe-54a6-4738-9d0c-3fc0d749dee6/download/2025_atenei_contribuzione_media.csv",
+  "titolo": "2025 Contribuzione media per corsi di laurea"
+ },
+ "2025-contribuzione-e-interventi-atenei/2025_atenei_esonero_parziale.csv": {
+  "modificato": "2026-05-13T14:46:22.285278",
+  "righe": 369,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/efb04926-7ff7-43ed-900c-11738f4f7231/resource/b3366323-e215-46d0-b380-f8ef3480dcad/download/2025_atenei_esonero_parziale.csv",
+  "titolo": "2025 Esonero parziale atenei"
+ },
+ "2025-contribuzione-e-interventi-atenei/2025_atenei_esonero_totale.csv": {
+  "modificato": "2026-05-20T09:31:06.436272",
+  "righe": 1066,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_TOTALE",
+   "DESCRIZIONE_ESONERO_TOTALE",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/efb04926-7ff7-43ed-900c-11738f4f7231/resource/1117797f-879b-4770-851d-b8d0aaf9e4ed/download/2025_atenei_esonero_totale.csv",
+  "titolo": "2025 Esonero totale atenei"
+ },
+ "2025-contribuzione-e-interventi-atenei/2025_atenei_gettito_contribuzione.csv": {
+  "modificato": "2026-05-13T14:45:12.322883",
+  "righe": 1100,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONTO_ECONOMICO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/efb04926-7ff7-43ed-900c-11738f4f7231/resource/fe530d9d-5774-43bc-84cf-cda1d94dc54b/download/2025_atenei_gettito_contribuzione.csv",
+  "titolo": "2025 Gettito della contribuzione studentesca"
+ },
+ "2025-contribuzione-e-interventi-atenei/2025_atenei_iscritti.csv": {
+  "modificato": "2026-05-20T09:31:40.986970",
+  "righe": 400,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/efb04926-7ff7-43ed-900c-11738f4f7231/resource/1b43bd86-e8d0-4937-a31f-7849e9dba61d/download/2025_atenei_iscritti.csv",
+  "titolo": "2025 Iscritti atenei"
+ },
+ "2025-contribuzione-e-interventi-atenei/2025_atenei_numero_interventi.csv": {
+  "modificato": "2026-05-13T14:49:03.101468",
+  "righe": 2982,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/efb04926-7ff7-43ed-900c-11738f4f7231/resource/acd6df19-6d00-4766-aef2-6a7d4ce4e854/download/2025_atenei_numero_interventi.csv",
+  "titolo": "2025 Numero interventi atenei"
+ },
+ "2025-contribuzione-e-interventi-atenei/2025_atenei_strutture.csv": {
+  "modificato": "2026-05-13T14:48:08.997922",
+  "righe": 1100,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/efb04926-7ff7-43ed-900c-11738f4f7231/resource/030c57ae-47bb-4bf5-bf3f-ea5ce24bc15e/download/2025_atenei_strutture.csv",
+  "titolo": "2025 Strutture atenei"
+ },
+ "contribuzione-atenei-2015/2015_atenei_classi_contribuzione.csv": {
+  "modificato": "2017-02-20T12:37:33.829204",
+  "righe": 3072,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_CLASSE",
+   "DESCRIZIONE_CLASSE",
+   "CONTRIBUZIONE_LAUREA",
+   "CONTRIBUZIONE_DOTTORATO",
+   "CONTRIBUZIONE_SPECIALIZZAZIONE",
+   "CONTRIBUZIONE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/580757d3-ec68-4ec0-9832-09a25143de88/resource/33d34118-248e-4fc8-8450-7012ce149eb7/download/2015_atenei_classi_contribuzione.csv",
+  "titolo": "2015 classi contribuzione studenti"
+ },
+ "contribuzione-atenei-2015/2015_atenei_contribuzione_media.csv": {
+  "modificato": "2018-04-24T10:42:13.515018",
+  "righe": 99,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "TASSA_MEDIA_PAGANTI_LAUREA",
+   "TASSA_MEDIA_TOTALE_ISCRITTI_LAUREA"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/580757d3-ec68-4ec0-9832-09a25143de88/resource/e51e0ef2-43f2-43d2-aaf8-7bd91ee45849/download/2015_atenei_contribuzione_media.csv",
+  "titolo": "2015 contribuzione media"
+ },
+ "contribuzione-atenei-2015/2015_atenei_esonero_parziale.csv": {
+  "modificato": "2017-02-20T12:27:35.282109",
+  "righe": 288,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_PARZIALE",
+   "DESCRIZIONE_ESONERO_PARZIALE",
+   "ESONERO_PARZIALE_LAUREA",
+   "ESONERO_PARZIALE_DOTTORATO",
+   "ESONERO_PARZIALE_SPECIALIZZAZIONE",
+   "ESONERO_PARZIALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/580757d3-ec68-4ec0-9832-09a25143de88/resource/ba17286d-7867-4b97-97f1-10670f75b592/download/2015_atenei_esonero_parziale.csv",
+  "titolo": "2015 esonero parziale atenei"
+ },
+ "contribuzione-atenei-2015/2015_atenei_esonero_totale.csv": {
+  "modificato": "2017-02-20T12:17:21.439247",
+  "righe": 480,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ESONERO_TOTALE",
+   "DESCRIZIONE_ESONERO_TOTALE",
+   "ESONERO_TOTALE_LAUREA",
+   "ESONERO_TOTALE_DOTTORATO",
+   "ESONERO_TOTALE_SPECIALIZZAZIONE",
+   "ESONERO_TOTALE_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/580757d3-ec68-4ec0-9832-09a25143de88/resource/aafb47ab-2e16-4111-a3e4-54b93efec147/download/2015_atenei_esonero_totale.csv",
+  "titolo": "2015 esonero totale atenei"
+ },
+ "contribuzione-atenei-2015/2015_atenei_gettito_contribuzione.csv": {
+  "modificato": "2017-02-20T12:22:48.336766",
+  "righe": 1056,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_GETTITO",
+   "DESCRIZIONE_GETTITO",
+   "CONSUNTIVO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/580757d3-ec68-4ec0-9832-09a25143de88/resource/87b87b70-b1ea-4482-ab98-acd68e193b79/download/2015_atenei_gettito_contribuzione.csv",
+  "titolo": "2015 gettito contribuzione atenei"
+ },
+ "contribuzione-atenei-2015/2015_atenei_iscritti.csv": {
+  "modificato": "2017-02-20T12:23:58.388392",
+  "righe": 384,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_ISCRIZIONE",
+   "DESCRIZIONE_ISCRIZIONE",
+   "ISCRITTI_LAUREA",
+   "ISCRITTI_DOTTORATO",
+   "ISCRITTI_SPECIALIZZAZIONE",
+   "ISCRITTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/580757d3-ec68-4ec0-9832-09a25143de88/resource/1c3f0d5f-26b0-4ae3-94e7-3221dbe068e8/download/2015_atenei_iscritti.csv",
+  "titolo": "2015 iscritti atenei"
+ },
+ "contribuzione-atenei-2015/2015_atenei_numero_interventi.csv": {
+  "modificato": "2017-11-03T11:18:45.451203",
+  "righe": 2464,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE",
+   "INTERVENTI_MASTER"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/580757d3-ec68-4ec0-9832-09a25143de88/resource/457d5cc1-94b4-4665-8a91-797e1c08ecc8/download/2015_atenei_numero_interventi.csv",
+  "titolo": "2015 numero interventi atenei"
+ },
+ "contribuzione-atenei-2015/2015_atenei_spesa_interventi.csv": {
+  "modificato": "2017-02-20T12:29:08.462984",
+  "righe": 4224,
+  "colonne": [
+   "ANNO_SOLARE",
+   "COD_ATENEO",
+   "NOME_ATENEO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_TOTALE",
+   "SPESA_DI_CUI_REGIONALE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/580757d3-ec68-4ec0-9832-09a25143de88/resource/846193a8-3ae2-431a-a297-3da926979630/download/2015_atenei_spesa_interventi.csv",
+  "titolo": "2015 spesa interventi atenei"
+ },
+ "contribuzione-atenei-2015/2015_atenei_strutture.csv": {
+  "modificato": "2017-09-07T09:46:15.476337",
+  "righe": 384,
+  "colonne": [
+   "DATA",
+   "COD_Ateneo",
+   "NOME_ATENEO",
+   "CODICE_STRUTTURA",
+   "DESCRIZIONE_STRUTTURA",
+   "NUMERO_STRUTTURE",
+   "POSTI_DISPONIBILI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/580757d3-ec68-4ec0-9832-09a25143de88/resource/618fe252-debf-40eb-b4de-f468e9b0d018/download/2015_atenei_strutture.csv",
+  "titolo": "2015 strutture atenei"
+ },
+ "immatricolati/01_immatricolatixanno.csv": {
+  "modificato": "2026-05-12T09:37:39.904608",
+  "righe": 28,
+  "colonne": [
+   "AnnoA",
+   "Immatricolati_M",
+   "Immatricolati_F",
+   "Immatricolati",
+   "fonte dati",
+   "note",
+   ""
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/c39e6e60-d92e-46f2-bfaa-f865d3fb1771/download/01_immatricolatixanno.csv",
+  "titolo": "Immatricolati per a.a. 1998/99-2025/26"
+ },
+ "immatricolati/02_immatricolatixateneo.csv": {
+  "modificato": "2026-05-12T10:40:47.872412",
+  "righe": 4811,
+  "colonne": [
+   "AnnoA",
+   "AteneoNOME",
+   "AteneoCOD",
+   "SESSO",
+   "Immatricolati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/14938cd2-7683-4fff-b5e0-0741402a0dd2/download/02_immatricolatixateneo.csv",
+  "titolo": "Immatricolati per ateneo. 1998/99-2025/26"
+ },
+ "immatricolati/03_immatricolatixgruppo.csv": {
+  "modificato": "2026-05-12T10:52:43.653725",
+  "righe": 840,
+  "colonne": [
+   "AnnoA",
+   "Area_Disc",
+   "GruppoCOD",
+   "Nome Gruppo Disciplinare",
+   "SESSO",
+   "Immatricolati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/81536e13-c15d-4be4-8a12-c74367233bc0/download/03_immatricolatixgruppo.csv",
+  "titolo": "Immatricolati per gruppo. 1999/98-2025/26"
+ },
+ "immatricolati/04_immatricolatixannonascita.csv": {
+  "modificato": "2026-05-12T10:53:14.004922",
+  "righe": 1470,
+  "colonne": [
+   "AnnoA",
+   "AnnoNascita",
+   "SESSO",
+   "Immatricolati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/4db426bf-895f-4ba5-be5b-5dc9fa3f4fa4/download/04_immatricolatixannonascita.csv",
+  "titolo": "Immatricolati per anno di nascita. 2009/10-2025/26"
+ },
+ "immatricolati/05_immatricolatixresidenza.csv": {
+  "modificato": "2026-05-12T10:53:50.944020",
+  "righe": 237934,
+  "colonne": [
+   "AnnoA",
+   "ProvinciaRES",
+   "CODIstatProv",
+   "ComuneRES",
+   "CODIstatComune",
+   "SESSO",
+   "Immatricolati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/81c9d10d-5476-40bb-af1d-cc5d33cb64e7/download/05_immatricolatixresidenza.csv",
+  "titolo": "Immatricolati per residenza. 2009/10-2025/26"
+ },
+ "immatricolati/06_immatricolatiinternazionalixanno.csv": {
+  "modificato": "2026-05-12T10:55:40.463950",
+  "righe": 17,
+  "colonne": [
+   "AnnoA",
+   "Immatricolati_Md",
+   "Immatricolati_Fd",
+   "Immatricolati_D",
+   "fonte dati",
+   "NOTE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/e5dbae47-4a51-410b-8540-a37ed7bedd12/download/06_immatricolatiinternazionalixanno.csv",
+  "titolo": "Immatricolati internazionali. 2009/10-2025/26"
+ },
+ "immatricolati/07bis_immatricolatiinternazionalixpaeseateneo.csv": {
+  "modificato": "2026-05-12T10:58:10.831371",
+  "righe": 38987,
+  "colonne": [
+   "AnnoA",
+   "AteneoNOME",
+   "AteneoCOD",
+   "Diploma_Paese",
+   "Continente",
+   "Immatricolati_D"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/48155707-f37a-448a-a7c3-102a38d170ec/download/07bis_immatricolatiinternazionalixpaeseateneo.csv",
+  "titolo": "Immatricolati internazionali per paese e ateneo. 2009/10 - 2025/26"
+ },
+ "immatricolati/09_immatricolatiinternazionalixclasse.csv": {
+  "modificato": "2026-05-12T11:09:41.700217",
+  "righe": 1971,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "DES",
+   "CLASSE_RIF",
+   "ID_SESSO",
+   "Immatricolati_D"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/860588ca-15ec-48fb-9e2a-54c2576d6545/download/09_immatricolatiinternazionalixclasse.csv",
+  "titolo": "Immatricolati internazionali per classe. 2009/10-2025/26"
+ },
+ "immatricolati/10_immatricolatixdiplomascuolasecondariaxclasse.csv": {
+  "modificato": "2026-07-14T13:18:00.448608",
+  "righe": 16983,
+  "colonne": [
+   "AnnoA",
+   "CorsoTIPO",
+   "ClasseNUMERO",
+   "ClasseNOME",
+   "Diploma_tipo",
+   "SESSO",
+   "Immatricolati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/439173be-ea2d-4140-8747-35133bd72132/download/10_immatricolatixdiplomascuolasecondariaxclasse.csv",
+  "titolo": "Immatricolati per tipo di diploma di scuola secondaria superiore e classe di laurea. 2009/10-2025/26"
+ },
+ "immatricolati/11_immatricolatixdiplomascuolaxresidenza.csv": {
+  "modificato": "2026-05-12T11:11:25.067142",
+  "righe": 31562,
+  "colonne": [
+   "AnnoA",
+   "ProvinciaRES",
+   "CODIstatProv",
+   "Diploma_tipo",
+   "SESSO",
+   "Immatricolati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/b60dde55-b664-41b3-9ee8-33c8d90f8146/download/11_immatricolatixdiplomascuolaxresidenza.csv",
+  "titolo": "Immatricolati per tipo di diploma di scuola secondaria e residenza. 2009/10-2025/26"
+ },
+ "immatricolati/12_immatricolatixresidenzasedecorsogruppo.csv": {
+  "modificato": "2026-05-12T11:10:57.834843",
+  "righe": 358434,
+  "colonne": [
+   "AnnoA",
+   "COD_Ateneo",
+   "AteneoNOME",
+   "CODIstatProvCorso",
+   "RegioneRES",
+   "ProvinciaRES",
+   "GruppoCOD",
+   "immatricolati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/fa028588-c0a3-4dc3-a73f-915162ed99b4/download/12_immatricolatixresidenzasedecorsogruppo.csv",
+  "titolo": "Immatricolati per residenza, ateneo e sede didattica e gruppo del corso di studio. 2009/10-2025/26"
+ },
+ "immatricolati/13_immatricolatixsedescuolasecondariasedecorso.csv": {
+  "modificato": "2026-05-12T11:12:07.509171",
+  "righe": 133167,
+  "colonne": [
+   "AnnoA",
+   "IstatProvD",
+   "ProvinciaSedeDiploma",
+   "CODIstatProvCorso",
+   "ProvinciaSedeCorso",
+   "SESSO",
+   "Immatricolati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/ebf47017-1033-4481-aa02-7a7137be6923/download/13_immatricolatixsedescuolasecondariasedecorso.csv",
+  "titolo": "Immatricolati \"In Sede/Fuori Sede\". 2009/10-2025/26"
+ },
+ "immatricolati/14_immatricolatixresidenzaannonascita-.csv": {
+  "modificato": "2026-05-12T11:12:41.725802",
+  "righe": 33941,
+  "colonne": [
+   "AnnoA",
+   "AnnoNascita",
+   "SESSO",
+   "ResidenzaP",
+   "CODIstatProv",
+   "Immatricolati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/8996efe1-60ab-419a-bc82-ec9e6f7177e9/download/14_immatricolatixresidenzaannonascita-.csv",
+  "titolo": "Immatricolati per residenza e anno di nascita. 2009/10 - 2025/2026"
+ },
+ "immatricolati/15_immatricolatiinternazionalixclasseateneo.csv": {
+  "modificato": "2026-05-22T08:05:02.858204",
+  "righe": 8656,
+  "colonne": [
+   "AnnoA",
+   "ClasseNOME",
+   "ClasseNUMERO",
+   "AteneoNOME",
+   "AteneoCOD",
+   "Immatricolati_D"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/7fce87a2-c064-4712-866c-2b38c67f1c29/download/15_immatricolatiinternazionalixclasseateneo.csv",
+  "titolo": "Immatricolati Internazionali per classe e ateneo. 2009/10 - 2025/26"
+ },
+ "immatricolati/16_immatricolatixvotodiplomascuolasec.csv": {
+  "modificato": "2026-05-12T11:13:14.222964",
+  "righe": 1555,
+  "colonne": [
+   "AnnoA",
+   "Diploma_Voto",
+   "Sesso",
+   "immatricolati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/b513dd1c-a621-4db2-92c0-f992f90e3be3/download/16_immatricolatixvotodiplomascuolasec.csv",
+  "titolo": "Immatricolati per voto di diploma di scuola secondaria. 2009/10 - 2025/26"
+ },
+ "immatricolati/17_immatricolatixclasse.csv": {
+  "modificato": "2026-05-12T11:13:49.547144",
+  "righe": 3233,
+  "colonne": [
+   "AnnoA",
+   "ClasseNUMERO",
+   "ClasseNOME",
+   "Sesso",
+   "Immatricolati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/9bb0cf6d-1d4e-47f3-8ae9-0c665617b158/download/17_immatricolatixclasse.csv",
+  "titolo": "Immatricolati per classe. 1998/99-2025/26"
+ },
+ "immatricolati/20_iscritti1anno.csv": {
+  "modificato": "2026-11-04T12:03:07.275483",
+  "righe": 81215,
+  "colonne": [
+   "AnnoA",
+   "AteneoCOD",
+   "AteneoNOME",
+   "ClasseNUMERO",
+   "CorsoNOME",
+   "SedeC",
+   "CODIstatProv",
+   "Regione",
+   "Isc"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/2da0e7d8-ae2d-4704-a293-03e3bb683bde/download/20_iscritti1anno.csv",
+  "titolo": "Iscritti al 1° anno. 2010/11-2025/26"
+ },
+ "immatricolati/21_iscritti1annoxateneoclasse.csv": {
+  "modificato": "2026-01-08T11:27:59.874953",
+  "righe": 105857,
+  "colonne": [
+   "AnnoA",
+   "AteneoNOME",
+   "CorsoTIPO",
+   "ClasseNUMERO",
+   "ClasseNOME",
+   "SESSO",
+   "Isc"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/75da19ea-bc6d-4d0f-8892-3628736f02aa/download/21_iscritti1annoxateneoclasse.csv",
+  "titolo": "Iscritti al 1° anno per ateneo e classe di laurea. 2010/11-2024/25"
+ },
+ "immatricolati/22_iscritti1annoxannonascita.csv": {
+  "modificato": "2026-01-02T11:39:11.560646",
+  "righe": 5767,
+  "colonne": [
+   "AnnoA",
+   "CorsoTIPO",
+   "AnnoNascita",
+   "SESSO",
+   "Isc"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/4a84642e-f3ca-4b43-811c-d7e36126b941/download/22_iscritti1annoxannonascita.csv",
+  "titolo": "Iscritti al 1° anno per anno di nascita. 2010/11-2024/25"
+ },
+ "immatricolati/23_iscrittisemestrefiltroxateneo.csv": {
+  "modificato": "2026-11-02T15:22:25.526376",
+  "righe": 44,
+  "colonne": [
+   "AnnoA",
+   "AteneoNOME",
+   "IscrittiSF"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/7f306636-c73e-4d2e-b3fe-555bae43b59b/download/23_iscrittisemestrefiltroxateneo.csv",
+  "titolo": "Iscritti al Semestre Filtro"
+ },
+ "iscritti-afam-serie-storica/afam-isc_stra_x_prov_serie_10-19_rev.csv": {
+  "modificato": "2025-07-08T09:35:33.461604",
+  "righe": 3477,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "AREA_ISTITUTO",
+   "CONTINENTE",
+   "PROVENIENZA",
+   "GENERE",
+   "ISCR_STRANIERI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/91873995-b499-4c4c-8426-f2caf6dd6da0/download/afam-isc_stra_x_prov_serie_10-19_rev.csv",
+  "titolo": "Stranieri per paese. Serie a.a. 10/11-19/20"
+ },
+ "iscritti-afam-serie-storica/afam_isc_i_anno_x_corso_serie_20-21_25-26.csv": {
+  "modificato": "2026-11-19T09:05:17.699367",
+  "righe": 37550,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPO_ISTITUTO",
+   "Area_Istituto",
+   "NOME_ISTITUTO",
+   "COMUNE",
+   "ID_STRUTTURE",
+   "REGIONE_ISTITUTO",
+   "AREA_CORSO",
+   "TIPO_CORSO",
+   "SCUOLA",
+   "CLASSE",
+   "CORSO",
+   "GENERE",
+   "ISCRITTI-I-ANNO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/af746328-4b9e-4f84-a4ed-c95c36a70672/download/afam_isc_i_anno_x_corso_serie_20-21_25-26.csv",
+  "titolo": "Iscritti I anno per corso. Serie a.a. 20/21-25/26"
+ },
+ "iscritti-afam-serie-storica/afam_isc_ita_x_reg_serie_20-21_25-26.csv": {
+  "modificato": "2026-11-19T09:07:18.241317",
+  "righe": 5862,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "REGIONE_ISTITUTO",
+   "Area_Istituto",
+   "TIPO_ISTITUTO",
+   "PROVENIENZA_STUDENTE",
+   "ISCR_ITALIANI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/826d32ad-3d47-4cd8-9a4e-5ee7ad7bcf1f/download/afam_isc_ita_x_reg_serie_20-21_25-26.csv",
+  "titolo": "Iscritti italiani per regione. Serie a.a. 20/21-25/26"
+ },
+ "iscritti-afam-serie-storica/afam_isc_stra_x_prov_serie_20-21_25-26.csv": {
+  "modificato": "2026-11-19T09:10:19.511535",
+  "righe": 6820,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "REGIONE",
+   "AREA_ISTITUTO",
+   "CONTINENTE",
+   "PROVENIENZA",
+   "ISCR_STRANIERI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/2481e43d-f334-4484-b29e-f3be080cacf3/download/afam_isc_stra_x_prov_serie_20-21_25-26.csv",
+  "titolo": "Iscritti stranieri per provenienza. Serie a.a. 20/21-25/26"
+ },
+ "iscritti-afam-serie-storica/afam_iscr_stra_x_corso_serie_10-11_19-20.csv": {
+  "modificato": "2023-08-31T08:47:30.124349",
+  "righe": 17216,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPO_ISTITUTO",
+   "AREA ISTITUTO",
+   "NOME_ISTITUTO",
+   "COMUNE_SEDE",
+   "COD_ISTITUTO",
+   "REGIONE_ISTITUTO",
+   "AREA_CORSO",
+   "TIPO_CORSO",
+   "SCUOLA_AGGREGAZIONE",
+   "CLASSE",
+   "CORSO",
+   "GENERE",
+   "ISCR_STRANIERI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/39053ce4-75c3-458e-aac0-013821df3082/download/afam_iscr_stra_x_corso_serie_10-11_19-20.csv",
+  "titolo": "Stranieri per corso. Serie a.a. 10/11-19/20"
+ },
+ "iscritti-afam-serie-storica/afam_iscritti-i-anno_x_corso_serie_2010-2019_new.csv": {
+  "modificato": "2023-10-27T10:10:09.282920",
+  "righe": 41397,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPO_ISTITUTO",
+   "Area_Istituto",
+   "NOME_ISTITUTO",
+   "COMUNE_SEDE",
+   "COD_ISTITUTO",
+   "REGIONE_ISTITUTO",
+   "AREA_CORSO",
+   "TIPO_CORSO",
+   "SCUOLA_AGGREGAZIONE",
+   "CLASSE",
+   "CORSO",
+   "GENERE",
+   "ISCRITTI-I-ANNO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/2043478d-c191-4ec7-a5f1-6e53cdfcd349/download/afam_iscritti-i-anno_x_corso_serie_2010-2019_new.csv",
+  "titolo": "Iscritti I anno per corso. Serie a.a. 10/11-19/20"
+ },
+ "iscritti-afam-serie-storica/afam_iscritti-stranieri_x_corso_serie_20-21_25-26.csv": {
+  "modificato": "2026-11-19T09:08:10.506349",
+  "righe": 15568,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPO_ISTITUTO",
+   "AREA ISTITUTO",
+   "NOME_ISTITUTO",
+   "COMUNE_SEDE",
+   "ID_STRUTTURE",
+   "REGIONE_ISTITUTO",
+   "AREA_CORSO",
+   "TIPO_CORSO",
+   "SCUOLA",
+   "CLASSE",
+   "CORSO",
+   "GENERE",
+   "ISCR_STRANIERI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/9f6a7a01-75de-414f-9a79-844a4ae7c1d9/download/afam_iscritti-stranieri_x_corso_serie_20-21_25-26.csv",
+  "titolo": "Iscritti stranieri per corso. Serie a.a. 20/21-25/26"
+ },
+ "iscritti-afam-serie-storica/afam_iscritti_x_corso_serie_20-21_25-26.csv": {
+  "modificato": "2026-11-19T09:04:40.419320",
+  "righe": 52158,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPO_ISTITUTO",
+   "Area_Istituto",
+   "NOME_ISTITUTO",
+   "COMUNE_SEDE",
+   "ID_STRUTTURE",
+   "REGIONE_ISTITUTO",
+   "AREA_CORSO",
+   "TIPO_CORSO",
+   "SCUOLA",
+   "CLASSE",
+   "CORSO",
+   "GENERE",
+   "ISCRITTI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/72c39733-af10-4b7e-8d5c-878499fab765/download/afam_iscritti_x_corso_serie_20-21_25-26.csv",
+  "titolo": "Iscritti per corso. Serie a.a. 20/21-25/26"
+ },
+ "iscritti-afam-serie-storica/afam_iscritti_x_corso_serie_2010-2014_new.csv": {
+  "modificato": "2023-10-24T12:06:26.308961",
+  "righe": 32440,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPO_ISTITUTO",
+   "Area_Istituto",
+   "NOME_ISTITUTO",
+   "COMUNE_SEDE",
+   "COD_ISTITUTO",
+   "REGIONE_ISTITUTO",
+   "AREA_CORSO",
+   "TIPO_CORSO",
+   "SCUOLA_AGGREGAZIONE",
+   "CLASSE",
+   "CORSO",
+   "GENERE",
+   "ISCRITTI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/65aae3a4-320f-463a-ba36-5e637edcf870/download/afam_iscritti_x_corso_serie_2010-2014_new.csv",
+  "titolo": "Iscritti per corso. Serie a.a. 10/11-14/15"
+ },
+ "iscritti-afam-serie-storica/afam_iscritti_x_corso_serie_2015-2019_new.csv": {
+  "modificato": "2023-10-24T12:09:13.430103",
+  "righe": 37985,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPO_ISTITUTO",
+   "Area_Istituto",
+   "NOME_ISTITUTO",
+   "COMUNE_SEDE",
+   "COD_ISTITUTO",
+   "REGIONE_ISTITUTO",
+   "AREA_CORSO",
+   "TIPO_CORSO",
+   "SCUOLA_AGGREGAZIONE",
+   "CLASSE",
+   "CORSO",
+   "GENERE",
+   "ISCRITTI"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/c5ee81f6-4115-4b08-97aa-2cbeed983f60/download/afam_iscritti_x_corso_serie_2015-2019_new.csv",
+  "titolo": "Iscritti per corso. Serie a.a. 15/16-19/20"
+ },
+ "iscritti-afam-serie-storica/afam_iscritti_x_eta_serie_10-11_19-20.csv": {
+  "modificato": "2023-08-31T08:53:21.828418",
+  "righe": 13686,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "Area_Istituto",
+   "TIPO_ISTITUTO",
+   "NOME_ISTITUTO",
+   "COMUNE_ISTITUTO",
+   "COD_ISTITUTO",
+   "REGIONE_ISTITUTO",
+   "TIPO_CORSO",
+   "CLASSE_ETA'",
+   "ISCRITTIx ETA'"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/4b57df38-e3da-47ad-b78c-b7a849fcac40/download/afam_iscritti_x_eta_serie_10-11_19-20.csv",
+  "titolo": "Iscritti per classe di età. Serie a.a. 10/11-19/20"
+ },
+ "iscritti-afam-serie-storica/afam_iscritti_x_eta_serie_20-21_25-26.csv": {
+  "modificato": "2026-11-19T09:06:43.873791",
+  "righe": 3453,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "REGIONE_ISTITUTO",
+   "Area_Istituto",
+   "TIPO_ISTITUTO",
+   "TIPO_CORSO",
+   "CLASSE_ETA'",
+   "ISCRITTIx ETA'"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/dbad07a3-f4e3-4123-97d3-451c47a35e7a/download/afam_iscritti_x_eta_serie_20-21_25-26.csv",
+  "titolo": "Iscritti per classe di età. Serie a.a. 20/21-25/26"
+ },
+ "iscritti-afam-serie-storica/new_afam_istituti_codifiche_nb_accodare-ogni-anno-nuovi-istituti.csv": {
+  "modificato": "2026-11-19T09:35:23.190167",
+  "righe": 204,
+  "colonne": [
+   "ID_STRUTTURE",
+   "Area_Istituto",
+   "STATUS",
+   "COD_TIPO_ISTITUTO",
+   "TIPO_ISTITUTO_SIGLA",
+   "TIPO_ISTITUTO",
+   "NOME_ISTITUTO",
+   "COMUNE_SEDE",
+   "CAP",
+   "Indirizzo",
+   "COD_RIPGEO",
+   "RIPGEO",
+   "COD_REG_ISTAT",
+   "REGIONE_ISTITUTO",
+   "COD_PROV_ISTAT",
+   "PROVINCIA_ISTITUTO",
+   "web",
+   "Stato attività",
+   "Data_Chiusura",
+   "Annotazioni",
+   "ID_ISTITUTO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b28aff8f-0d5c-4e13-943e-bc79b8ce152d/resource/f15d64cb-ad61-4503-a60c-f1486158893b/download/new_afam_istituti_codifiche_nb_accodare-ogni-anno-nuovi-istituti.csv",
+  "titolo": "AFAM Istituti Codifiche (METADATI)"
+ },
  "iscritti/01_iscrittixanno.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-09-08T14:23:56.579139",
   "righe": 28,
   "colonne": [
    "AnnoA",
@@ -12,20 +2361,22 @@
    "",
    ""
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/e76fcb62-22c5-4ff9-a425-e06f3d6f8330/download/01_iscrittixanno.csv",
+  "titolo": "Iscritti per anno accademico"
  },
  "iscritti/01bis_iscrittixdimensioneateneo.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2025-12-10T13:06:18.591776",
   "righe": 25,
   "colonne": [
    "AnnoA",
    "DimensioneAteneo",
    "numeroAtenei"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/68bc6df4-d607-436c-ae73-484a7d99694f/download/01bis_iscrittixdimensioneateneo.csv",
+  "titolo": "Iscritti per dimensione dell'Ateneo"
  },
  "iscritti/02_iscrittixateneo.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-09-08T14:24:19.644265",
   "righe": 4362,
   "colonne": [
    "AnnoA",
@@ -34,10 +2385,11 @@
    "SESSO",
    "Iscritti"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/32d26e28-a0b5-45f3-9152-6072164f3e63/download/02_iscrittixateneo.csv",
+  "titolo": "Iscritti per ateneo"
  },
  "iscritti/03_iscrittixgruppo.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-09-08T17:36:25.881720",
   "righe": 751,
   "colonne": [
    "AnnoA",
@@ -46,10 +2398,11 @@
    "SESSO",
    "Iscritti"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/4534ed12-dd41-4eb3-9201-ce783fb51e7f/download/03_iscrittixgruppo.csv",
+  "titolo": "Iscritti per gruppo"
  },
  "iscritti/04_iscrittixtipocorso.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2025-12-10T13:08:28.757585",
   "righe": 377,
   "colonne": [
    "AnnoA",
@@ -57,10 +2410,11 @@
    "SESSO",
    "Isc"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/f62e0f3b-5ee1-489a-a1d1-6794943a6408/download/04_iscrittixtipocorso.csv",
+  "titolo": "Iscritti per tipologia del corso di studi"
  },
  "iscritti/05_iscrittixclasse.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2025-12-10T13:09:03.867231",
   "righe": 12141,
   "colonne": [
    "AnnoA",
@@ -69,10 +2423,11 @@
    "SESSO",
    "Isc"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/373294ff-b051-4ec1-996f-e52078640279/download/05_iscrittixclasse.csv",
+  "titolo": "Iscritti per classe"
  },
  "iscritti/06_iscrittixannonascita.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-10-05T11:07:04.184043",
   "righe": 546,
   "colonne": [
    "AnnoA",
@@ -80,10 +2435,11 @@
    "SESSO",
    "Iscritti"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/07cce4d9-42a1-41e0-ba5d-0f9b0a21195d/download/06_iscrittixannonascita.csv",
+  "titolo": "Iscritti per anno di nascita"
  },
  "iscritti/07_iscrittixresidenza.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-10-05T11:08:03.733187",
   "righe": 255642,
   "colonne": [
    "AnnoA",
@@ -95,10 +2451,11 @@
    "SESSO",
    "Iscritti"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/eae4ee94-0797-41d2-b007-bc6dad3ef3e2/download/07_iscrittixresidenza.csv",
+  "titolo": "Iscritti per comune di residenza "
  },
  "iscritti/08_iscrittiinternazionalixanno.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-09-10T17:18:09.182973",
   "righe": 16,
   "colonne": [
    "AnnoA",
@@ -108,10 +2465,11 @@
    "fonte dati",
    ""
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/f0fb0a0a-02a6-44bb-a2b9-feadc9d05f16/download/08_iscrittiinternazionalixanno.csv",
+  "titolo": "Iscritti internazionali per anno accademico"
  },
  "iscritti/09_iscrittiinternazionalixpaese.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-09-10T17:18:36.112778",
   "righe": 2987,
   "colonne": [
    "AnnoA",
@@ -119,10 +2477,11 @@
    "Diploma_Paese",
    "Iscritti_Internazionali"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/d59f3379-7536-43c2-b6f8-deb808970503/download/09_iscrittiinternazionalixpaese.csv",
+  "titolo": "Iscritti internazionali per paese"
  },
  "iscritti/10_iscrittiinternazionalixateneo.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-09-25T08:50:24.524547",
   "righe": 1450,
   "colonne": [
    "AnnoA",
@@ -130,10 +2489,11 @@
    "AteneoCOD",
    "Iscritti_Internazionali"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/27ba8d3b-9a54-4a75-8798-2010bc7c205a/download/10_iscrittiinternazionalixateneo.csv",
+  "titolo": "Iscritti internazionali per ateneo"
  },
  "iscritti/11_iscrittiinternazionalixclasse.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2025-12-10T13:12:22.994525",
   "righe": 6490,
   "colonne": [
    "AnnoA",
@@ -142,10 +2502,11 @@
    "SESSO",
    "Isc_D"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/69caceed-cab6-400e-a5c1-439323c9d5c4/download/11_iscrittiinternazionalixclasse.csv",
+  "titolo": "Iscritti internazionali per classe"
  },
  "iscritti/12_iscrittixannocorso.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-10-05T11:07:32.224605",
   "righe": 214,
   "colonne": [
    "AnnoA",
@@ -153,10 +2514,11 @@
    "AnnoCorso",
    "Iscritti"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/b62d9430-ad67-4ea2-bf85-129f44b56530/download/12_iscrittixannocorso.csv",
+  "titolo": "Iscritti per anno di corso"
  },
  "iscritti/13_iscrittixcorso.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-10-07T09:11:02.763641",
   "righe": 93041,
   "colonne": [
    "AnnoA",
@@ -170,10 +2532,11 @@
    "Sesso",
    "Iscritti"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/ad5a1516-ccd3-4eb8-a889-f584f04de578/download/13_iscrittixcorso.csv",
+  "titolo": "Iscritti per corso di studi - a.a. 2019/20-2025/26"
  },
  "iscritti/13bis_iscrittixcorso_.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2025-01-29T10:41:09.718738",
   "righe": 40410,
   "colonne": [
    "AnnoA",
@@ -187,10 +2550,11 @@
    "Sesso",
    "Isc"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/d40ca09b-9da8-47e7-8b6c-481f000f4e0c/download/13bis_iscrittixcorso_.csv",
+  "titolo": "Iscritti per corso di studi - a.a. 2016/17-2018/19"
  },
  "iscritti/13ter_iscrittixcorso.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2025-01-29T10:42:27.347848",
   "righe": 104226,
   "colonne": [
    "AnnoA",
@@ -204,10 +2568,11 @@
    "Sesso",
    "Isc"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/3dbdc324-545a-4cc5-83e1-40fbfc415039/download/13ter_iscrittixcorso.csv",
+  "titolo": "Iscritti per corso di studi - a.a. 2010/11-2015/16"
  },
  "iscritti/14a_iscrittixresidenzasedecorsogruppo.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-10-13T17:58:13.810516",
   "righe": 305682,
   "colonne": [
    "AnnoA",
@@ -219,10 +2584,11 @@
    "GruppoCODICE",
    "Iscritti"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/b270ef1a-c219-48b1-8399-b1458e225d39/download/14a_iscrittixresidenzasedecorsogruppo.csv",
+  "titolo": "Iscritti per provincia residenza, provincia della sede didattica, ateneo e gruppo disciplinare"
  },
  "iscritti/14b_iscrittixresidenzasedecorsoclasse.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-10-14T10:05:11.082033",
   "righe": 161036,
   "colonne": [
    "AnnoA",
@@ -231,10 +2597,11 @@
    "ResidenzaR",
    "Iscritti"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/42446e78-9baa-4c82-9c56-251ce43654f4/download/14b_iscrittixresidenzasedecorsoclasse.csv",
+  "titolo": "Iscritti per regione di residenza, regione della sede didattica, e classe di laurea"
  },
  "iscritti/14c_iscrittixsedescuolasecondariasedecorso.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2025-12-10T13:15:27.282369",
   "righe": 116884,
   "colonne": [
    "AnnoA",
@@ -245,10 +2612,11 @@
    "SESSO",
    "Isc"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/349e58d7-6ea6-4b99-99cb-b8748fccbaf6/download/14c_iscrittixsedescuolasecondariasedecorso.csv",
+  "titolo": "Iscritti \"In Sede/Fuori Sede\". 2010/11-2024/25"
  },
  "iscritti/14d_iscrittixdiplomagruppo.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2025-12-10T13:17:58.638609",
   "righe": 95418,
   "colonne": [
    "AnnoA",
@@ -257,10 +2625,11 @@
    "GruppoNOME",
    "Isc"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/f059cea4-d0bc-4c1d-85d9-d3e312edebc4/download/14d_iscrittixdiplomagruppo.csv",
+  "titolo": "Iscritti per provincia del diploma, del corso e gruppo"
  },
  "iscritti/15_iscrittiinternazionalixpaeseateneo.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-09-23T14:21:16.745808",
   "righe": 28448,
   "colonne": [
    "AnnoA",
@@ -271,10 +2640,11 @@
    "CODIstatPaese",
    "Iscritti_Internazionali"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/8581eff5-b207-46d2-a02c-7038f2851cdf/download/15_iscrittiinternazionalixpaeseateneo.csv",
+  "titolo": "Iscritti internazionali per paese e ateneo"
  },
  "iscritti/18_iscrittixgruppoateneo.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2025-12-10T13:16:48.673661",
   "righe": 38864,
   "colonne": [
    "AnnoA",
@@ -284,10 +2654,11 @@
    "SESSO",
    "Isc"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/2020e61d-40d1-4465-bd67-aa748d5b7c76/download/18_iscrittixgruppoateneo.csv",
+  "titolo": "Iscritti per ateneo e gruppo"
  },
  "iscritti/19_iscrittixfuoricorso.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2025-12-10T13:17:15.153689",
   "righe": 120,
   "colonne": [
    "AnnoA",
@@ -295,10 +2666,11 @@
    "SESSO",
    "Isc_FC"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/876d093a-f939-4193-bf21-5eaa7b340db5/download/19_iscrittixfuoricorso.csv",
+  "titolo": "Iscritti fuori corso"
  },
  "iscritti/20_iscrittiinternazionalixateneogruppo.csv": {
-  "modificato": "scaricato a mano",
+  "modificato": "2026-09-29T10:36:26.571290",
   "righe": 46968,
   "colonne": [
    "AnnoA",
@@ -307,6 +2679,270 @@
    "GruppoNOME",
    "Iscritti_Internazionali"
   ],
-  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/3c16ea43-fa70-4391-b903-01cb8461e357/download/20_iscrittiinternazionalixateneogruppo.csv",
+  "titolo": "Iscritti Internazionali per Ateneo e Gruppo"
+ },
+ "laureati/01_laureatixanno.csv": {
+  "modificato": "2026-08-20T09:19:38.902603",
+  "righe": 25,
+  "colonne": [
+   "AnnoS",
+   "Lau_M",
+   "Lau_F",
+   "Lau",
+   "fonte dati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/43df861d-7345-481a-9803-2eb236aa022e/download/01_laureatixanno.csv",
+  "titolo": "Laureati per anno. 2001-2025"
+ },
+ "laureati/02_laureatixateneo.csv": {
+  "modificato": "2026-08-20T10:23:43.474011",
+  "righe": 4283,
+  "colonne": [
+   "AnnoS",
+   "AteneoCOD",
+   "AteneoNOME",
+   "SESSO",
+   "Lau"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/88acd482-9d75-44d1-ab16-aa04524f5d94/download/02_laureatixateneo.csv",
+  "titolo": "Laureati per ateneo. 2001-2025"
+ },
+ "laureati/03_laureatixgruppo.csv": {
+  "modificato": "2026-08-20T10:24:16.690209",
+  "righe": 750,
+  "colonne": [
+   "AnnoS",
+   "GruppoCOD",
+   "Nome Gruppo Disciplinare",
+   "SESSO",
+   "lau"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/4783e6b6-eac2-4dfa-a2c6-5b27e1298464/download/03_laureatixgruppo.csv",
+  "titolo": "Laureati per gruppo. 2001-2025"
+ },
+ "laureati/04_laureatixtipocorso.csv": {
+  "modificato": "2026-08-20T10:24:47.673032",
+  "righe": 305,
+  "colonne": [
+   "AnnoS",
+   "CorsoTIPO",
+   "SESSO",
+   "Lau"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/cd23705b-7192-4735-85b2-f79a96af6557/download/04_laureatixtipocorso.csv",
+  "titolo": "Laureati per tipo del corso di studi. 2001-2025"
+ },
+ "laureati/05_laureatixclasse.csv": {
+  "modificato": "2026-08-20T09:20:12.049934",
+  "righe": 12567,
+  "colonne": [
+   "AnnoS",
+   "ClasseNUMERO",
+   "ClasseNOME",
+   "Sesso",
+   "Lau"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/75773630-77e4-47eb-be2b-370f9ec1296f/download/05_laureatixclasse.csv",
+  "titolo": "Laureati per classe. 2001-2025"
+ },
+ "laureati/06_laureatixannonascita.csv": {
+  "modificato": "2025-11-12T12:37:34.885737",
+  "righe": 2110,
+  "colonne": [
+   "AnnoS",
+   "CorsoTIPO",
+   "AnnoNascita",
+   "SESSO",
+   "Lau"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/7cac651c-4543-42f1-8d54-a2b9db6ff717/download/06_laureatixannonascita.csv",
+  "titolo": "Laureati per anno di nascita. 2010-2024"
+ },
+ "laureati/07_laureatixresidenza.csv": {
+  "modificato": "2025-11-12T12:37:57.660065",
+  "righe": 212684,
+  "colonne": [
+   "AnnoS",
+   "CODIstatProv",
+   "ProvinciaRES",
+   "CODIstatComune",
+   "ComuneRES",
+   "SESSO",
+   "Lau"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/0ac215ca-6cd2-4935-bf0e-14c66a13871f/download/07_laureatixresidenza.csv",
+  "titolo": "Laureati per residenza. 2010-2024"
+ },
+ "laureati/08_laureatiinternazionalixanno.csv": {
+  "modificato": "2026-08-20T13:23:42.225824",
+  "righe": 21,
+  "colonne": [
+   "AnnoS",
+   "Lau_Md",
+   "Lau_Fd",
+   "Lau_D",
+   "fonte dati",
+   ""
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/692bb5fb-8585-4758-8fcc-5f94d5357498/download/08_laureatiinternazionalixanno.csv",
+  "titolo": "Laureati internazionali per anno di laurea. 2010-2025"
+ },
+ "laureati/09_laureatiinternazionalixpaese.csv": {
+  "modificato": "2026-08-20T13:25:26.629822",
+  "righe": 2521,
+  "colonne": [
+   "AnnoS",
+   "Continente",
+   "Diploma_Paese",
+   "Lau_D"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/4c6aaebe-665c-4b39-8695-583403d53e0b/download/09_laureatiinternazionalixpaese.csv",
+  "titolo": "Laureati internazionali per Paese. 2010-2025"
+ },
+ "laureati/09bis_laureatiinternazionalixpaeseateneo.csv": {
+  "modificato": "2026-08-20T13:24:11.450911",
+  "righe": 6459,
+  "colonne": [
+   "AnnoS",
+   "AteneoCOD",
+   "AteneoNOME",
+   "Continente",
+   "Diploma_Paese",
+   "CODIstatPaese",
+   "Lau_D"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/f9de8db4-6b4e-4c13-9045-80c2d7714880/download/09bis_laureatiinternazionalixpaeseateneo.csv",
+  "titolo": "Laureati internazionali per paese e ateneo. 2010-2025"
+ },
+ "laureati/10_laureatiinternazionalixateneo.csv": {
+  "modificato": "2026-08-20T13:25:59.162289",
+  "righe": 1384,
+  "colonne": [
+   "AnnoS",
+   "AteneoCOD",
+   "AteneoNOME",
+   "Lau_D"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/cb4d7e8a-bcef-499a-a5c9-ca7124cde87f/download/10_laureatiinternazionalixateneo.csv",
+  "titolo": "Laureati  internazionali laureati per ateneo"
+ },
+ "laureati/11_laureatiinternazionalixclasse.csv": {
+  "modificato": "2026-08-20T13:24:41.381997",
+  "righe": 5421,
+  "colonne": [
+   "AnnoS",
+   "ClasseNOME",
+   "ClasseNUMERO",
+   "SESSO",
+   "Lau_D"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/08d4be89-0404-4956-994e-b0c14bd16a22/download/11_laureatiinternazionalixclasse.csv",
+  "titolo": "Laureati internazionali per classe di laurea"
+ },
+ "laureati/12a_laureati_corso_2001-2009.csv": {
+  "modificato": "2023-03-30T15:04:25.634715",
+  "righe": 58904,
+  "colonne": [
+   "AnnoS",
+   "AteneoCOD",
+   "AteneoNOME",
+   "ClasseNUMERO",
+   "CorsoNOME",
+   "SedeC",
+   "SedeP",
+   "Sesso",
+   "Lau"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/477f403e-5d91-42a5-80bb-ddcb3c21df50/download/12a_laureati_corso_2001-2009.csv",
+  "titolo": "Laureati per corso di studio. 2001-2009"
+ },
+ "laureati/12b_laureati_corso_2010-2017.csv": {
+  "modificato": "2025-11-12T12:41:27.236262",
+  "righe": 77364,
+  "colonne": [
+   "AnnoS",
+   "AteneoCOD",
+   "AteneoNOME",
+   "ClasseNUMERO",
+   "CorsoNOME",
+   "SedeC",
+   "SedeP",
+   "Sesso",
+   "Lau"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/21a6312b-29c0-45e0-aa0a-8904653ecc65/download/12b_laureati_corso_2010-2017.csv",
+  "titolo": "Laureati per corso di studio. 2010-2017"
+ },
+ "laureati/12c_laureati_corso_2018-2025.csv": {
+  "modificato": "2026-09-07T16:18:49.787404",
+  "righe": 68690,
+  "colonne": [
+   "ANNO_LAUREA",
+   "COD_Ateneo",
+   "NomeOperativo",
+   "NUMERO",
+   "NOME_CORSO",
+   "COMUNE",
+   "ID_PROVINCIA_ISTAT",
+   "ID_SESSO",
+   "laureati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/5046c89e-ccd1-4436-93be-daa92b24f8a1/download/12c_laureati_corso_2018-2025.csv",
+  "titolo": "Laureati per corso di studio. 2018- 2025"
+ },
+ "laureati/14_laureatixgruppoateneo.csv": {
+  "modificato": "2026-09-08T13:23:34.425736",
+  "righe": 37265,
+  "colonne": [
+   "AnnoS",
+   "AteneoNOME",
+   "AteneoCOD",
+   "Nome Gruppo Disciplinare",
+   "SESSO",
+   "laureati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/e8f15125-d1e3-451f-b660-14e96989a5bd/download/14_laureatixgruppoateneo.csv",
+  "titolo": "Laureati per Ateneo e Gruppo. 2001-2025"
+ },
+ "laureati/15a_laureati_xgruppoxateneoxsedediploma_2018-2025.csv": {
+  "modificato": "2026-09-07T17:23:18.005185",
+  "righe": 82306,
+  "colonne": [
+   "AnnoS",
+   "AteneoNOME",
+   "AteneoCOD",
+   "Nome Gruppo Disciplinare",
+   "RegioneSedeDiploma",
+   "laureati"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/41a03b7a-ff0e-4a96-b370-fd4d21341f60/download/15a_laureati_xgruppoxateneoxsedediploma_2018-2025.csv",
+  "titolo": "Laureati per ateneo, gruppo e sede del diploma. 2018-2025"
+ },
+ "laureati/15b_laureati_xgruppoxateneoxsedediploma_2010-2017.csv": {
+  "modificato": "2025-11-12T14:34:03.744158",
+  "righe": 70079,
+  "colonne": [
+   "AnnoS",
+   "AteneoNOME",
+   "AteneoCOD",
+   "Nome Gruppo Disciplinare",
+   "RegioneSedeDiploma",
+   "Lau"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/1cedea54-472e-4698-afe3-65c141bd7780/download/15b_laureati_xgruppoxateneoxsedediploma_2010-2017.csv",
+  "titolo": "Laureati per ateneo, gruppo e sede del diploma. 2010-2017"
+ },
+ "laureati/16_laureatixfuoricorso.csv": {
+  "modificato": "2026-09-07T17:26:50.943455",
+  "righe": 128,
+  "colonne": [
+   "AnnoS",
+   "CorsoTIPO",
+   "SESSO",
+   "Lau_FC"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/ca0b9831-c9ef-49d4-b792-6bd963e4d837/resource/a48b2b56-e546-4fd0-b727-ec3eceb1ca52/download/16_laureatixfuoricorso.csv",
+  "titolo": "Laureati Fuori-Corso"
  }
 }
