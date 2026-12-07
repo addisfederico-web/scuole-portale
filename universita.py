@@ -33,9 +33,47 @@ STATO = os.path.join(CARTELLA, "stato.json")
 TEMI = re.compile(r"iscritt|immatricolat|laureat|atene|cors|sed[ei]|offerta|residenz|alloggi|fuori.?sede|"
                   r"provenienz|internazional|dottor|docent", re.I)
 MAX_NON_COMPRESSO = 20_000_000
+# proxy pubblici italiani (il portale blocca i collegamenti dall'estero). Il traffico verso il portale è HTTPS
+# con verifica del certificato: il proxy fa solo da tunnel cifrato e non può leggere né alterare i file.
+PROXY_IT = "https://raw.githubusercontent.com/proxyscrape/free-proxy-list/main/proxies/countries/it/data.json"
+MAX_PROXY_DA_PROVARE = 40
 
 sessione = requests.Session()
 sessione.headers["User-Agent"] = "scuole-portale (GitHub Actions)"
+
+
+def raggiungibile(timeout=20):
+    try:
+        r = sessione.get(f"{API}/package_list", timeout=timeout)
+        return r.status_code == 200 and r.json().get("success")
+    except (requests.RequestException, ValueError):
+        return False
+
+
+def trova_proxy():
+    """Se il portale non risponde direttamente, prova i proxy pubblici italiani e tiene il primo che funziona."""
+    if raggiungibile():
+        print("Portale raggiungibile direttamente")
+        return True
+    try:
+        elenco = requests.get(PROXY_IT, timeout=60).json()
+    except (requests.RequestException, ValueError) as e:
+        print(f"Elenco proxy non disponibile: {e}")
+        return False
+    elenco = [p for p in elenco if p.get("country_code", "").upper() == "IT"]
+    elenco.sort(key=lambda p: (-(p.get("uptime_percent") or 0), p.get("latency_ms") or 9999))
+    print(f"{len(elenco)} proxy italiani nell'elenco, ne provo al massimo {MAX_PROXY_DA_PROVARE}")
+    for p in elenco[:MAX_PROXY_DA_PROVARE]:
+        url = f"{p['protocol']}://{p['ip']}:{p['port']}"
+        if p["protocol"].startswith("socks"):
+            url = url.replace("socks5://", "socks5h://")
+        sessione.proxies = {"http": url, "https": url}
+        if raggiungibile():
+            print(f"Uso il proxy {p['protocol']}://{p['ip']}:{p['port']} ({p.get('city') or ''}, {p.get('isp') or ''})")
+            return True
+    sessione.proxies = {}
+    print("Nessun proxy italiano funzionante")
+    return False
 
 
 def api(azione, **parametri):
@@ -173,6 +211,9 @@ def main():
         with open(STATO, encoding="utf-8") as f:
             stato = json.load(f)
 
+    if not trova_proxy():
+        print("Portale Ustat non raggiungibile: dati invariati")
+        return
     try:
         pacchetti = api("package_list")
     except requests.RequestException as e:

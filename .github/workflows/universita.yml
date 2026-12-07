@@ -27,7 +27,7 @@ jobs:
           python-version: "3.11"
 
       - name: Installa dipendenze Python
-        run: pip install requests
+        run: pip install requests pysocks
 
       - name: Scarica
         run: python universita.py
