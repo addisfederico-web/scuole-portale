@@ -36,6 +36,8 @@ MAX_NON_COMPRESSO = 20_000_000
 # proxy pubblici italiani (il portale blocca i collegamenti dall'estero). Il traffico verso il portale è HTTPS
 # con verifica del certificato: il proxy fa solo da tunnel cifrato e non può leggere né alterare i file.
 PROXY_IT = "https://raw.githubusercontent.com/proxyscrape/free-proxy-list/main/proxies/countries/it/data.json"
+PROXY_IT_LIVE = ("https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=protocolipport"
+                 "&format=text&country=it&timeout=10000")
 MAX_PROXY_DA_PROVARE = 40
 
 sessione = requests.Session()
@@ -55,13 +57,22 @@ def trova_proxy():
     if raggiungibile():
         print("Portale raggiungibile direttamente")
         return True
-    try:
-        elenco = requests.get(PROXY_IT, timeout=60).json()
+    elenco, visti = [], set()
+    try:  # elenco aggiornato ogni minuto
+        for riga in requests.get(PROXY_IT_LIVE, timeout=60).text.split():
+            proto, _, resto = riga.strip().partition("://")
+            ip, _, porta = resto.partition(":")
+            if ip and porta.isdigit():
+                elenco.append({"protocol": proto, "ip": ip, "port": porta, "country_code": "IT"})
+    except requests.RequestException as e:
+        print(f"Elenco proxy in tempo reale non disponibile: {e}")
+    try:  # copia su GitHub, aggiornata ogni 5 minuti, con affidabilità e latenza
+        statico = [p for p in requests.get(PROXY_IT, timeout=60).json() if p.get("country_code", "").upper() == "IT"]
+        statico.sort(key=lambda p: (-(p.get("uptime_percent") or 0), p.get("latency_ms") or 9999))
+        elenco = statico + elenco
     except (requests.RequestException, ValueError) as e:
-        print(f"Elenco proxy non disponibile: {e}")
-        return False
-    elenco = [p for p in elenco if p.get("country_code", "").upper() == "IT"]
-    elenco.sort(key=lambda p: (-(p.get("uptime_percent") or 0), p.get("latency_ms") or 9999))
+        print(f"Elenco proxy su GitHub non disponibile: {e}")
+    elenco = [p for p in elenco if (p["ip"], str(p["port"])) not in visti and not visti.add((p["ip"], str(p["port"])))]
     print(f"{len(elenco)} proxy italiani nell'elenco, ne provo al massimo {MAX_PROXY_DA_PROVARE}")
     for p in elenco[:MAX_PROXY_DA_PROVARE]:
         url = f"{p['protocol']}://{p['ip']}:{p['port']}"
