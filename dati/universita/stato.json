@@ -170,6 +170,509 @@
   "fonte": "https://dati-ustat.mur.gov.it/dataset/8a81c905-898b-452a-a437-7c99123ff070/resource/ccdf6225-f41b-4e8d-b780-ff7dac12d9e1/download/2009-2013_strutture.csv",
   "titolo": "2009-2013 Strutture atenei"
  },
+ "2011-diritto-allo-studio-universitario-dsu-regionale/2011_alloggi_mense.csv": {
+  "modificato": "2020-05-19T10:43:48.952091",
+  "righe": 619,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/d185cbfd-167a-4641-857b-c08d87546070/resource/08372ae8-8e74-4b0b-9ae8-407dab80ad26/download/2011_alloggi_mense.csv",
+  "titolo": "2011 Alloggi e mense"
+ },
+ "2011-diritto-allo-studio-universitario-dsu-regionale/2011_interventi.csv": {
+  "modificato": "2020-05-19T10:40:15.305987",
+  "righe": 7252,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/d185cbfd-167a-4641-857b-c08d87546070/resource/92000363-8fa9-4eaf-a8f3-c8ddf171433f/download/2011_interventi.csv",
+  "titolo": "2011 Numero di interventi"
+ },
+ "2011-diritto-allo-studio-universitario-dsu-regionale/2011_pasti_erogati.csv": {
+  "modificato": "2020-05-19T10:42:53.231772",
+  "righe": 280,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/d185cbfd-167a-4641-857b-c08d87546070/resource/2aa6f57a-bbe7-49ac-a1d8-01eb47257f45/download/2011_pasti_erogati.csv",
+  "titolo": "2011 Pasti erogati"
+ },
+ "2011-diritto-allo-studio-universitario-dsu-regionale/2011_personale_determinato.csv": {
+  "modificato": "2020-05-19T10:41:05.755559",
+  "righe": 381,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/d185cbfd-167a-4641-857b-c08d87546070/resource/35e959dc-9cb4-4149-a9b2-9f057ffffac5/download/2011_personale_determinato.csv",
+  "titolo": "2011 Personale a tempo determinato"
+ },
+ "2011-diritto-allo-studio-universitario-dsu-regionale/2011_personale_indeterminato.csv": {
+  "modificato": "2020-05-19T10:42:08.293505",
+  "righe": 618,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/d185cbfd-167a-4641-857b-c08d87546070/resource/7fac4f7e-03eb-400c-ad24-5fe3b02f8ded/download/2011_personale_indeterminato.csv",
+  "titolo": "2011 Personale a tempo indeterminato"
+ },
+ "2011-diritto-allo-studio-universitario-dsu-regionale/2011_spesa.csv": {
+  "modificato": "2020-05-19T10:39:23.161866",
+  "righe": 3466,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/d185cbfd-167a-4641-857b-c08d87546070/resource/b3061805-2975-44f1-8807-28141bb9e868/download/2011_spesa.csv",
+  "titolo": "2011 Spesa per interventi"
+ },
+ "2012-diritto-allo-studio-universitario-dsu-regionale/2012_alloggi_mense.csv": {
+  "modificato": "2020-05-18T14:58:49.489850",
+  "righe": 620,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63602e58-e4ca-4545-a327-585ee187a8b1/resource/44ffa885-aaa3-42cb-8a63-f3c63340730e/download/2012_alloggi_mense.csv",
+  "titolo": "2012 Alloggi e mense"
+ },
+ "2012-diritto-allo-studio-universitario-dsu-regionale/2012_interventi.csv": {
+  "modificato": "2020-05-18T14:54:39.916503",
+  "righe": 7453,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63602e58-e4ca-4545-a327-585ee187a8b1/resource/31a7fe14-fe4b-4453-9c5b-026ea6f1431c/download/2012_interventi.csv",
+  "titolo": "2012 Numero di interventi"
+ },
+ "2012-diritto-allo-studio-universitario-dsu-regionale/2012_pasti_erogati.csv": {
+  "modificato": "2020-05-18T14:57:54.935254",
+  "righe": 281,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63602e58-e4ca-4545-a327-585ee187a8b1/resource/15bf0944-10e8-4a80-b7ce-b960c711d810/download/2012_pasti_erogati.csv",
+  "titolo": "2012 Pasti erogati"
+ },
+ "2012-diritto-allo-studio-universitario-dsu-regionale/2012_personale_determinato.csv": {
+  "modificato": "2020-05-18T14:56:08.680984",
+  "righe": 366,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63602e58-e4ca-4545-a327-585ee187a8b1/resource/f5d16aa8-c6dd-4abb-bbc6-4cd99300a5c5/download/2012_personale_determinato.csv",
+  "titolo": "2012 Personale a tempo determinato"
+ },
+ "2012-diritto-allo-studio-universitario-dsu-regionale/2012_personale_indeterminato.csv": {
+  "modificato": "2020-05-18T14:57:02.830850",
+  "righe": 621,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63602e58-e4ca-4545-a327-585ee187a8b1/resource/edc905e4-4f45-4758-98be-ecd21da4690f/download/2012_personale_indeterminato.csv",
+  "titolo": "2012 Personale a tempo indeterminato"
+ },
+ "2012-diritto-allo-studio-universitario-dsu-regionale/2012_spesa.csv": {
+  "modificato": "2020-05-18T14:53:42.905625",
+  "righe": 3467,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63602e58-e4ca-4545-a327-585ee187a8b1/resource/1e20b1ba-ed73-4a3c-aa4f-11ebc0971b82/download/2012_spesa.csv",
+  "titolo": "2012 Spesa per interventi"
+ },
+ "2013-collegi-universitari/2013_collegi_alloggi_mense.csv": {
+  "modificato": "2018-04-17T12:24:20.015386",
+  "righe": 80,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f0953932-5191-42a7-831c-5667979a1843/resource/4066594f-a7e9-4491-b46e-d764ddd986c0/download/2013_collegi_alloggi_mense.csv",
+  "titolo": "2013 Collegi Alloggi e mense"
+ },
+ "2013-collegi-universitari/2013_collegi_interventi.csv": {
+  "modificato": "2018-04-17T12:26:43.535768",
+  "righe": 672,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f0953932-5191-42a7-831c-5667979a1843/resource/3e3d12f5-a34d-46c3-aec4-84ba7c2fbc28/download/2013_collegi_interventi.csv",
+  "titolo": "2013 Collegi Numero di interventi"
+ },
+ "2013-collegi-universitari/2013_collegi_pasti_erogati.csv": {
+  "modificato": "2018-04-17T12:25:02.881378",
+  "righe": 64,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f0953932-5191-42a7-831c-5667979a1843/resource/39c86223-b0ba-4942-b8a9-f2874990093f/download/2013_collegi_pasti_erogati.csv",
+  "titolo": "2013 Collegi Pasti erogati"
+ },
+ "2013-collegi-universitari/2013_collegi_personale_determinato.csv": {
+  "modificato": "2018-04-17T12:26:02.228029",
+  "righe": 332,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f0953932-5191-42a7-831c-5667979a1843/resource/801bab05-9a1b-4d8e-bc29-4766cd4f4526/download/2013_collegi_personale_determinato.csv",
+  "titolo": "2013 Collegi Personale a tempo determinato"
+ },
+ "2013-collegi-universitari/2013_collegi_personale_indeterminato.csv": {
+  "modificato": "2018-04-17T12:25:35.253684",
+  "righe": 56,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f0953932-5191-42a7-831c-5667979a1843/resource/fbe90faf-ec41-445e-854e-bbb186bba678/download/2013_collegi_personale_indeterminato.csv",
+  "titolo": "2013 Collegi Personale a tempo indeterminato"
+ },
+ "2013-collegi-universitari/2013_collegi_spesa.csv": {
+  "modificato": "2018-04-17T12:27:28.380818",
+  "righe": 352,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f0953932-5191-42a7-831c-5667979a1843/resource/abc304de-759a-49d6-80a6-26a508b5ba1d/download/2013_collegi_spesa.csv",
+  "titolo": "2013 Collegi Spesa per interventi"
+ },
+ "2013-diritto-allo-studio-universitario-dsu-regionale/2013_alloggi_mense_rett20170807.csv": {
+  "modificato": "2017-08-07T09:48:16.794441",
+  "righe": 621,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/47b15bed-8b26-44aa-a35c-911213d1a4db/resource/197dc7fb-32b4-4e8f-80a8-beefae52ec6e/download/2013_alloggi_mense_rett20170807.csv",
+  "titolo": "2013 Alloggi e mense"
+ },
+ "2013-diritto-allo-studio-universitario-dsu-regionale/2013_interventi.csv": {
+  "modificato": "2017-04-14T12:57:33.657568",
+  "righe": 7454,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/47b15bed-8b26-44aa-a35c-911213d1a4db/resource/43965641-cc31-49fd-afd7-8578383ad0cb/download/2013_interventi.csv",
+  "titolo": "2013 Numero di interventi"
+ },
+ "2013-diritto-allo-studio-universitario-dsu-regionale/2013_pasti_erogati_rett20170807.csv": {
+  "modificato": "2017-08-07T09:47:51.275449",
+  "righe": 282,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/47b15bed-8b26-44aa-a35c-911213d1a4db/resource/cddfb9a6-c67e-4d66-bc50-cf020d781615/download/2013_pasti_erogati_rett20170807.csv",
+  "titolo": "2013 Pasti erogati"
+ },
+ "2013-diritto-allo-studio-universitario-dsu-regionale/2013_personale_determinato.csv": {
+  "modificato": "2017-04-14T12:58:12.718749",
+  "righe": 366,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/47b15bed-8b26-44aa-a35c-911213d1a4db/resource/82c26202-a03f-4a93-a9f0-f5ba684991c3/download/2013_personale_determinato.csv",
+  "titolo": "2013 Personale a tempo determinato"
+ },
+ "2013-diritto-allo-studio-universitario-dsu-regionale/2013_personale_indeterminato_rett20170807.csv": {
+  "modificato": "2017-08-07T09:47:26.579006",
+  "righe": 366,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/47b15bed-8b26-44aa-a35c-911213d1a4db/resource/4cd3d52e-b718-4c2c-9b93-3a3146b69e98/download/2013_personale_indeterminato_rett20170807.csv",
+  "titolo": "2013 Personale a tempo indeterminato"
+ },
+ "2013-diritto-allo-studio-universitario-dsu-regionale/2013_spesa_rett20180104.csv": {
+  "modificato": "2018-01-04T11:22:31.106340",
+  "righe": 3468,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/47b15bed-8b26-44aa-a35c-911213d1a4db/resource/839862e1-5413-4d0a-be8c-7ee77acc7494/download/2013_spesa_rett20180104.csv",
+  "titolo": "2013 Spesa per interventi"
+ },
+ "2014-collegi-universitari/2014_collegi_alloggi_mense_rett20170807.csv": {
+  "modificato": "2017-08-07T10:29:09.096909",
+  "righe": 80,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a3078d59-0841-447a-8895-dbdfc844ff30/resource/1ef4cdf1-d2f1-416a-9e73-9208e1422f9f/download/2014_collegi_alloggi_mense_rett20170807.csv",
+  "titolo": "2014 Collegi Alloggi e mense"
+ },
+ "2014-collegi-universitari/2014_collegi_interventi.csv": {
+  "modificato": "2017-04-14T13:20:43.410133",
+  "righe": 672,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a3078d59-0841-447a-8895-dbdfc844ff30/resource/b7f8242d-8fee-4118-9665-5a76c6409a58/download/2014_collegi_interventi.csv",
+  "titolo": "2014 Collegi Numero di interventi"
+ },
+ "2014-collegi-universitari/2014_collegi_pasti_erogati_rett20170807.csv": {
+  "modificato": "2017-08-07T10:29:38.005112",
+  "righe": 64,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a3078d59-0841-447a-8895-dbdfc844ff30/resource/15501f1d-15f6-46c6-8cff-687c9d72ca2e/download/2014_collegi_pasti_erogati_rett20170807.csv",
+  "titolo": "2014 Collegi Pasti erogati"
+ },
+ "2014-collegi-universitari/2014_collegi_personale_determinato_rett20170807.csv": {
+  "modificato": "2017-08-07T10:28:41.080539",
+  "righe": 333,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a3078d59-0841-447a-8895-dbdfc844ff30/resource/b74cd549-63f9-437b-a21b-671ec5f3616e/download/2014_collegi_personale_determinato_rett20170807.csv",
+  "titolo": "2014 Collegi Personale a tempo determinato"
+ },
+ "2014-collegi-universitari/2014_collegi_personale_indeterminato_rett20170807.csv": {
+  "modificato": "2017-08-07T10:28:09.912402",
+  "righe": 56,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a3078d59-0841-447a-8895-dbdfc844ff30/resource/287cca31-8703-40ce-bb30-7d96186f0177/download/2014_collegi_personale_indeterminato_rett20170807.csv",
+  "titolo": "2014 Collegi Personale a tempo indeterminato"
+ },
+ "2014-collegi-universitari/2014_collegi_spesa.csv": {
+  "modificato": "2018-01-04T11:37:14.897517",
+  "righe": 352,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a3078d59-0841-447a-8895-dbdfc844ff30/resource/a61e42f7-5d1c-4b41-b67b-195c9e6ccf7b/download/2014_collegi_spesa.csv",
+  "titolo": "2014 Collegi Spesa per interventi"
+ },
  "2014-contribuzione-e-interventi-atenei/2014_atenei_classi_contribuzione.csv": {
   "modificato": "2017-09-04T08:47:35.965298",
   "righe": 3072,
@@ -312,6 +815,406 @@
   ],
   "fonte": "https://dati-ustat.mur.gov.it/dataset/9ed5dee4-38ad-4c49-a84b-763fc4114e20/resource/d39f8fec-6649-4a32-9305-ef06ad40dd11/download/2014_atenei_strutture.csv",
   "titolo": "2014 strutture atenei"
+ },
+ "2014-diritto-allo-studio-universitario-dsu-regionale/2014_alloggi_mense_rett20170807.csv": {
+  "modificato": "2017-08-07T09:41:13.707056",
+  "righe": 630,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9c0236ce-da23-4ec7-936f-0e81bbed7a13/resource/0d2e1e01-3370-4b72-969c-8f1a1757986b/download/2014_alloggi_mense_rett20170807.csv",
+  "titolo": "2014 Alloggi e mense"
+ },
+ "2014-diritto-allo-studio-universitario-dsu-regionale/2014_interventi_rett20170803.csv": {
+  "modificato": "2017-08-03T12:17:00.608462",
+  "righe": 7454,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9c0236ce-da23-4ec7-936f-0e81bbed7a13/resource/1b98046a-c4f5-4c88-94f5-2ad468ac870e/download/2014_interventi_rett20170803.csv",
+  "titolo": "2014 Numero di interventi"
+ },
+ "2014-diritto-allo-studio-universitario-dsu-regionale/2014_pasti_erogati_rett20170807.csv": {
+  "modificato": "2017-08-07T09:40:43.933036",
+  "righe": 283,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9c0236ce-da23-4ec7-936f-0e81bbed7a13/resource/cb1d38ec-583f-4e85-9a2d-d19f3e3a55b9/download/2014_pasti_erogati_rett20170807.csv",
+  "titolo": "2014 Pasti erogati"
+ },
+ "2014-diritto-allo-studio-universitario-dsu-regionale/2014_personale_determinato_rett20170807.csv": {
+  "modificato": "2017-08-07T09:39:53.338975",
+  "righe": 351,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9c0236ce-da23-4ec7-936f-0e81bbed7a13/resource/74b13eea-2eca-40ac-98eb-e1a01ba16215/download/2014_personale_determinato_rett20170807.csv",
+  "titolo": "2014 Personale a tempo determinato"
+ },
+ "2014-diritto-allo-studio-universitario-dsu-regionale/2014_personale_indeterminato_rett20170807.csv": {
+  "modificato": "2017-08-07T09:40:18.987193",
+  "righe": 351,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9c0236ce-da23-4ec7-936f-0e81bbed7a13/resource/8f19c3f0-cb27-465f-b23d-0473d2d99b14/download/2014_personale_indeterminato_rett20170807.csv",
+  "titolo": "2014 Personale a tempo indeterminato"
+ },
+ "2014-diritto-allo-studio-universitario-dsu-regionale/2014_spesa_rett20170803.csv": {
+  "modificato": "2017-08-03T12:16:32.689738",
+  "righe": 3469,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/9c0236ce-da23-4ec7-936f-0e81bbed7a13/resource/f4c8350f-2f2c-4d6b-a1a5-f41a60c57ccd/download/2014_spesa_rett20170803.csv",
+  "titolo": "2014 Spesa per interventi"
+ },
+ "2015-collegi-universitari/2015_collegi_alloggi_mense_rett20170807.csv": {
+  "modificato": "2017-08-07T10:30:30.981675",
+  "righe": 80,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/409fdb52-8039-468e-8033-b33d27c91e66/resource/868e7d1a-2bb2-420e-9454-cbb179fa29fd/download/2015_collegi_alloggi_mense_rett20170807.csv",
+  "titolo": "2015 Collegi Alloggi e mense"
+ },
+ "2015-collegi-universitari/2015_collegi_interventi.csv": {
+  "modificato": "2017-04-14T13:10:43.577191",
+  "righe": 672,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/409fdb52-8039-468e-8033-b33d27c91e66/resource/dfb53ef9-b927-41f3-b695-4b21cfd5df67/download/2015_collegi_interventi.csv",
+  "titolo": "2015 Collegi Numero di interventi"
+ },
+ "2015-collegi-universitari/2015_collegi_pasti_erogati_rett20170807.csv": {
+  "modificato": "2017-08-07T10:31:56.829291",
+  "righe": 64,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/409fdb52-8039-468e-8033-b33d27c91e66/resource/223996df-ddce-44c7-9e87-8a0026aa26be/download/2015_collegi_pasti_erogati_rett20170807.csv",
+  "titolo": "2015 Collegi Pasti erogati"
+ },
+ "2015-collegi-universitari/2015_collegi_personale_determinato_rett20170807.csv": {
+  "modificato": "2017-08-07T10:31:30.669323",
+  "righe": 334,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/409fdb52-8039-468e-8033-b33d27c91e66/resource/5586b601-8704-46f0-84af-6ff100d73012/download/2015_collegi_personale_determinato_rett20170807.csv",
+  "titolo": "2015 Collegi Personale a tempo determinato"
+ },
+ "2015-collegi-universitari/2015_collegi_personale_indeterminato_rett20170807.csv": {
+  "modificato": "2017-08-07T10:31:04.210327",
+  "righe": 56,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/409fdb52-8039-468e-8033-b33d27c91e66/resource/00aa8449-23b5-4108-9b16-daf00c53f2fc/download/2015_collegi_personale_indeterminato_rett20170807.csv",
+  "titolo": "2015 Collegi Personale a tempo indeterminato"
+ },
+ "2015-collegi-universitari/2015_collegi_spesa_20180104.csv": {
+  "modificato": "2018-01-04T11:41:54.596305",
+  "righe": 352,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/409fdb52-8039-468e-8033-b33d27c91e66/resource/cf62c0b1-6e9c-4396-be1c-3ebcb5ff6096/download/2015_collegi_spesa_20180104.csv",
+  "titolo": "2015 Collegi Spesa per interventi"
+ },
+ "2015-diritto-allo-studio-universitario-dsu-regionale/2015_alloggi_mense_rett20170807.csv": {
+  "modificato": "2018-05-31T06:56:28.843949",
+  "righe": 639,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8fbf6192-ea6e-4b04-a526-53229ab8f095/resource/d47383a0-af02-4e1c-a06e-6d01007d8939/download/2015_alloggi_mense_rett20170807.csv",
+  "titolo": "2015 Alloggi e mense"
+ },
+ "2015-diritto-allo-studio-universitario-dsu-regionale/2015_interventi_rett20170803.csv": {
+  "modificato": "2017-08-03T12:15:07.445462",
+  "righe": 6457,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8fbf6192-ea6e-4b04-a526-53229ab8f095/resource/428c6ede-be74-4fce-95eb-d3b4a25455e4/download/2015_interventi_rett20170803.csv",
+  "titolo": "2015 Numero di interventi"
+ },
+ "2015-diritto-allo-studio-universitario-dsu-regionale/2015_pasti_erogati_rett20170807.csv": {
+  "modificato": "2017-08-07T09:07:27.252047",
+  "righe": 284,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8fbf6192-ea6e-4b04-a526-53229ab8f095/resource/6a2d80a2-5ff7-4c84-b1bc-71fb43370178/download/2015_pasti_erogati_rett20170807.csv",
+  "titolo": "2015 Pasti erogati"
+ },
+ "2015-diritto-allo-studio-universitario-dsu-regionale/2015_personale_determinato_rett20170807.csv": {
+  "modificato": "2017-08-07T09:06:21.416655",
+  "righe": 351,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8fbf6192-ea6e-4b04-a526-53229ab8f095/resource/6a0d70e8-80be-4389-9d9a-c54a0fd5f7bd/download/2015_personale_determinato_rett20170807.csv",
+  "titolo": "2015 Personale a tempo determinato"
+ },
+ "2015-diritto-allo-studio-universitario-dsu-regionale/2015_personale_indeterminato_rett20170807.csv": {
+  "modificato": "2017-08-07T09:06:53.974860",
+  "righe": 351,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8fbf6192-ea6e-4b04-a526-53229ab8f095/resource/18391b16-9be6-481b-a3c8-59ee88135972/download/2015_personale_indeterminato_rett20170807.csv",
+  "titolo": "2015 Personale a tempo indeterminato"
+ },
+ "2015-diritto-allo-studio-universitario-dsu-regionale/2015_spesa_rett20170803.csv": {
+  "modificato": "2017-08-03T12:14:04.705325",
+  "righe": 3470,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8fbf6192-ea6e-4b04-a526-53229ab8f095/resource/82f4b729-e9f8-4cfd-84b9-52bf1e23ca76/download/2015_spesa_rett20170803.csv",
+  "titolo": "2015 Spesa per interventi"
+ },
+ "2016-collegi-universitari/2016_collegi_alloggi_mense_rett20170807.csv": {
+  "modificato": "2017-08-07T09:57:35.943177",
+  "righe": 80,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/15b483ad-c8d2-4161-a7c1-8baf7edd7bfa/resource/7ef853f9-f45c-4d8e-9077-ca3aa25b4550/download/2016_collegi_alloggi_mense_rett20170807.csv",
+  "titolo": "2016 Collegi Alloggi e mense"
+ },
+ "2016-collegi-universitari/2016_collegi_interventi.csv": {
+  "modificato": "2017-03-01T11:24:40.227794",
+  "righe": 672,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/15b483ad-c8d2-4161-a7c1-8baf7edd7bfa/resource/e631bb7c-b77e-48cc-85eb-1e7c7977d664/download/2016_collegi_interventi.csv",
+  "titolo": "2016 Collegi Numero di interventi"
+ },
+ "2016-collegi-universitari/2016_collegi_pasti_erogati_rett20170807.csv": {
+  "modificato": "2017-08-07T09:58:02.586173",
+  "righe": 64,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/15b483ad-c8d2-4161-a7c1-8baf7edd7bfa/resource/7e45f77f-09ff-43f8-82fc-c18fef8639c2/download/2016_collegi_pasti_erogati_rett20170807.csv",
+  "titolo": "2016 Collegi Pasti erogati"
+ },
+ "2016-collegi-universitari/2016_collegi_personale_determinato_rett20170807.csv": {
+  "modificato": "2017-08-07T09:59:06.156565",
+  "righe": 335,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/15b483ad-c8d2-4161-a7c1-8baf7edd7bfa/resource/215643b1-97df-4519-9e5f-3615688e12bc/download/2016_collegi_personale_determinato_rett20170807.csv",
+  "titolo": "2016 Collegi Personale a tempo determinato"
+ },
+ "2016-collegi-universitari/2016_collegi_personale_indeterminato_rett20170807.csv": {
+  "modificato": "2017-08-07T09:58:33.988740",
+  "righe": 56,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/15b483ad-c8d2-4161-a7c1-8baf7edd7bfa/resource/64544322-c436-4b79-ad2d-eedabf1252bf/download/2016_collegi_personale_indeterminato_rett20170807.csv",
+  "titolo": "2016 Collegi Personale a tempo indeterminato"
+ },
+ "2016-collegi-universitari/2016_collegi_spesa.csv": {
+  "modificato": "2017-03-01T11:25:14.928271",
+  "righe": 352,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/15b483ad-c8d2-4161-a7c1-8baf7edd7bfa/resource/4e9d469c-80aa-40cc-99ac-8b7bbdb83380/download/2016_collegi_spesa.csv",
+  "titolo": "2016 Collegi Spesa per interventi"
  },
  "2016-contribuzione-e-interventi-atenei/2016_atenei_classi_contribuzione.csv": {
   "modificato": "2018-03-23T09:39:11.891164",
@@ -456,6 +1359,206 @@
   "fonte": "https://dati-ustat.mur.gov.it/dataset/b33ffa46-f712-4621-bc41-18884e868a37/resource/891629cd-47df-4b7e-b816-45e1a6044da2/download/2016_atenei_strutture.csv",
   "titolo": "2016 strutture atenei"
  },
+ "2016-diritto-allo-studio-universitario-dsu-regionale/2016_dsu_alloggi_mense_rett20170807.csv": {
+  "modificato": "2017-08-07T08:47:10.306744",
+  "righe": 639,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8f1167b5-8671-417f-b765-1b6448a7fc80/resource/d5f4877f-9b50-44cb-9f48-4f5d3a080293/download/2016_dsu_alloggi_mense_rett20170807.csv",
+  "titolo": "2016 Alloggi e mense"
+ },
+ "2016-diritto-allo-studio-universitario-dsu-regionale/2016_dsu_interventi_rett20170803.csv": {
+  "modificato": "2017-08-03T12:12:22.317589",
+  "righe": 7456,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8f1167b5-8671-417f-b765-1b6448a7fc80/resource/cce602b9-2edb-42b5-b578-033aa0fddec2/download/2016_dsu_interventi_rett20170803.csv",
+  "titolo": "2016 Numero di interventi"
+ },
+ "2016-diritto-allo-studio-universitario-dsu-regionale/2016_dsu_pasti_erogati_rett20170807.csv": {
+  "modificato": "2017-08-07T08:48:01.232671",
+  "righe": 284,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8f1167b5-8671-417f-b765-1b6448a7fc80/resource/23dfac06-0699-4947-b1d2-178a3292842b/download/2016_dsu_pasti_erogati_rett20170807.csv",
+  "titolo": "2016 Pasti erogati"
+ },
+ "2016-diritto-allo-studio-universitario-dsu-regionale/2016_dsu_personale_determinato_rett20170807.csv": {
+  "modificato": "2017-08-07T08:51:13.284393",
+  "righe": 336,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8f1167b5-8671-417f-b765-1b6448a7fc80/resource/c3f7687c-3941-44a1-9fd4-87f339fe6be1/download/2016_dsu_personale_determinato_rett20170807.csv",
+  "titolo": "2016 Personale a tempo determinato"
+ },
+ "2016-diritto-allo-studio-universitario-dsu-regionale/2016_dsu_personale_indeterminato_rett20170807.csv": {
+  "modificato": "2017-08-07T08:48:47.116242",
+  "righe": 336,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8f1167b5-8671-417f-b765-1b6448a7fc80/resource/10ee5973-1230-4ef4-a7a9-810ac6779483/download/2016_dsu_personale_indeterminato_rett20170807.csv",
+  "titolo": "2016 Personale a tempo indeterminato"
+ },
+ "2016-diritto-allo-studio-universitario-dsu-regionale/2016_dsu_spesa_rett20170803.csv": {
+  "modificato": "2017-08-03T12:10:54.394681",
+  "righe": 3470,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/8f1167b5-8671-417f-b765-1b6448a7fc80/resource/52b1b27b-341c-480c-873e-12e4e28b08da/download/2016_dsu_spesa_rett20170803.csv",
+  "titolo": "2016 Spesa per interventi"
+ },
+ "2017-collegi-universitari/2017_collegi_alloggi_mense.csv": {
+  "modificato": "2018-02-09T09:35:52.471661",
+  "righe": 80,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/091e2613-d4ef-4933-b9b7-56dc392c0f96/resource/5d1b4c08-f4ab-4a9d-9e3d-00a350887bc0/download/2017_collegi_alloggi_mense.csv",
+  "titolo": "2017 Collegi Alloggi e mense"
+ },
+ "2017-collegi-universitari/2017_collegi_interventi_rett20190219.csv": {
+  "modificato": "2019-02-19T10:11:47.465417",
+  "righe": 672,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/091e2613-d4ef-4933-b9b7-56dc392c0f96/resource/d11604fa-9cf6-40de-86df-b5150a3dd1ae/download/2017_collegi_interventi_rett20190219.csv",
+  "titolo": "2017 Collegi Numero di interventi"
+ },
+ "2017-collegi-universitari/2017_collegi_pasti_erogati.csv": {
+  "modificato": "2018-02-09T09:42:03.092537",
+  "righe": 64,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/091e2613-d4ef-4933-b9b7-56dc392c0f96/resource/d6a9dee6-0df9-4f6a-8df1-1a1c999738ed/download/2017_collegi_pasti_erogati.csv",
+  "titolo": "2017 Collegi Pasti erogati"
+ },
+ "2017-collegi-universitari/2017_collegi_personale_determinato.csv": {
+  "modificato": "2018-02-09T09:39:57.341571",
+  "righe": 80,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/091e2613-d4ef-4933-b9b7-56dc392c0f96/resource/80fe8ba5-7cc3-4dc2-91c0-bcfc4c6d0d8b/download/2017_collegi_personale_determinato.csv",
+  "titolo": "2017 Collegi Personale a tempo determinato"
+ },
+ "2017-collegi-universitari/2017_collegi_personale_indeterminato.csv": {
+  "modificato": "2018-02-09T09:39:19.539642",
+  "righe": 56,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/091e2613-d4ef-4933-b9b7-56dc392c0f96/resource/2723e9bf-a2f5-42da-8e94-e4187a512693/download/2017_collegi_personale_indeterminato.csv",
+  "titolo": "2017 Collegi Personale a tempo indeterminato"
+ },
+ "2017-collegi-universitari/2017_collegi_spesa.csv": {
+  "modificato": "2018-02-15T13:14:53.978249",
+  "righe": 352,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/091e2613-d4ef-4933-b9b7-56dc392c0f96/resource/f70bf9c1-f650-4f13-bb8f-e8d7e6b3d774/download/2017_collegi_spesa.csv",
+  "titolo": "2017 Collegi Spesa per interventi"
+ },
  "2017-contribuzione-e-interventi-atenei/2017_atenei_classi_contribuzione.csv": {
   "modificato": "2018-05-28T14:24:39.548664",
   "righe": 3104,
@@ -598,6 +1701,226 @@
   ],
   "fonte": "https://dati-ustat.mur.gov.it/dataset/b6708473-6c15-451e-9c25-ee5a67322268/resource/ee6d9bc5-69e2-4c32-a650-4d0d99ae4bd4/download/2017_atenei_strutture.csv",
   "titolo": "2017 Strutture atenei"
+ },
+ "2017-diritto-allo-studio-universitario-dsu-regionale/2017_dsu_alloggi_mense.csv": {
+  "modificato": "2018-02-15T09:37:10.587749",
+  "righe": 639,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f2d9bc3b-a4e6-4bc1-8e61-836351152166/resource/64b72751-5f77-461c-a513-3c2faca7a061/download/2017_dsu_alloggi_mense.csv",
+  "titolo": "2017 Alloggi e mense"
+ },
+ "2017-diritto-allo-studio-universitario-dsu-regionale/2017_dsu_interventi.csv": {
+  "modificato": "2018-04-13T13:35:50.879985",
+  "righe": 7696,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f2d9bc3b-a4e6-4bc1-8e61-836351152166/resource/2b13eb6a-cf60-43c2-8f1c-c368064585bb/download/2017_dsu_interventi.csv",
+  "titolo": "2017 Numero di interventi"
+ },
+ "2017-diritto-allo-studio-universitario-dsu-regionale/2017_dsu_pasti_erogati.csv": {
+  "modificato": "2018-02-15T09:37:39.978318",
+  "righe": 283,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f2d9bc3b-a4e6-4bc1-8e61-836351152166/resource/95088a0a-6870-4b1f-a06e-55522b6104b3/download/2017_dsu_pasti_erogati.csv",
+  "titolo": "2017 Pasti erogati"
+ },
+ "2017-diritto-allo-studio-universitario-dsu-regionale/2017_dsu_personale_determinato.csv": {
+  "modificato": "2018-02-15T09:39:14.000797",
+  "righe": 336,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f2d9bc3b-a4e6-4bc1-8e61-836351152166/resource/a3d751ad-4f9f-4e71-a78b-c3da6b580a9f/download/2017_dsu_personale_determinato.csv",
+  "titolo": "2017 Personale a tempo determinato"
+ },
+ "2017-diritto-allo-studio-universitario-dsu-regionale/2017_dsu_personale_indeterminato.csv": {
+  "modificato": "2018-02-15T09:38:31.264270",
+  "righe": 351,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f2d9bc3b-a4e6-4bc1-8e61-836351152166/resource/5565909d-a13d-4915-84c2-2d3e5d6d8114/download/2017_dsu_personale_indeterminato.csv",
+  "titolo": "2017 Personale a tempo indeterminato"
+ },
+ "2017-diritto-allo-studio-universitario-dsu-regionale/2017_dsu_spesa_20200214.csv": {
+  "modificato": "2020-02-14T11:34:46.067479",
+  "righe": 3582,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f2d9bc3b-a4e6-4bc1-8e61-836351152166/resource/5bb0ff78-f60e-4e30-b237-7791dff940c2/download/2017_dsu_spesa_20200214.csv",
+  "titolo": "2017 Spesa per interventi"
+ },
+ "2018-collegi-universitari/2018_collegi_alloggi_comune.csv": {
+  "modificato": "2019-07-23T13:15:25.830865",
+  "righe": 28,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/c1024472-35e6-444d-9cb9-26dfbe63b917/resource/e7b00ec9-e6e2-4af8-a03b-e95e793b164c/download/2018_collegi_alloggi_comune.csv",
+  "titolo": "2018 Collegi Alloggi per comune"
+ },
+ "2018-collegi-universitari/2018_collegi_alloggi_mense.csv": {
+  "modificato": "2019-07-23T13:11:56.821459",
+  "righe": 79,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/c1024472-35e6-444d-9cb9-26dfbe63b917/resource/bb3859c2-ffe1-4ce8-8980-43a4608a8c47/download/2018_collegi_alloggi_mense.csv",
+  "titolo": "2018 Collegi Alloggi e mense"
+ },
+ "2018-collegi-universitari/2018_collegi_interventi_20200212.csv": {
+  "modificato": "2020-02-12T11:54:39.574089",
+  "righe": 630,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/c1024472-35e6-444d-9cb9-26dfbe63b917/resource/707789df-28fb-4d4c-a6e4-70ddae3330f7/download/2018_collegi_interventi_20200212.csv",
+  "titolo": "2018 Collegi Numero di interventi"
+ },
+ "2018-collegi-universitari/2018_collegi_pasti_erogati.csv": {
+  "modificato": "2019-07-23T13:12:24.820400",
+  "righe": 63,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/c1024472-35e6-444d-9cb9-26dfbe63b917/resource/310c37a7-b28e-432b-8d10-1e3ff1d1df59/download/2018_collegi_pasti_erogati.csv",
+  "titolo": "2018 Collegi Pasti erogati"
+ },
+ "2018-collegi-universitari/2018_collegi_personale_determinato.csv": {
+  "modificato": "2019-03-26T09:35:48.682035",
+  "righe": 333,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/c1024472-35e6-444d-9cb9-26dfbe63b917/resource/8cdc3e27-c0f1-49ea-98b5-795edf86a1fe/download/2018_collegi_personale_determinato.csv",
+  "titolo": "2018 Collegi Personale a tempo determinato"
+ },
+ "2018-collegi-universitari/2018_collegi_personale_indeterminato.csv": {
+  "modificato": "2019-03-26T09:35:05.737834",
+  "righe": 56,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO",
+   "",
+   ""
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/c1024472-35e6-444d-9cb9-26dfbe63b917/resource/4ffe55ba-5547-4c68-9443-b74321865551/download/2018_collegi_personale_indeterminato.csv",
+  "titolo": "2018 Collegi Personale a tempo indeterminato"
+ },
+ "2018-collegi-universitari/2018_collegi_spesa.csv": {
+  "modificato": "2019-04-01T10:11:41.683370",
+  "righe": 351,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/c1024472-35e6-444d-9cb9-26dfbe63b917/resource/8bf7dc36-48e5-4737-86f7-9b3d4faa65e5/download/2018_collegi_spesa.csv",
+  "titolo": "2018 Collegi Spesa per interventi"
  },
  "2018-contribuzione-e-interventi-atenei/2018_atenei_classi_contribuzione.csv": {
   "modificato": "2019-06-07T06:49:28.449987",
@@ -742,6 +2065,241 @@
   "fonte": "https://dati-ustat.mur.gov.it/dataset/6f7a1f74-bcd1-423a-9a13-cd5cde2ac4ca/resource/a64c8e15-597c-4aff-949d-84a745d33424/download/2018_atenei_strutture.csv",
   "titolo": "2018 Strutture atenei"
  },
+ "2018-diritto-allo-studio-universitario-dsu-regionale/2018_dsu_alloggi_comune.csv": {
+  "modificato": "2019-04-18T12:34:18.989189",
+  "righe": 100,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/96194c27-bf44-47be-b16f-615527eb7efe/resource/c48db2d3-c43c-4947-86d6-4994fd4c2fb6/download/2018_dsu_alloggi_comune.csv",
+  "titolo": "2018 Alloggi per comune"
+ },
+ "2018-diritto-allo-studio-universitario-dsu-regionale/2018_dsu_alloggi_mense.csv": {
+  "modificato": "2019-04-01T09:28:33.963229",
+  "righe": 576,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/96194c27-bf44-47be-b16f-615527eb7efe/resource/c183a1f2-e69d-45f7-a21d-57f8a81e4153/download/2018_dsu_alloggi_mense.csv",
+  "titolo": "2018 Alloggi e mense"
+ },
+ "2018-diritto-allo-studio-universitario-dsu-regionale/2018_dsu_interventi_20200312.csv": {
+  "modificato": "2020-03-12T11:15:43.146890",
+  "righe": 8730,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/96194c27-bf44-47be-b16f-615527eb7efe/resource/cf7c2784-8b22-48cf-b750-149cd555744a/download/2018_dsu_interventi_20200312.csv",
+  "titolo": "2018 Numero di interventi"
+ },
+ "2018-diritto-allo-studio-universitario-dsu-regionale/2018_dsu_pasti_erogati.csv": {
+  "modificato": "2019-04-01T09:49:22.243583",
+  "righe": 256,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/96194c27-bf44-47be-b16f-615527eb7efe/resource/5ea0f9f6-5b72-4f57-8971-1fe69a027e41/download/2018_dsu_pasti_erogati.csv",
+  "titolo": "2018 Pasti erogati"
+ },
+ "2018-diritto-allo-studio-universitario-dsu-regionale/2018_dsu_personale_determinato_20200212.csv": {
+  "modificato": "2020-02-12T11:56:16.028674",
+  "righe": 336,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/96194c27-bf44-47be-b16f-615527eb7efe/resource/62e2091c-395b-4eea-af14-678cd4d06779/download/2018_dsu_personale_determinato_20200212.csv",
+  "titolo": "2018 Personale a tempo determinato"
+ },
+ "2018-diritto-allo-studio-universitario-dsu-regionale/2018_dsu_personale_indeterminato.csv": {
+  "modificato": "2019-04-01T09:31:36.586081",
+  "righe": 336,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/96194c27-bf44-47be-b16f-615527eb7efe/resource/a7b38fd5-e7e7-456d-a5ea-9d39507c0c74/download/2018_dsu_personale_indeterminato.csv",
+  "titolo": "2018 Personale a tempo indeterminato"
+ },
+ "2018-diritto-allo-studio-universitario-dsu-regionale/2018_dsu_spesa_rett20200312.csv": {
+  "modificato": "2020-03-12T11:16:35.302013",
+  "righe": 4074,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/96194c27-bf44-47be-b16f-615527eb7efe/resource/cdc018f4-4f3e-4a36-9717-dd82921fa00d/download/2018_dsu_spesa_rett20200312.csv",
+  "titolo": "2018 Spesa per interventi"
+ },
+ "2019-collegi-universitari/2019_collegi_alloggi_comune.csv": {
+  "modificato": "2020-02-03T09:10:12.494178",
+  "righe": 29,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6cdcdb8e-0328-49b2-a9a9-202dde7895aa/resource/2a892567-4f8f-4bb4-b333-18a0a15e8af1/download/2019_collegi_alloggi_comune.csv",
+  "titolo": "2019 Collegi Alloggi per comune"
+ },
+ "2019-collegi-universitari/2019_collegi_alloggi_mense.csv": {
+  "modificato": "2020-02-03T09:06:05.384341",
+  "righe": 78,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6cdcdb8e-0328-49b2-a9a9-202dde7895aa/resource/6549eead-7aa8-4ef0-9ac5-406c04781c23/download/2019_collegi_alloggi_mense.csv",
+  "titolo": "2019 Collegi Alloggi e mense"
+ },
+ "2019-collegi-universitari/2019_collegi_interventi.csv": {
+  "modificato": "2020-02-03T09:13:18.769783",
+  "righe": 672,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6cdcdb8e-0328-49b2-a9a9-202dde7895aa/resource/7a9fbc0f-64a8-40ed-8dc0-56f9f2183863/download/2019_collegi_interventi.csv",
+  "titolo": "2019 Collegi Numero di interventi"
+ },
+ "2019-collegi-universitari/2019_collegi_pasti_erogati.csv": {
+  "modificato": "2020-02-03T09:06:56.162589",
+  "righe": 62,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6cdcdb8e-0328-49b2-a9a9-202dde7895aa/resource/299d6dcf-6af6-4325-b7ae-77c842224de7/download/2019_collegi_pasti_erogati.csv",
+  "titolo": "2019 Collegi Pasti erogati"
+ },
+ "2019-collegi-universitari/2019_collegi_personale_determinato.csv": {
+  "modificato": "2020-02-03T09:08:19.281593",
+  "righe": 332,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6cdcdb8e-0328-49b2-a9a9-202dde7895aa/resource/a77bd0b5-3f76-461c-bc3e-8c46d7e94b81/download/2019_collegi_personale_determinato.csv",
+  "titolo": "2019 Collegi Personale a tempo determinato"
+ },
+ "2019-collegi-universitari/2019_collegi_personale_indeterminato.csv": {
+  "modificato": "2020-02-03T09:07:33.740884",
+  "righe": 60,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO",
+   "",
+   ""
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6cdcdb8e-0328-49b2-a9a9-202dde7895aa/resource/bd776651-7b89-41e4-b89b-abc7f87ecebe/download/2019_collegi_personale_indeterminato.csv",
+  "titolo": "2019 Collegi Personale a tempo indeterminato"
+ },
+ "2019-collegi-universitari/2019_collegi_spesa.csv": {
+  "modificato": "2020-02-03T09:08:55.966720",
+  "righe": 352,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/6cdcdb8e-0328-49b2-a9a9-202dde7895aa/resource/bd882ff3-2e5d-4648-896d-8843f5ae26c9/download/2019_collegi_spesa.csv",
+  "titolo": "2019 Collegi Spesa per interventi"
+ },
  "2019-contribuzione-e-interventi-atenei/2019_atenei_classi_contribuzione.csv": {
   "modificato": "2020-05-27T12:13:58.755540",
   "righe": 3136,
@@ -884,6 +2442,241 @@
   ],
   "fonte": "https://dati-ustat.mur.gov.it/dataset/7e1598d6-8f21-4400-9b8b-1dc410f85a8e/resource/d6d2bc77-0c1a-4015-ad22-e4645edcac57/download/2019_atenei_strutture.csv",
   "titolo": "2019 Strutture atenei"
+ },
+ "2019-diritto-allo-studio-universitario-dsu-regionale/2019_dsu_alloggi_comune.csv": {
+  "modificato": "2020-01-31T15:41:43.903817",
+  "righe": 101,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/da0c64a6-bdc5-42f6-a06d-8bca02c5bf88/resource/992edc27-ed46-4958-bd1c-6691ddf8298f/download/2019_dsu_alloggi_comune.csv",
+  "titolo": "2019 Alloggi per comune"
+ },
+ "2019-diritto-allo-studio-universitario-dsu-regionale/2019_dsu_alloggi_mense.csv": {
+  "modificato": "2020-02-14T15:28:07.317535",
+  "righe": 594,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/da0c64a6-bdc5-42f6-a06d-8bca02c5bf88/resource/06ba55c5-21d6-41d4-8d87-3d0a3fd2d3de/download/2019_dsu_alloggi_mense.csv",
+  "titolo": "2019 Alloggi e mense"
+ },
+ "2019-diritto-allo-studio-universitario-dsu-regionale/2019_dsu_interventi_20200312.csv": {
+  "modificato": "2020-03-12T11:10:41.095994",
+  "righe": 8728,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/da0c64a6-bdc5-42f6-a06d-8bca02c5bf88/resource/c868a8bb-b33e-4c7e-bdac-b91e64d582c6/download/2019_dsu_interventi_20200312.csv",
+  "titolo": "2019 Numero di interventi"
+ },
+ "2019-diritto-allo-studio-universitario-dsu-regionale/2019_dsu_pasti_erogati.csv": {
+  "modificato": "2020-01-31T15:40:51.397861",
+  "righe": 264,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/da0c64a6-bdc5-42f6-a06d-8bca02c5bf88/resource/d58abccf-0faa-4726-bfd3-23f1024dfdd4/download/2019_dsu_pasti_erogati.csv",
+  "titolo": "2019 Pasti erogati"
+ },
+ "2019-diritto-allo-studio-universitario-dsu-regionale/2019_dsu_personale_determinato.csv": {
+  "modificato": "2020-01-31T15:32:07.378964",
+  "righe": 336,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/da0c64a6-bdc5-42f6-a06d-8bca02c5bf88/resource/27507456-f9c0-4b85-829f-09d73bf2bf8d/download/2019_dsu_personale_determinato.csv",
+  "titolo": "2019 Personale a tempo determinato"
+ },
+ "2019-diritto-allo-studio-universitario-dsu-regionale/2019_dsu_personale_indeterminato.csv": {
+  "modificato": "2020-01-31T15:31:23.500281",
+  "righe": 336,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/da0c64a6-bdc5-42f6-a06d-8bca02c5bf88/resource/30022a2a-ddc3-4842-917f-2ab307aa6a7c/download/2019_dsu_personale_indeterminato.csv",
+  "titolo": "2019 Personale a tempo indeterminato"
+ },
+ "2019-diritto-allo-studio-universitario-dsu-regionale/2019_dsu_spesa_20200312.csv": {
+  "modificato": "2020-03-12T11:08:54.355408",
+  "righe": 4072,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/da0c64a6-bdc5-42f6-a06d-8bca02c5bf88/resource/600e464d-6205-4480-9341-2c1cf48bda55/download/2019_dsu_spesa_20200312.csv",
+  "titolo": "2019 Spesa per interventi"
+ },
+ "2020-collegi-universitari/2020_collegi_alloggi_comune.csv": {
+  "modificato": "2021-02-05T14:25:58.443003",
+  "righe": 29,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a9ddd109-d655-4c5d-a025-74ad1e2240f0/resource/1c9896cb-41d1-4e2c-adfc-a0b2b17cc689/download/2020_collegi_alloggi_comune.csv",
+  "titolo": "2020 Collegi Alloggi per comune"
+ },
+ "2020-collegi-universitari/2020_collegi_alloggi_mense.csv": {
+  "modificato": "2021-02-05T14:20:59.353850",
+  "righe": 80,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a9ddd109-d655-4c5d-a025-74ad1e2240f0/resource/4cd3a347-d898-4b52-836d-0f6e8b84f79e/download/2020_collegi_alloggi_mense.csv",
+  "titolo": "2020 Collegi Alloggi e mense"
+ },
+ "2020-collegi-universitari/2020_collegi_interventi.csv": {
+  "modificato": "2021-02-05T14:25:09.075572",
+  "righe": 735,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a9ddd109-d655-4c5d-a025-74ad1e2240f0/resource/ea0ceff5-8780-4a52-b09c-f71436005d8d/download/2020_collegi_interventi.csv",
+  "titolo": "2020 Collegi Numero di interventi"
+ },
+ "2020-collegi-universitari/2020_collegi_pasti_erogati.csv": {
+  "modificato": "2021-02-05T14:21:45.532534",
+  "righe": 64,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a9ddd109-d655-4c5d-a025-74ad1e2240f0/resource/94ce0492-081e-4e8a-8b0e-5f075ceaf0ac/download/2020_collegi_pasti_erogati.csv",
+  "titolo": "2020 Collegi Pasti erogati"
+ },
+ "2020-collegi-universitari/2020_collegi_personale_determinato.csv": {
+  "modificato": "2021-02-05T14:23:12.768376",
+  "righe": 331,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a9ddd109-d655-4c5d-a025-74ad1e2240f0/resource/625549c4-731a-4964-be38-a13c5613f8b1/download/2020_collegi_personale_determinato.csv",
+  "titolo": "2020 Collegi Personale a tempo determinato"
+ },
+ "2020-collegi-universitari/2020_collegi_personale_indeterminato.csv": {
+  "modificato": "2021-02-05T14:22:28.267085",
+  "righe": 64,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO",
+   "",
+   ""
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a9ddd109-d655-4c5d-a025-74ad1e2240f0/resource/d0f9e0f4-7161-4d32-bcda-b8bb9a44d208/download/2020_collegi_personale_indeterminato.csv",
+  "titolo": "2020 Collegi Personale a tempo indeterminato"
+ },
+ "2020-collegi-universitari/2020_collegi_spesa.csv": {
+  "modificato": "2021-02-05T14:23:56.632220",
+  "righe": 385,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/a9ddd109-d655-4c5d-a025-74ad1e2240f0/resource/76488b2e-3aa7-421a-8270-9763a2c5bc3b/download/2020_collegi_spesa.csv",
+  "titolo": "2020 Collegi Spesa per interventi"
  },
  "2020-contribuzione-e-interventi-atenei/2020_atenei_classi_contribuzione.csv": {
   "modificato": "2021-06-04T12:16:27.431787",
@@ -1028,6 +2821,241 @@
   "fonte": "https://dati-ustat.mur.gov.it/dataset/4ec564fc-10ba-4cf4-b29b-6ef8432590aa/resource/a44466ee-4d4e-4923-bf55-fddc94c15256/download/2020_atenei_strutture_rett_20240408.csv",
   "titolo": "2020 Strutture atenei"
  },
+ "2020-diritto-allo-studio-universitario-dsu-regionale/2020_dsu_alloggi_comune.csv": {
+  "modificato": "2021-02-05T13:58:27.889490",
+  "righe": 101,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7b903946-4d4b-42ee-9a5f-a7d34e96a34f/resource/fbced5d8-1ea3-4051-ac1a-d27df998ca3d/download/2020_dsu_alloggi_comune.csv",
+  "titolo": "2020 Alloggi per comune"
+ },
+ "2020-diritto-allo-studio-universitario-dsu-regionale/2020_dsu_alloggi_mense.csv": {
+  "modificato": "2021-04-21T10:53:12.278131",
+  "righe": 679,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7b903946-4d4b-42ee-9a5f-a7d34e96a34f/resource/39cf8e18-25ca-462b-be62-517ccf380089/download/2020_dsu_alloggi_mense.csv",
+  "titolo": "2020 Alloggi e mense"
+ },
+ "2020-diritto-allo-studio-universitario-dsu-regionale/2020_dsu_interventi_20210514.csv": {
+  "modificato": "2021-05-14T11:02:48.533349",
+  "righe": 8736,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7b903946-4d4b-42ee-9a5f-a7d34e96a34f/resource/6b4389eb-8bce-4ba1-ae7e-a32d86fc75d2/download/2020_dsu_interventi_20210514.csv",
+  "titolo": "2020 Numero di interventi"
+ },
+ "2020-diritto-allo-studio-universitario-dsu-regionale/2020_dsu_pasti_erogati.csv": {
+  "modificato": "2021-02-05T13:59:16.038789",
+  "righe": 272,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7b903946-4d4b-42ee-9a5f-a7d34e96a34f/resource/9ae27189-2d1a-4584-ba62-af38c489d8b8/download/2020_dsu_pasti_erogati.csv",
+  "titolo": "2020 Pasti erogati"
+ },
+ "2020-diritto-allo-studio-universitario-dsu-regionale/2020_dsu_personale_determinato.csv": {
+  "modificato": "2021-04-16T08:49:24.067991",
+  "righe": 336,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7b903946-4d4b-42ee-9a5f-a7d34e96a34f/resource/39898ad7-023b-4128-b5ef-f792b54cb2e9/download/2020_dsu_personale_determinato.csv",
+  "titolo": "2020 Personale a tempo determinato"
+ },
+ "2020-diritto-allo-studio-universitario-dsu-regionale/2020_dsu_personale_indeterminato.csv": {
+  "modificato": "2021-02-05T14:00:09.179185",
+  "righe": 336,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7b903946-4d4b-42ee-9a5f-a7d34e96a34f/resource/0d5c7542-1e71-482c-8dcb-fb8e07abe09f/download/2020_dsu_personale_indeterminato.csv",
+  "titolo": "2020 Personale a tempo indeterminato"
+ },
+ "2020-diritto-allo-studio-universitario-dsu-regionale/2020_dsu_spesa_20210514.csv": {
+  "modificato": "2021-05-14T11:03:13.925020",
+  "righe": 4072,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/7b903946-4d4b-42ee-9a5f-a7d34e96a34f/resource/4c5299e1-6b5c-43a0-bf07-0dc7f704919d/download/2020_dsu_spesa_20210514.csv",
+  "titolo": "2020 Spesa per interventi "
+ },
+ "2021-collegi-universitari/2021_collegi_alloggi_comune.csv": {
+  "modificato": "2022-01-24T12:02:44.387877",
+  "righe": 29,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b5982798-94d6-4ee8-af0b-c1c6fe4312b6/resource/f8c984ec-e2da-45e6-bef2-091a9651d8fc/download/2021_collegi_alloggi_comune.csv",
+  "titolo": "2021 Collegi Alloggi per comune"
+ },
+ "2021-collegi-universitari/2021_collegi_alloggi_mense.csv": {
+  "modificato": "2022-01-24T11:58:01.666552",
+  "righe": 80,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b5982798-94d6-4ee8-af0b-c1c6fe4312b6/resource/958ccf39-9f4f-4251-aa21-6e39457d9cb5/download/2021_collegi_alloggi_mense.csv",
+  "titolo": "2021 Collegi Alloggi e mense"
+ },
+ "2021-collegi-universitari/2021_collegi_interventi.csv": {
+  "modificato": "2022-01-24T12:01:59.414208",
+  "righe": 735,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b5982798-94d6-4ee8-af0b-c1c6fe4312b6/resource/83bf70e8-27f3-4e08-ae18-cb81e1bc590b/download/2021_collegi_interventi.csv",
+  "titolo": "2021 Collegi Numero di interventi"
+ },
+ "2021-collegi-universitari/2021_collegi_pasti_erogati.csv": {
+  "modificato": "2022-01-24T11:58:43.992424",
+  "righe": 64,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b5982798-94d6-4ee8-af0b-c1c6fe4312b6/resource/e936ed80-e976-43f5-9113-70a571fee035/download/2021_collegi_pasti_erogati.csv",
+  "titolo": "2021 Collegi Pasti erogati"
+ },
+ "2021-collegi-universitari/2021_collegi_personale_determinato.csv": {
+  "modificato": "2022-01-24T12:00:27.651158",
+  "righe": 330,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b5982798-94d6-4ee8-af0b-c1c6fe4312b6/resource/564abd80-f746-4d2c-9741-60ad54cbc78c/download/2021_collegi_personale_determinato.csv",
+  "titolo": "2021 Collegi Personale a tempo determinato"
+ },
+ "2021-collegi-universitari/2021_collegi_personale_indeterminato.csv": {
+  "modificato": "2022-01-24T11:59:30.919519",
+  "righe": 64,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO",
+   "",
+   ""
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b5982798-94d6-4ee8-af0b-c1c6fe4312b6/resource/0ebd7d7c-a04b-4233-9099-9634c53e543c/download/2021_collegi_personale_indeterminato.csv",
+  "titolo": "2021 Collegi Personale a tempo indeterminato"
+ },
+ "2021-collegi-universitari/2021_collegi_spesa.csv": {
+  "modificato": "2022-01-24T12:01:12.075548",
+  "righe": 385,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b5982798-94d6-4ee8-af0b-c1c6fe4312b6/resource/0a44caaf-79e5-4f0a-b6d4-4ed033bd46eb/download/2021_collegi_spesa.csv",
+  "titolo": "2021 Collegi Spesa per interventi"
+ },
  "2021-contribuzione-e-interventi-atenei/2021_atenei_classi_contribuzione.csv": {
   "modificato": "2022-05-04T11:03:59.302113",
   "righe": 3136,
@@ -1155,6 +3183,239 @@
   ],
   "fonte": "https://dati-ustat.mur.gov.it/dataset/255b2ab8-2711-4656-b409-30ae74b238bd/resource/c671a208-4103-4d7f-9c4a-fc7db3992e42/download/2021_atenei_strutture_rett_20240408.csv",
   "titolo": "2021 Strutture atenei"
+ },
+ "2021-diritto-allo-studio-universitario-dsu-regionale/2021_dsu_alloggi_comune.csv": {
+  "modificato": "2022-01-24T11:36:36.732786",
+  "righe": 100,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63881a93-b9fe-4a49-af75-e114995def75/resource/dba24a8b-93f7-45a4-abce-182b1e0f0b4c/download/2021_dsu_alloggi_comune.csv",
+  "titolo": "2021 Alloggi per comune"
+ },
+ "2021-diritto-allo-studio-universitario-dsu-regionale/2021_dsu_alloggi_mense.csv": {
+  "modificato": "2023-03-03T07:47:03.962037",
+  "righe": 680,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63881a93-b9fe-4a49-af75-e114995def75/resource/fcb64fc3-c9ec-4217-a137-dbba4fa06560/download/2021_dsu_alloggi_mense.csv",
+  "titolo": "2021 Alloggi e mense"
+ },
+ "2021-diritto-allo-studio-universitario-dsu-regionale/2021_dsu_interventi_rett20230224.csv": {
+  "modificato": "2023-02-24T10:23:16.952585",
+  "righe": 8736,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63881a93-b9fe-4a49-af75-e114995def75/resource/8ac6c1e3-45dd-4347-af74-a8ccc07906d2/download/2021_dsu_interventi_rett20230224.csv",
+  "titolo": "2021 Numero di interventi"
+ },
+ "2021-diritto-allo-studio-universitario-dsu-regionale/2021_dsu_pasti_erogati_rett20230303.csv": {
+  "modificato": "2023-03-03T07:47:37.785936",
+  "righe": 272,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63881a93-b9fe-4a49-af75-e114995def75/resource/6c97ea8b-a746-4ecd-9dce-4aaf3964d5dc/download/2021_dsu_pasti_erogati_rett20230303.csv",
+  "titolo": "2021 Pasti erogati"
+ },
+ "2021-diritto-allo-studio-universitario-dsu-regionale/2021_dsu_personale_determinato.csv": {
+  "modificato": "2023-06-06T10:37:02.588647",
+  "righe": 336,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63881a93-b9fe-4a49-af75-e114995def75/resource/4e16b4bf-2a4f-48e1-9ca0-aec9814ff9ec/download/2021_dsu_personale_determinato.csv",
+  "titolo": "2021 Personale a tempo determinato"
+ },
+ "2021-diritto-allo-studio-universitario-dsu-regionale/2021_dsu_personale_indeterminato.csv": {
+  "modificato": "2022-01-24T11:46:19.724736",
+  "righe": 336,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63881a93-b9fe-4a49-af75-e114995def75/resource/8e4391a0-d94a-4e41-b6e1-3258af9f4fdf/download/2021_dsu_personale_indeterminato.csv",
+  "titolo": "2021 Personale a tempo indeterminato"
+ },
+ "2021-diritto-allo-studio-universitario-dsu-regionale/2021_dsu_spesa_rett20221130.csv": {
+  "modificato": "2022-11-30T11:12:25.396300",
+  "righe": 4072,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/63881a93-b9fe-4a49-af75-e114995def75/resource/93493e55-63d8-4c08-a6b7-87ad3c781a22/download/2021_dsu_spesa_rett20221130.csv",
+  "titolo": "2021 Spesa per interventi "
+ },
+ "2022-collegi-universitari/2022_collegi_alloggi_comune.csv": {
+  "modificato": "2023-01-16T09:44:15.073033",
+  "righe": 30,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/34af4fd6-dfd9-4230-8985-308cbbb83a30/resource/7ec9ff0f-133f-4fd7-b39e-865f07bf5f40/download/2022_collegi_alloggi_comune.csv",
+  "titolo": "2022 Collegi Alloggi per comune"
+ },
+ "2022-collegi-universitari/2022_collegi_alloggi_mense.csv": {
+  "modificato": "2023-01-16T09:40:08.964754",
+  "righe": 85,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/34af4fd6-dfd9-4230-8985-308cbbb83a30/resource/a73ca325-d690-48e8-9217-8fc0d2ff1658/download/2022_collegi_alloggi_mense.csv",
+  "titolo": "2022 Collegi Alloggi e mense"
+ },
+ "2022-collegi-universitari/2022_collegi_interventi.csv": {
+  "modificato": "2023-01-16T09:43:39.814418",
+  "righe": 777,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/34af4fd6-dfd9-4230-8985-308cbbb83a30/resource/317e22aa-f370-4892-95ef-34c34377bec5/download/2022_collegi_interventi.csv",
+  "titolo": "2022 Collegi Numero di interventi"
+ },
+ "2022-collegi-universitari/2022_collegi_pasti_erogati.csv": {
+  "modificato": "2023-01-16T09:40:44.483881",
+  "righe": 68,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/34af4fd6-dfd9-4230-8985-308cbbb83a30/resource/514fe4f2-6518-4a76-bf67-4a96e8b524db/download/2022_collegi_pasti_erogati.csv",
+  "titolo": "2022 Collegi Pasti erogati"
+ },
+ "2022-collegi-universitari/2022_collegi_personale_determinato.csv": {
+  "modificato": "2023-01-16T09:41:53.464672",
+  "righe": 328,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/34af4fd6-dfd9-4230-8985-308cbbb83a30/resource/cd3d5690-5bbc-4e3a-b9c6-8d5636ae4b8d/download/2022_collegi_personale_determinato.csv",
+  "titolo": "2022 Collegi Personale a tempo determinato"
+ },
+ "2022-collegi-universitari/2022_collegi_personale_indeterminato.csv": {
+  "modificato": "2023-01-16T09:41:21.142786",
+  "righe": 68,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/34af4fd6-dfd9-4230-8985-308cbbb83a30/resource/0ecd1a51-cf99-4489-8de2-74b0d881edd2/download/2022_collegi_personale_indeterminato.csv",
+  "titolo": "2022 Collegi Personale a tempo indeterminato"
+ },
+ "2022-collegi-universitari/2022_collegi_spesa.csv": {
+  "modificato": "2023-01-16T09:43:02.357773",
+  "righe": 407,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/34af4fd6-dfd9-4230-8985-308cbbb83a30/resource/8436ba6e-d96b-4864-acba-c8f95010df7c/download/2022_collegi_spesa.csv",
+  "titolo": "2022 Collegi Spesa per interventi"
  },
  "2022-contribuzione-e-interventi-atenei/2022_atenei_classi_contribuzione.csv": {
   "modificato": "2023-05-11T08:54:55.588590",
@@ -1284,6 +3545,239 @@
   "fonte": "https://dati-ustat.mur.gov.it/dataset/5881d11f-3a2f-4d0d-be96-701ffab1302a/resource/9c7cb71c-54c8-4f26-870e-c89574807d1e/download/2022_atenei_strutture_rett20240403.csv",
   "titolo": "2022 Strutture atenei"
  },
+ "2022-diritto-allo-studio-universitario-dsu-regionale/2022_dsu_alloggi_comune_rett20230202.csv": {
+  "modificato": "2023-02-02T10:15:53.575644",
+  "righe": 100,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/60e8cf60-c6aa-4097-9e9e-5e6fe7e9a99e/resource/c5a3cbd8-c799-4170-998b-05d2f5cca369/download/2022_dsu_alloggi_comune_rett20230202.csv",
+  "titolo": "2022 Alloggi per comune"
+ },
+ "2022-diritto-allo-studio-universitario-dsu-regionale/2022_dsu_alloggi_mense_rett20230202.csv": {
+  "modificato": "2023-02-02T10:15:24.435773",
+  "righe": 621,
+  "colonne": [
+   "DATA",
+   "Cod_Istat",
+   "Denominazione",
+   "CODICE",
+   "NOME_BREVE",
+   "Tabulazione",
+   "DESCRIZIONE_VARIABILE",
+   "EU2022"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/60e8cf60-c6aa-4097-9e9e-5e6fe7e9a99e/resource/9a6445e4-60c4-47f3-a1a6-1d5fb40a8e54/download/2022_dsu_alloggi_mense_rett20230202.csv",
+  "titolo": "2022 Alloggi e mense"
+ },
+ "2022-diritto-allo-studio-universitario-dsu-regionale/2022_dsu_interventi_rett20230224.csv": {
+  "modificato": "2023-03-20T09:02:43.176997",
+  "righe": 8856,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/60e8cf60-c6aa-4097-9e9e-5e6fe7e9a99e/resource/930c136d-1fbf-4a03-9a23-1acd5980b510/download/2022_dsu_interventi_rett20230224.csv",
+  "titolo": "2022 Numero di interventi"
+ },
+ "2022-diritto-allo-studio-universitario-dsu-regionale/2022_dsu_pasti_erogati.csv": {
+  "modificato": "2023-01-16T10:04:29.847435",
+  "righe": 276,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/60e8cf60-c6aa-4097-9e9e-5e6fe7e9a99e/resource/6276335e-7811-461e-b33e-2b057a63d897/download/2022_dsu_pasti_erogati.csv",
+  "titolo": "2022 Pasti erogati"
+ },
+ "2022-diritto-allo-studio-universitario-dsu-regionale/2022_dsu_personale_determinato.csv": {
+  "modificato": "2023-01-16T10:05:44.552525",
+  "righe": 336,
+  "colonne": [
+   "ANNO_SOLARE",
+   "Cod_Istat",
+   "Denominazione",
+   "Tabulazione",
+   "DESCRIZIONE_VARIABILE",
+   "EU2022"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/60e8cf60-c6aa-4097-9e9e-5e6fe7e9a99e/resource/fe4b1b3c-cc2d-4b13-9b76-55e21a7cb785/download/2022_dsu_personale_determinato.csv",
+  "titolo": "2022 Personale a tempo determinato"
+ },
+ "2022-diritto-allo-studio-universitario-dsu-regionale/2022_dsu_personale_indeterminato.csv": {
+  "modificato": "2023-01-16T10:05:07.732560",
+  "righe": 336,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/60e8cf60-c6aa-4097-9e9e-5e6fe7e9a99e/resource/b30edf91-f2da-4924-8043-eb49413252bc/download/2022_dsu_personale_indeterminato.csv",
+  "titolo": "2022 Personale a tempo indeterminato"
+ },
+ "2022-diritto-allo-studio-universitario-dsu-regionale/2022_dsu_spesa_rett20231220.csv": {
+  "modificato": "2023-12-20T11:17:02.129956",
+  "righe": 4128,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/60e8cf60-c6aa-4097-9e9e-5e6fe7e9a99e/resource/ded226a7-cea2-45af-9ef9-3084781b09b5/download/2022_dsu_spesa_rett20231220.csv",
+  "titolo": "2022 Spesa per interventi"
+ },
+ "2023-collegi-universitari/2023_collegi_alloggi_comune.csv": {
+  "modificato": "2024-02-05T11:42:30.852646",
+  "righe": 32,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e4103d56-f7b9-4bdc-9d38-1e7f38f6a905/resource/db10c5d4-3856-41a7-9c53-b9bbef93226d/download/2023_collegi_alloggi_comune.csv",
+  "titolo": "2023 Collegi Alloggi per comune"
+ },
+ "2023-collegi-universitari/2023_collegi_alloggi_mense.csv": {
+  "modificato": "2024-02-05T11:38:34.233197",
+  "righe": 126,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e4103d56-f7b9-4bdc-9d38-1e7f38f6a905/resource/de79bf23-1475-4e73-8d13-d4fc81c22572/download/2023_collegi_alloggi_mense.csv",
+  "titolo": "2023 Collegi Alloggi e mense"
+ },
+ "2023-collegi-universitari/2023_collegi_interventi.csv": {
+  "modificato": "2024-02-05T11:41:57.692550",
+  "righe": 819,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e4103d56-f7b9-4bdc-9d38-1e7f38f6a905/resource/777520c5-fefb-4bb7-ae71-d24605091837/download/2023_collegi_interventi.csv",
+  "titolo": "2023 Collegi Numero di interventi"
+ },
+ "2023-collegi-universitari/2023_collegi_pasti_erogati.csv": {
+  "modificato": "2024-02-05T11:39:26.136284",
+  "righe": 72,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e4103d56-f7b9-4bdc-9d38-1e7f38f6a905/resource/39709977-0c4b-43ea-ad8d-3911a1da0ae3/download/2023_collegi_pasti_erogati.csv",
+  "titolo": "2023 Collegi Pasti erogati"
+ },
+ "2023-collegi-universitari/2023_collegi_personale_determinato.csv": {
+  "modificato": "2024-02-05T11:40:49.576139",
+  "righe": 327,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e4103d56-f7b9-4bdc-9d38-1e7f38f6a905/resource/6ae27165-4555-42a5-bda3-3685bb19c847/download/2023_collegi_personale_determinato.csv",
+  "titolo": "2023 Collegi Personale a tempo determinato"
+ },
+ "2023-collegi-universitari/2023_collegi_personale_indeterminato.csv": {
+  "modificato": "2024-02-05T11:40:17.154548",
+  "righe": 72,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e4103d56-f7b9-4bdc-9d38-1e7f38f6a905/resource/887f5c68-f733-4add-b052-f1452047d789/download/2023_collegi_personale_indeterminato.csv",
+  "titolo": "2023 Collegi Personale a tempo indeterminato"
+ },
+ "2023-collegi-universitari/2023_collegi_spesa.csv": {
+  "modificato": "2024-02-05T11:41:22.451422",
+  "righe": 429,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e4103d56-f7b9-4bdc-9d38-1e7f38f6a905/resource/1774e257-1a7e-4c10-8957-688784255395/download/2023_collegi_spesa.csv",
+  "titolo": "2023 Collegi Spesa per interventi"
+ },
  "2023-contribuzione-e-interventi-atenei/2023_atenei_classi_contribuzione.csv": {
   "modificato": "2024-05-23T12:39:44.217797",
   "righe": 3136,
@@ -1411,6 +3905,239 @@
   ],
   "fonte": "https://dati-ustat.mur.gov.it/dataset/b7f7d294-73b7-40d0-bb09-4baa5c7b145a/resource/3397c20e-2869-48cf-a07d-0070331db9bf/download/2023_atenei_strutture_rett20250411.csv",
   "titolo": "2023 Strutture atenei"
+ },
+ "2023-diritto-allo-studio-universitario-dsu-regionale/2023_dsu_alloggi_comune.csv": {
+  "modificato": "2024-03-21T14:30:21.298321",
+  "righe": 103,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e9088b8b-24d6-4a4d-8e41-2e9017b695af/resource/dd7523b1-1cb0-491f-a07f-889d10b6c2af/download/2023_dsu_alloggi_comune.csv",
+  "titolo": "2023 Alloggi per comune"
+ },
+ "2023-diritto-allo-studio-universitario-dsu-regionale/2023_dsu_alloggi_mense.csv": {
+  "modificato": "2024-03-21T14:29:45.391606",
+  "righe": 770,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e9088b8b-24d6-4a4d-8e41-2e9017b695af/resource/5bd8e90c-ef7a-4ffa-94b1-2b9f2b0a4c79/download/2023_dsu_alloggi_mense.csv",
+  "titolo": "2023 Alloggi e mense"
+ },
+ "2023-diritto-allo-studio-universitario-dsu-regionale/2023_dsu_interventi_rett20250516.csv": {
+  "modificato": "2025-05-16T10:25:55.031244",
+  "righe": 8856,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e9088b8b-24d6-4a4d-8e41-2e9017b695af/resource/036388e0-06ad-4f5f-9b80-851edd62793e/download/2023_dsu_interventi_rett20250516.csv",
+  "titolo": "2023 Numero di interventi"
+ },
+ "2023-diritto-allo-studio-universitario-dsu-regionale/2023_dsu_pasti_erogati_rett20240508.csv": {
+  "modificato": "2024-05-08T12:53:41.861469",
+  "righe": 280,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e9088b8b-24d6-4a4d-8e41-2e9017b695af/resource/4176143e-22a0-4fa5-b075-abca899f1326/download/2023_dsu_pasti_erogati_rett20240508.csv",
+  "titolo": "2023 Pasti erogati"
+ },
+ "2023-diritto-allo-studio-universitario-dsu-regionale/2023_dsu_personale_determinato.csv": {
+  "modificato": "2024-03-21T14:32:23.688634",
+  "righe": 336,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e9088b8b-24d6-4a4d-8e41-2e9017b695af/resource/b83999ac-5b01-4596-ab38-0f2182a8102e/download/2023_dsu_personale_determinato.csv",
+  "titolo": "2023 Personale a tempo determinato"
+ },
+ "2023-diritto-allo-studio-universitario-dsu-regionale/2023_dsu_personale_indeterminato.csv": {
+  "modificato": "2024-03-21T14:31:40.031933",
+  "righe": 336,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e9088b8b-24d6-4a4d-8e41-2e9017b695af/resource/c3889f7c-50fd-4e11-a2e6-99a04fad25b5/download/2023_dsu_personale_indeterminato.csv",
+  "titolo": "2023 Personale a tempo indeterminato"
+ },
+ "2023-diritto-allo-studio-universitario-dsu-regionale/2023_dsu_spesa.csv": {
+  "modificato": "2024-03-21T14:34:13.715750",
+  "righe": 4128,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/e9088b8b-24d6-4a4d-8e41-2e9017b695af/resource/a4d9b781-b9d7-45b4-8f73-72b32f79c277/download/2023_dsu_spesa.csv",
+  "titolo": "2023 Spesa per interventi"
+ },
+ "2024-collegi-universitari/2024_collegi_alloggi_comune.csv": {
+  "modificato": "2025-02-07T14:16:06.830523",
+  "righe": 33,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/83ca3fdd-3d3e-4fc8-bf92-50c1b3a4211d/resource/f13e4557-6737-4b2e-9eb9-8090fb78b84f/download/2024_collegi_alloggi_comune.csv",
+  "titolo": "2024 Collegi Alloggi per comune"
+ },
+ "2024-collegi-universitari/2024_collegi_alloggi_mense.csv": {
+  "modificato": "2025-02-07T14:12:45.792415",
+  "righe": 133,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/83ca3fdd-3d3e-4fc8-bf92-50c1b3a4211d/resource/6a54c060-f107-4df9-8de4-d4110c3aec51/download/2024_collegi_alloggi_mense.csv",
+  "titolo": "2024 Collegi Alloggi e mense"
+ },
+ "2024-collegi-universitari/2024_collegi_interventi.csv": {
+  "modificato": "2025-02-07T14:15:36.774014",
+  "righe": 861,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/83ca3fdd-3d3e-4fc8-bf92-50c1b3a4211d/resource/db335b7f-7be0-4a63-97ec-83626db7dedd/download/2024_collegi_interventi.csv",
+  "titolo": "2024 Collegi Numero di interventi"
+ },
+ "2024-collegi-universitari/2024_collegi_pasti_erogati_rett20251209.txt.csv": {
+  "modificato": "2025-12-09T07:55:29.672055",
+  "righe": 76,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/83ca3fdd-3d3e-4fc8-bf92-50c1b3a4211d/resource/67d7395b-0485-4f05-b941-c9d00236545d/download/2024_collegi_pasti_erogati_rett20251209.txt",
+  "titolo": "2024 Collegi Pasti erogati"
+ },
+ "2024-collegi-universitari/2024_collegi_personale_determinato.csv": {
+  "modificato": "2025-02-07T14:14:35.191815",
+  "righe": 326,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/83ca3fdd-3d3e-4fc8-bf92-50c1b3a4211d/resource/63005b00-e6b2-404a-aaf3-d0eead816a81/download/2024_collegi_personale_determinato.csv",
+  "titolo": "2024 Collegi Personale a tempo determinato"
+ },
+ "2024-collegi-universitari/2024_collegi_personale_indeterminato.csv": {
+  "modificato": "2025-02-07T14:13:58.198498",
+  "righe": 76,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/83ca3fdd-3d3e-4fc8-bf92-50c1b3a4211d/resource/1848c92c-389a-4b27-b600-4c7c229a0b4f/download/2024_collegi_personale_indeterminato.csv",
+  "titolo": "2024 Collegi Personale a tempo indeterminato"
+ },
+ "2024-collegi-universitari/2024_collegi_spesa.csv": {
+  "modificato": "2025-02-07T14:15:07.849557",
+  "righe": 451,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/83ca3fdd-3d3e-4fc8-bf92-50c1b3a4211d/resource/7e7cc906-510a-4e37-9cca-fb604df22f33/download/2024_collegi_spesa.csv",
+  "titolo": "2024 Collegi Spesa per interventi"
  },
  "2024-contribuzione-e-interventi-atenei/2024_atenei_classi_contribuzione.csv": {
   "modificato": "2025-05-12T13:29:39.409733",
@@ -1540,6 +4267,239 @@
   "fonte": "https://dati-ustat.mur.gov.it/dataset/b47de019-4086-4b19-bb6b-4d8bc622b195/resource/b8a66d75-b2dd-43d0-88fd-c03f7a9f8dcf/download/2024_atenei_strutture_rett20260323.csv",
   "titolo": "2024 Strutture atenei"
  },
+ "2024-diritto-allo-studio-universitario-dsu-regionale/2024_dsu_alloggi_comune.csv": {
+  "modificato": "2025-02-17T13:54:50.421844",
+  "righe": 105,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f08aad0f-50e9-4e6f-a960-313074a4dc62/resource/8253b678-165e-4e7e-83ba-d8775180e5a1/download/2024_dsu_alloggi_comune.csv",
+  "titolo": "2024 Alloggi per comune"
+ },
+ "2024-diritto-allo-studio-universitario-dsu-regionale/2024_dsu_alloggi_mense.csv": {
+  "modificato": "2025-02-17T13:54:11.615188",
+  "righe": 910,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f08aad0f-50e9-4e6f-a960-313074a4dc62/resource/eb50dc93-6c42-4878-a110-e855f4dcfa52/download/2024_dsu_alloggi_mense.csv",
+  "titolo": "2024 Alloggi e mense"
+ },
+ "2024-diritto-allo-studio-universitario-dsu-regionale/2024_dsu_interventi_rett20260626.csv": {
+  "modificato": "2026-06-26T08:22:56.777069",
+  "righe": 8886,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f08aad0f-50e9-4e6f-a960-313074a4dc62/resource/46beff77-505d-45ff-87a9-d9ae8253da73/download/2024_dsu_interventi_rett20260626.csv",
+  "titolo": "2024 Numero di interventi"
+ },
+ "2024-diritto-allo-studio-universitario-dsu-regionale/2024_dsu_pasti_erogati.csv": {
+  "modificato": "2025-02-17T13:55:39.078172",
+  "righe": 280,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f08aad0f-50e9-4e6f-a960-313074a4dc62/resource/5b115bd8-4f8c-4415-aa44-263d1b8cbe71/download/2024_dsu_pasti_erogati.csv",
+  "titolo": "2024 Pasti erogati"
+ },
+ "2024-diritto-allo-studio-universitario-dsu-regionale/2024_dsu_personale_determinato.csv": {
+  "modificato": "2025-02-17T13:56:55.537973",
+  "righe": 336,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f08aad0f-50e9-4e6f-a960-313074a4dc62/resource/e6875651-2336-477b-a59f-d33c0de386d1/download/2024_dsu_personale_determinato.csv",
+  "titolo": "2024 Personale a tempo determinato"
+ },
+ "2024-diritto-allo-studio-universitario-dsu-regionale/2024_dsu_personale_indeterminato_20251203.csv": {
+  "modificato": "2025-12-03T09:30:32.239095",
+  "righe": 336,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f08aad0f-50e9-4e6f-a960-313074a4dc62/resource/aa7cfbd9-0897-4ec6-8b2d-6c46197ab130/download/2024_dsu_personale_indeterminato_20251203.csv",
+  "titolo": "2024 Personale a tempo indeterminato"
+ },
+ "2024-diritto-allo-studio-universitario-dsu-regionale/2024_dsu_spesa_rett20250528.csv": {
+  "modificato": "2025-05-30T07:53:01.768870",
+  "righe": 4142,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/f08aad0f-50e9-4e6f-a960-313074a4dc62/resource/bfcff930-0d0e-49e9-8918-c388cb3893ac/download/2024_dsu_spesa_rett20250528.csv",
+  "titolo": "2024 Spesa per interventi"
+ },
+ "2025-collegi-universitari/2025_collegi_alloggi_comune.csv": {
+  "modificato": "2026-01-14T09:49:54.054984",
+  "righe": 33,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/0a78be58-c096-4d59-a659-e8a610b49207/resource/eaa8d54b-f626-46cb-8e1e-8d0aebc37096/download/2025_collegi_alloggi_comune.csv",
+  "titolo": "2025 Collegi Alloggi per comune"
+ },
+ "2025-collegi-universitari/2025_collegi_alloggi_mense.csv": {
+  "modificato": "2026-01-14T09:46:19.019422",
+  "righe": 133,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/0a78be58-c096-4d59-a659-e8a610b49207/resource/9359e6dc-ba62-40e1-9233-5acfe0ba2a9a/download/2025_collegi_alloggi_mense.csv",
+  "titolo": "2025 Collegi Alloggi e mense"
+ },
+ "2025-collegi-universitari/2025_collegi_interventi_rett20260619.csv": {
+  "modificato": "2026-06-19T10:27:56.103781",
+  "righe": 861,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/0a78be58-c096-4d59-a659-e8a610b49207/resource/7e0ed0ec-560f-4b03-82c4-2c5398519ad0/download/2025_collegi_interventi_rett20260619.csv",
+  "titolo": "2025 Collegi Numero di interventi"
+ },
+ "2025-collegi-universitari/2025_collegi_pasti_erogati.csv": {
+  "modificato": "2026-01-14T09:46:49.890775",
+  "righe": 76,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/0a78be58-c096-4d59-a659-e8a610b49207/resource/81a61012-ef09-418e-88fd-ad2068566ce9/download/2025_collegi_pasti_erogati.csv",
+  "titolo": "2025 Collegi Pasti erogati"
+ },
+ "2025-collegi-universitari/2025_collegi_personale_determinato.csv": {
+  "modificato": "2026-01-14T09:47:58.167145",
+  "righe": 325,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/0a78be58-c096-4d59-a659-e8a610b49207/resource/0092d3b1-abd3-4bad-a7ff-9aebf3571fda/download/2025_collegi_personale_determinato.csv",
+  "titolo": "2025 Collegi Personale a tempo determinato"
+ },
+ "2025-collegi-universitari/2025_collegi_personale_indeterminato.csv": {
+  "modificato": "2026-01-14T09:47:25.492409",
+  "righe": 76,
+  "colonne": [
+   "DATA",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/0a78be58-c096-4d59-a659-e8a610b49207/resource/05fe891b-3914-497c-87cb-8b848b4821c1/download/2025_collegi_personale_indeterminato.csv",
+  "titolo": "2025 Collegi Personale a tempo indeterminato"
+ },
+ "2025-collegi-universitari/2025_collegi_spesa.csv": {
+  "modificato": "2026-01-14T09:48:39.393970",
+  "righe": 451,
+  "colonne": [
+   "ANNO_SOLARE",
+   "TIPOLOGIA_COLLEGIO",
+   "CODICE_COLLEGIO",
+   "NOME_COLLEGIO",
+   "TIPOLOGIA_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/0a78be58-c096-4d59-a659-e8a610b49207/resource/14ff296f-5028-4704-854a-804e46cb815d/download/2025_collegi_spesa.csv",
+  "titolo": "2025 Collegi Spesa per interventi"
+ },
  "2025-contribuzione-e-interventi-atenei/2025_atenei_classi_contribuzione.csv": {
   "modificato": "2026-05-13T14:44:38.713911",
   "righe": 3200,
@@ -1667,6 +4627,124 @@
   ],
   "fonte": "https://dati-ustat.mur.gov.it/dataset/efb04926-7ff7-43ed-900c-11738f4f7231/resource/030c57ae-47bb-4bf5-bf3f-ea5ce24bc15e/download/2025_atenei_strutture.csv",
   "titolo": "2025 Strutture atenei"
+ },
+ "2025-diritto-allo-studio-universitario-dsu-regionale/2025_dsu_alloggi_comune.csv": {
+  "modificato": "2026-01-28T13:48:06.763351",
+  "righe": 106,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_PROVINCIA",
+   "NOME_PROVINCIA",
+   "NOME_COMUNE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b89d46ba-1b59-4a45-9165-5b09df42a884/resource/bb4c7a89-ba45-4c1d-9a1d-f21613057760/download/2025_dsu_alloggi_comune.csv",
+  "titolo": "2025 Alloggi per comune"
+ },
+ "2025-diritto-allo-studio-universitario-dsu-regionale/2025_dsu_alloggi_mense_rett03122026.txt.csv": {
+  "modificato": "2026-12-03T09:26:00.806092",
+  "righe": 936,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_SERVIZIO",
+   "DESCRIZIONE_SERVIZIO",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b89d46ba-1b59-4a45-9165-5b09df42a884/resource/388cbe8a-b2ae-438e-83a0-2fdb0eebb442/download/2025_dsu_alloggi_mense_rett03122026.txt",
+  "titolo": "2025 Alloggi e mense"
+ },
+ "2025-diritto-allo-studio-universitario-dsu-regionale/2025_dsu_interventi_rett25062026.csv": {
+  "modificato": "2026-06-25T14:48:33.931273",
+  "righe": 8976,
+  "colonne": [
+   "ANNO_ACCADEMICO",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_INTERVENTO",
+   "DESCRIZIONE_INTERVENTO",
+   "INTERVENTI_LAUREA",
+   "INTERVENTI_LAUREA_EXTRA_UE",
+   "INTERVENTI_DOTTORATO",
+   "INTERVENTI_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b89d46ba-1b59-4a45-9165-5b09df42a884/resource/2e57c680-e871-474f-8bb9-2eec44dcfee2/download/2025_dsu_interventi_rett25062026.csv",
+  "titolo": "2025 Numero di interventi"
+ },
+ "2025-diritto-allo-studio-universitario-dsu-regionale/2025_dsu_pasti_erogati.csv": {
+  "modificato": "2026-01-26T14:09:57.921604",
+  "righe": 288,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_TIPOLOGIA",
+   "DESCRIZIONE_TIPOLOGIA",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b89d46ba-1b59-4a45-9165-5b09df42a884/resource/1cbe9b36-6cf8-4b6b-bb18-23d27955bd8f/download/2025_dsu_pasti_erogati.csv",
+  "titolo": "2025 Pasti erogati"
+ },
+ "2025-diritto-allo-studio-universitario-dsu-regionale/2025_dsu_personale_determinato.csv": {
+  "modificato": "2026-01-26T14:11:36.352399",
+  "righe": 336,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b89d46ba-1b59-4a45-9165-5b09df42a884/resource/672c47cc-44a5-474b-b623-16891dce17fb/download/2025_dsu_personale_determinato.csv",
+  "titolo": "2025 Personale a tempo determinato"
+ },
+ "2025-diritto-allo-studio-universitario-dsu-regionale/2025_dsu_personale_indeterminato.csv": {
+  "modificato": "2026-01-26T14:10:41.118200",
+  "righe": 336,
+  "colonne": [
+   "DATA",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_TIPOLOGIA_PERSONALE",
+   "DESCRIZIONE_TIPOLOGIA_PERSONALE",
+   "NUMERO"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b89d46ba-1b59-4a45-9165-5b09df42a884/resource/dad1d087-4404-4fd1-8ecb-540b8a9a17f5/download/2025_dsu_personale_indeterminato.csv",
+  "titolo": "2025 Personale a tempo indeterminato"
+ },
+ "2025-diritto-allo-studio-universitario-dsu-regionale/2025_dsu_spesa_rett25062026.csv": {
+  "modificato": "2026-06-25T14:48:59.762638",
+  "righe": 4184,
+  "colonne": [
+   "ANNO_SOLARE",
+   "CODICE_REGIONE",
+   "NOME_REGIONE",
+   "CODICE_ENTE",
+   "NOME_ENTE",
+   "CODICE_ISTITUTO",
+   "NOME_ISTITUTO",
+   "TIPO_ISTITUTO",
+   "CODICE_SPESA",
+   "DESCRIZIONE_SPESA",
+   "SPESA_LAUREA",
+   "SPESA_DOTTORATO",
+   "SPESA_SPECIALIZZAZIONE"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/b89d46ba-1b59-4a45-9165-5b09df42a884/resource/03e1eb94-9bb6-49f6-a50a-0f25a0e140ee/download/2025_dsu_spesa_rett25062026.csv",
+  "titolo": "2025 Spesa per interventi"
  },
  "contribuzione-atenei-2015/2015_atenei_classi_contribuzione.csv": {
   "modificato": "2017-02-20T12:37:33.829204",

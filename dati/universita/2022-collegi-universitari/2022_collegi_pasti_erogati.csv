@@ -1,0 +1,69 @@
+ANNO_SOLARE,TIPOLOGIA_COLLEGIO,CODICE_COLLEGIO,NOME_COLLEGIO,CODICE_TIPOLOGIA,DESCRIZIONE_TIPOLOGIA,NUMERO
+2021,0102,CLR,"Collegio universitario di Torino ''Renato Einaudi""",9,Pasti erogati in mense a gestione diretta,0
+2021,0102,CLR,"Collegio universitario di Torino ''Renato Einaudi""",10,Pasti erogati in mense a gestione indiretta,0
+2021,0102,CLR,"Collegio universitario di Torino ''Renato Einaudi""",11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,0102,CLR,"Collegio universitario di Torino ''Renato Einaudi""",12,Studenti che usufruiscono delle mense,0
+2021,0313,CLR,"Almo Collegio ''Borromeo""",9,Pasti erogati in mense a gestione diretta,68741
+2021,0313,CLR,"Almo Collegio ''Borromeo""",10,Pasti erogati in mense a gestione indiretta,0
+2021,0313,CLR,"Almo Collegio ''Borromeo""",11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,0313,CLR,"Almo Collegio ''Borromeo""",12,Studenti che usufruiscono delle mense,158
+2021,0314,CLR,Collegio Nuovo - Fondazione Sandra e Enea Mattei,9,Pasti erogati in mense a gestione diretta,100000
+2021,0314,CLR,Collegio Nuovo - Fondazione Sandra e Enea Mattei,10,Pasti erogati in mense a gestione indiretta,0
+2021,0314,CLR,Collegio Nuovo - Fondazione Sandra e Enea Mattei,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,0314,CLR,Collegio Nuovo - Fondazione Sandra e Enea Mattei,12,Studenti che usufruiscono delle mense,120
+2021,0316,CLR,Collegio universitario Ghislieri,9,Pasti erogati in mense a gestione diretta,0
+2021,0316,CLR,Collegio universitario Ghislieri,10,Pasti erogati in mense a gestione indiretta,83883
+2021,0316,CLR,Collegio universitario Ghislieri,11,Pasti erogati in servizi di ristorazione convenzionati,561
+2021,0316,CLR,Collegio universitario Ghislieri,12,Studenti che usufruiscono delle mense,194
+2021,0317,CLR,"Collegio universitario ''S. Caterina da Siena""",9,Pasti erogati in mense a gestione diretta,0
+2021,0317,CLR,"Collegio universitario ''S. Caterina da Siena""",10,Pasti erogati in mense a gestione indiretta,37200
+2021,0317,CLR,"Collegio universitario ''S. Caterina da Siena""",11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,0317,CLR,"Collegio universitario ''S. Caterina da Siena""",12,Studenti che usufruiscono delle mense,90
+2021,0318,CLR,Fondazione Collegio delle Università Milanesi,9,Pasti erogati in mense a gestione diretta,0
+2021,0318,CLR,Fondazione Collegio delle Università Milanesi,10,Pasti erogati in mense a gestione indiretta,47112
+2021,0318,CLR,Fondazione Collegio delle Università Milanesi,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,0318,CLR,Fondazione Collegio delle Università Milanesi,12,Studenti che usufruiscono delle mense,217
+2021,0346,CLR,Collegio Universitario Lucchini di Brescia,9,Pasti erogati in mense a gestione diretta,0
+2021,0346,CLR,Collegio Universitario Lucchini di Brescia,10,Pasti erogati in mense a gestione indiretta,0
+2021,0346,CLR,Collegio Universitario Lucchini di Brescia,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,0346,CLR,Collegio Universitario Lucchini di Brescia,12,Studenti che usufruiscono delle mense,0
+2021,0508,CLR,"Collegio universitario ''don Nicola Mazza""",9,Pasti erogati in mense a gestione diretta,0
+2021,0508,CLR,"Collegio universitario ''don Nicola Mazza""",10,Pasti erogati in mense a gestione indiretta,160600
+2021,0508,CLR,"Collegio universitario ''don Nicola Mazza""",11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,0508,CLR,"Collegio universitario ''don Nicola Mazza""",12,Studenti che usufruiscono delle mense,421
+2021,0805,CLR,Fondazione Ceur - Centro europeo università e ricerca,9,Pasti erogati in mense a gestione diretta,0
+2021,0805,CLR,Fondazione Ceur - Centro europeo università e ricerca,10,Pasti erogati in mense a gestione indiretta,351007
+2021,0805,CLR,Fondazione Ceur - Centro europeo università e ricerca,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,0805,CLR,Fondazione Ceur - Centro europeo università e ricerca,12,Studenti che usufruiscono delle mense,1253
+2021,0806,CLR,Fondazione Collegio San Carlo di Modena,9,Pasti erogati in mense a gestione diretta,0
+2021,0806,CLR,Fondazione Collegio San Carlo di Modena,10,Pasti erogati in mense a gestione indiretta,42531
+2021,0806,CLR,Fondazione Collegio San Carlo di Modena,11,Pasti erogati in servizi di ristorazione convenzionati,1000
+2021,0806,CLR,Fondazione Collegio San Carlo di Modena,12,Studenti che usufruiscono delle mense,135
+2021,1002,CLR,Collegio della Sapienza - Fondazione ONAOSI di Perugia,9,Pasti erogati in mense a gestione diretta,0
+2021,1002,CLR,Collegio della Sapienza - Fondazione ONAOSI di Perugia,10,Pasti erogati in mense a gestione indiretta,13375
+2021,1002,CLR,Collegio della Sapienza - Fondazione ONAOSI di Perugia,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,1002,CLR,Collegio della Sapienza - Fondazione ONAOSI di Perugia,12,Studenti che usufruiscono delle mense,-2
+2021,1210,CLR,"Fondazione  ''Comunità  Domenico Tardini""",9,Pasti erogati in mense a gestione diretta,0
+2021,1210,CLR,"Fondazione  ''Comunità  Domenico Tardini""",10,Pasti erogati in mense a gestione indiretta,24667
+2021,1210,CLR,"Fondazione  ''Comunità  Domenico Tardini""",11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,1210,CLR,"Fondazione  ''Comunità  Domenico Tardini""",12,Studenti che usufruiscono delle mense,92
+2021,1211,CLR,Associazione Cuir ,9,Pasti erogati in mense a gestione diretta,83320
+2021,1211,CLR,Associazione Cuir ,10,Pasti erogati in mense a gestione indiretta,0
+2021,1211,CLR,Associazione Cuir ,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,1211,CLR,Associazione Cuir ,12,Studenti che usufruiscono delle mense,99
+2021,1212,CLR,Fondazione Rui - ROMA,9,Pasti erogati in mense a gestione diretta,236130
+2021,1212,CLR,Fondazione Rui - ROMA,10,Pasti erogati in mense a gestione indiretta,0
+2021,1212,CLR,Fondazione Rui - ROMA,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,1212,CLR,Fondazione Rui - ROMA,12,Studenti che usufruiscono delle mense,449
+2021,1214,CLR,Collegio Universitario Pozzani di Roma,9,Pasti erogati in mense a gestione diretta,0
+2021,1214,CLR,Collegio Universitario Pozzani di Roma,10,Pasti erogati in mense a gestione indiretta,26684
+2021,1214,CLR,Collegio Universitario Pozzani di Roma,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,1214,CLR,Collegio Universitario Pozzani di Roma,12,Studenti che usufruiscono delle mense,77
+2021,1508,CLR,Ipe - Istituto per ricerche ed attività educative,9,Pasti erogati in mense a gestione diretta,68000
+2021,1508,CLR,Ipe - Istituto per ricerche ed attività educative,10,Pasti erogati in mense a gestione indiretta,0
+2021,1508,CLR,Ipe - Istituto per ricerche ed attività educative,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,1508,CLR,Ipe - Istituto per ricerche ed attività educative,12,Studenti che usufruiscono delle mense,100
+2021,1905,CLR,Associazione ARCES,9,Pasti erogati in mense a gestione diretta,32740
+2021,1905,CLR,Associazione ARCES,10,Pasti erogati in mense a gestione indiretta,0
+2021,1905,CLR,Associazione ARCES,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2021,1905,CLR,Associazione ARCES,12,Studenti che usufruiscono delle mense,65

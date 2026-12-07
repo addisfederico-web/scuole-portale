@@ -1,0 +1,65 @@
+ANNO_SOLARE,TIPOLOGIA_COLLEGIO,CODICE_COLLEGIO,NOME_COLLEGIO,CODICE_TIPOLOGIA,DESCRIZIONE_TIPOLOGIA,NUMERO
+2016,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",9,Pasti erogati in mense a gestione diretta,0
+2016,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",10,Pasti erogati in mense a gestione indiretta,0
+2016,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",11,Pasti erogati in servizi di ristorazione convenzionati,0
+2016,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",12,Studenti che usufruiscono delle mense,0
+2016,CLR,0313,"Almo Collegio ''Borromeo""",9,Pasti erogati in mense a gestione diretta,133980
+2016,CLR,0313,"Almo Collegio ''Borromeo""",10,Pasti erogati in mense a gestione indiretta,0
+2016,CLR,0313,"Almo Collegio ''Borromeo""",11,Pasti erogati in servizi di ristorazione convenzionati,3615
+2016,CLR,0313,"Almo Collegio ''Borromeo""",12,Studenti che usufruiscono delle mense,140
+2016,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,9,Pasti erogati in mense a gestione diretta,92000
+2016,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,10,Pasti erogati in mense a gestione indiretta,0
+2016,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2016,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,12,Studenti che usufruiscono delle mense,130
+2016,CLR,0316,Collegio universitario Ghislieri,9,Pasti erogati in mense a gestione diretta,0
+2016,CLR,0316,Collegio universitario Ghislieri,10,Pasti erogati in mense a gestione indiretta,98040
+2016,CLR,0316,Collegio universitario Ghislieri,11,Pasti erogati in servizi di ristorazione convenzionati,727
+2016,CLR,0316,Collegio universitario Ghislieri,12,Studenti che usufruiscono delle mense,185
+2016,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",9,Pasti erogati in mense a gestione diretta,0
+2016,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",10,Pasti erogati in mense a gestione indiretta,56000
+2016,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",11,Pasti erogati in servizi di ristorazione convenzionati,0
+2016,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",12,Studenti che usufruiscono delle mense,90
+2016,CLR,0318,Fondazione Collegio delle Università Milanesi,9,Pasti erogati in mense a gestione diretta,0
+2016,CLR,0318,Fondazione Collegio delle Università Milanesi,10,Pasti erogati in mense a gestione indiretta,31878
+2016,CLR,0318,Fondazione Collegio delle Università Milanesi,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2016,CLR,0318,Fondazione Collegio delle Università Milanesi,12,Studenti che usufruiscono delle mense,170
+2016,CLR,0508,"Collegio universitario ''don Nicola Mazza""",9,Pasti erogati in mense a gestione diretta,0
+2016,CLR,0508,"Collegio universitario ''don Nicola Mazza""",10,Pasti erogati in mense a gestione indiretta,141000
+2016,CLR,0508,"Collegio universitario ''don Nicola Mazza""",11,Pasti erogati in servizi di ristorazione convenzionati,0
+2016,CLR,0508,"Collegio universitario ''don Nicola Mazza""",12,Studenti che usufruiscono delle mense,338
+2016,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,9,Pasti erogati in mense a gestione diretta,0
+2016,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,10,Pasti erogati in mense a gestione indiretta,227494
+2016,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,11,Pasti erogati in servizi di ristorazione convenzionati,20000
+2016,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,12,Studenti che usufruiscono delle mense,760
+2016,CLR,0806,Fondazione Collegio San Carlo di Modena,9,Pasti erogati in mense a gestione diretta,0
+2016,CLR,0806,Fondazione Collegio San Carlo di Modena,10,Pasti erogati in mense a gestione indiretta,42058
+2016,CLR,0806,Fondazione Collegio San Carlo di Modena,11,Pasti erogati in servizi di ristorazione convenzionati,500
+2016,CLR,0806,Fondazione Collegio San Carlo di Modena,12,Studenti che usufruiscono delle mense,108
+2016,CS,0904,Scuola normale superiore,9,Pasti erogati in mense a gestione diretta,191114
+2016,CS,0904,Scuola normale superiore,10,Pasti erogati in mense a gestione indiretta,0
+2016,CS,0904,Scuola normale superiore,11,Pasti erogati in servizi di ristorazione convenzionati,3574
+2016,CS,0904,Scuola normale superiore,12,Studenti che usufruiscono delle mense,557
+2016,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,9,Pasti erogati in mense a gestione diretta,0
+2016,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,10,Pasti erogati in mense a gestione indiretta,147820
+2016,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,11,Pasti erogati in servizi di ristorazione convenzionati,8973
+2016,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,12,Studenti che usufruiscono delle mense,1120
+2016,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",9,Pasti erogati in mense a gestione diretta,25760
+2016,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",10,Pasti erogati in mense a gestione indiretta,0
+2016,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",11,Pasti erogati in servizi di ristorazione convenzionati,0
+2016,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",12,Studenti che usufruiscono delle mense,86
+2016,CLR,1211,Associazione Cuir ,9,Pasti erogati in mense a gestione diretta,97903
+2016,CLR,1211,Associazione Cuir ,10,Pasti erogati in mense a gestione indiretta,0
+2016,CLR,1211,Associazione Cuir ,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2016,CLR,1211,Associazione Cuir ,12,Studenti che usufruiscono delle mense,99
+2016,CLR,1212,Fondazione Rui - ROMA,9,Pasti erogati in mense a gestione diretta,246000
+2016,CLR,1212,Fondazione Rui - ROMA,10,Pasti erogati in mense a gestione indiretta,0
+2016,CLR,1212,Fondazione Rui - ROMA,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2016,CLR,1212,Fondazione Rui - ROMA,12,Studenti che usufruiscono delle mense,410
+2016,CLR,1508,Ipe - Istituto per ricerche ed attività educative,9,Pasti erogati in mense a gestione diretta,58550
+2016,CLR,1508,Ipe - Istituto per ricerche ed attività educative,10,Pasti erogati in mense a gestione indiretta,0
+2016,CLR,1508,Ipe - Istituto per ricerche ed attività educative,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2016,CLR,1508,Ipe - Istituto per ricerche ed attività educative,12,Studenti che usufruiscono delle mense,120
+2016,CLR,1905,Assocazione ARCES,9,Pasti erogati in mense a gestione diretta,41520
+2016,CLR,1905,Assocazione ARCES,10,Pasti erogati in mense a gestione indiretta,0
+2016,CLR,1905,Assocazione ARCES,11,Pasti erogati in servizi di ristorazione convenzionati,0
+2016,CLR,1905,Assocazione ARCES,12,Studenti che usufruiscono delle mense,55

@@ -1,0 +1,620 @@
+DATA,CODICE_REGIONE,NOME_REGIONE,CODICE_ENTE,NOME_ENTE,CODICE_SERVIZIO,DESCRIZIONE_SERVIZIO,NUMERO
+01/11/2011,01,Piemonte,0101,EDISU del Piemonte,6,Posti alloggio in residenze - anno corrente,2493
+01/11/2011,01,Piemonte,0101,EDISU del Piemonte,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,01,Piemonte,0101,EDISU del Piemonte,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,01,Piemonte,0101,EDISU del Piemonte,9,Mense attive a gestione indiretta - anno corrente,8
+01/11/2011,01,Piemonte,0101,EDISU del Piemonte,10,Posti a sedere in mense a gestione indiretta - anno corrente,1330
+01/11/2011,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Direzione Politiche Educative,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Direzione Politiche Educative,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Direzione Politiche Educative,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Direzione Politiche Educative,9,Mense attive a gestione indiretta - anno corrente,1
+01/11/2011,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Direzione Politiche Educative,10,Posti a sedere in mense a gestione indiretta - anno corrente,220
+01/11/2011,03,Lombardia,0300,C.I.Di.S di Milano,6,Posti alloggio in residenze - anno corrente,1709
+01/11/2011,03,Lombardia,0300,C.I.Di.S di Milano,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0300,C.I.Di.S di Milano,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0300,C.I.Di.S di Milano,9,Mense attive a gestione indiretta - anno corrente,6
+01/11/2011,03,Lombardia,0300,C.I.Di.S di Milano,10,Posti a sedere in mense a gestione indiretta - anno corrente,1554
+01/11/2011,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilit… internazionale,6,Posti alloggio in residenze - anno corrente,600
+01/11/2011,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilit… internazionale,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilit… internazionale,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilit… internazionale,9,Mense attive a gestione indiretta - anno corrente,3
+01/11/2011,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilit… internazionale,10,Posti a sedere in mense a gestione indiretta - anno corrente,1165
+01/11/2011,03,Lombardia,0303,EDiSU di Pavia,6,Posti alloggio in residenze - anno corrente,1426
+01/11/2011,03,Lombardia,0303,EDiSU di Pavia,7,Mense attive a gestione diretta - anno corrente,2
+01/11/2011,03,Lombardia,0303,EDiSU di Pavia,8,Posti a sedere in mense a gestione diretta - anno corrente,420
+01/11/2011,03,Lombardia,0303,EDiSU di Pavia,9,Mense attive a gestione indiretta - anno corrente,4
+01/11/2011,03,Lombardia,0303,EDiSU di Pavia,10,Posti a sedere in mense a gestione indiretta - anno corrente,1290
+01/11/2011,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Universit… commerciale L.Bocconi,6,Posti alloggio in residenze - anno corrente,1491
+01/11/2011,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Universit… commerciale L.Bocconi,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Universit… commerciale L.Bocconi,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Universit… commerciale L.Bocconi,9,Mense attive a gestione indiretta - anno corrente,1
+01/11/2011,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Universit… commerciale L.Bocconi,10,Posti a sedere in mense a gestione indiretta - anno corrente,304
+01/11/2011,03,Lombardia,0305,SIS - Universit… degli studi di Bergamo,6,Posti alloggio in residenze - anno corrente,156
+01/11/2011,03,Lombardia,0305,SIS - Universit… degli studi di Bergamo,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0305,SIS - Universit… degli studi di Bergamo,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0305,SIS - Universit… degli studi di Bergamo,9,Mense attive a gestione indiretta - anno corrente,5
+01/11/2011,03,Lombardia,0305,SIS - Universit… degli studi di Bergamo,10,Posti a sedere in mense a gestione indiretta - anno corrente,600
+01/11/2011,03,Lombardia,0306,CEDISU  - Universit… degli studi di Brescia,6,Posti alloggio in residenze - anno corrente,395
+01/11/2011,03,Lombardia,0306,CEDISU  - Universit… degli studi di Brescia,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0306,CEDISU  - Universit… degli studi di Brescia,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0306,CEDISU  - Universit… degli studi di Brescia,9,Mense attive a gestione indiretta - anno corrente,1
+01/11/2011,03,Lombardia,0306,CEDISU  - Universit… degli studi di Brescia,10,Posti a sedere in mense a gestione indiretta - anno corrente,450
+01/11/2011,03,Lombardia,0307,Fondazione EDUCatt di Milano,6,Posti alloggio in residenze - anno corrente,1466
+01/11/2011,03,Lombardia,0307,Fondazione EDUCatt di Milano,7,Mense attive a gestione diretta - anno corrente,4
+01/11/2011,03,Lombardia,0307,Fondazione EDUCatt di Milano,8,Posti a sedere in mense a gestione diretta - anno corrente,1082
+01/11/2011,03,Lombardia,0307,Fondazione EDUCatt di Milano,9,Mense attive a gestione indiretta - anno corrente,2
+01/11/2011,03,Lombardia,0307,Fondazione EDUCatt di Milano,10,Posti a sedere in mense a gestione indiretta - anno corrente,298
+01/11/2011,03,Lombardia,0308,"Universit… Carlo Cattaneo, Ufficio diritto allo studio",6,Posti alloggio in residenze - anno corrente,20
+01/11/2011,03,Lombardia,0308,"Universit… Carlo Cattaneo, Ufficio diritto allo studio",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0308,"Universit… Carlo Cattaneo, Ufficio diritto allo studio",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0308,"Universit… Carlo Cattaneo, Ufficio diritto allo studio",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0308,"Universit… Carlo Cattaneo, Ufficio diritto allo studio",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0311,"Universit… ''Vita-salute"" San Raffaele",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0311,"Universit… ''Vita-salute"" San Raffaele",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0311,"Universit… ''Vita-salute"" San Raffaele",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0311,"Universit… ''Vita-salute"" San Raffaele",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0311,"Universit… ''Vita-salute"" San Raffaele",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",6,Posti alloggio in residenze - anno corrente,38
+01/11/2011,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",9,Mense attive a gestione indiretta - anno corrente,1
+01/11/2011,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",10,Posti a sedere in mense a gestione indiretta - anno corrente,100
+01/11/2011,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,9,Mense attive a gestione indiretta - anno corrente,1
+01/11/2011,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,10,Posti a sedere in mense a gestione indiretta - anno corrente,200
+01/11/2011,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0330,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Scuole Civiche"" di Milano",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0330,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Scuole Civiche"" di Milano",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0330,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Scuole Civiche"" di Milano",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0330,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Scuole Civiche"" di Milano",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0330,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Scuole Civiche"" di Milano",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0331,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Societ… Umanitaria"" di Milano",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0331,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Societ… Umanitaria"" di Milano",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0331,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Societ… Umanitaria"" di Milano",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0331,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Societ… Umanitaria"" di Milano",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0331,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Societ… Umanitaria"" di Milano",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Universit… e la Ricerca Scientifica",6,Posti alloggio in residenze - anno corrente,615
+01/11/2011,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Universit… e la Ricerca Scientifica",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Universit… e la Ricerca Scientifica",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Universit… e la Ricerca Scientifica",9,Mense attive a gestione indiretta - anno corrente,4
+01/11/2011,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Universit… e la Ricerca Scientifica",10,Posti a sedere in mense a gestione indiretta - anno corrente,920
+01/11/2011,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,6,Posti alloggio in residenze - anno corrente,1590
+01/11/2011,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,9,Mense attive a gestione indiretta - anno corrente,9
+01/11/2011,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,10,Posti a sedere in mense a gestione indiretta - anno corrente,1380
+01/11/2011,05,Veneto,0501,ESU di Venezia,6,Posti alloggio in residenze - anno corrente,454
+01/11/2011,05,Veneto,0501,ESU di Venezia,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,05,Veneto,0501,ESU di Venezia,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,05,Veneto,0501,ESU di Venezia,9,Mense attive a gestione indiretta - anno corrente,1
+01/11/2011,05,Veneto,0501,ESU di Venezia,10,Posti a sedere in mense a gestione indiretta - anno corrente,176
+01/11/2011,05,Veneto,0502,Universit… di Venezia C… Foscari - Ufficio DSU,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,05,Veneto,0502,Universit… di Venezia C… Foscari - Ufficio DSU,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,05,Veneto,0502,Universit… di Venezia C… Foscari - Ufficio DSU,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,05,Veneto,0502,Universit… di Venezia C… Foscari - Ufficio DSU,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,05,Veneto,0502,Universit… di Venezia C… Foscari - Ufficio DSU,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,05,Veneto,0503,ESU di Padova,6,Posti alloggio in residenze - anno corrente,1571
+01/11/2011,05,Veneto,0503,ESU di Padova,7,Mense attive a gestione diretta - anno corrente,3
+01/11/2011,05,Veneto,0503,ESU di Padova,8,Posti a sedere in mense a gestione diretta - anno corrente,1370
+01/11/2011,05,Veneto,0503,ESU di Padova,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,05,Veneto,0503,ESU di Padova,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,05,Veneto,0504,Universit… di Padova - Ufficio DSU,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,05,Veneto,0504,Universit… di Padova - Ufficio DSU,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,05,Veneto,0504,Universit… di Padova - Ufficio DSU,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,05,Veneto,0504,Universit… di Padova - Ufficio DSU,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,05,Veneto,0504,Universit… di Padova - Ufficio DSU,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,05,Veneto,0505,ESU di Verona,6,Posti alloggio in residenze - anno corrente,303
+01/11/2011,05,Veneto,0505,ESU di Verona,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,05,Veneto,0505,ESU di Verona,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,05,Veneto,0505,ESU di Verona,9,Mense attive a gestione indiretta - anno corrente,2
+01/11/2011,05,Veneto,0505,ESU di Verona,10,Posti a sedere in mense a gestione indiretta - anno corrente,800
+01/11/2011,05,Veneto,0506,Universit… di Verona - Ufficio DSU,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,05,Veneto,0506,Universit… di Verona - Ufficio DSU,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,05,Veneto,0506,Universit… di Verona - Ufficio DSU,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,05,Veneto,0506,Universit… di Verona - Ufficio DSU,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,05,Veneto,0506,Universit… di Verona - Ufficio DSU,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,05,Veneto,0507,Universit… Iuav di Venezia - Ufficio DSU,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,05,Veneto,0507,Universit… Iuav di Venezia - Ufficio DSU,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,05,Veneto,0507,Universit… Iuav di Venezia - Ufficio DSU,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,05,Veneto,0507,Universit… Iuav di Venezia - Ufficio DSU,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,05,Veneto,0507,Universit… Iuav di Venezia - Ufficio DSU,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,06,Friuli-Venezia Giulia,0601,ERDISU di Trieste,6,Posti alloggio in residenze - anno corrente,521
+01/11/2011,06,Friuli-Venezia Giulia,0601,ERDISU di Trieste,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,06,Friuli-Venezia Giulia,0601,ERDISU di Trieste,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,06,Friuli-Venezia Giulia,0601,ERDISU di Trieste,9,Mense attive a gestione indiretta - anno corrente,27
+01/11/2011,06,Friuli-Venezia Giulia,0601,ERDISU di Trieste,10,Posti a sedere in mense a gestione indiretta - anno corrente,2900
+01/11/2011,06,Friuli-Venezia Giulia,0602,ERDISU di Udine,6,Posti alloggio in residenze - anno corrente,492
+01/11/2011,06,Friuli-Venezia Giulia,0602,ERDISU di Udine,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,06,Friuli-Venezia Giulia,0602,ERDISU di Udine,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,06,Friuli-Venezia Giulia,0602,ERDISU di Udine,9,Mense attive a gestione indiretta - anno corrente,3
+01/11/2011,06,Friuli-Venezia Giulia,0602,ERDISU di Udine,10,Posti a sedere in mense a gestione indiretta - anno corrente,636
+01/11/2011,07,Liguria,0701,A.R.S.S.U. Regione Liguria,6,Posti alloggio in residenze - anno corrente,940
+01/11/2011,07,Liguria,0701,A.R.S.S.U. Regione Liguria,7,Mense attive a gestione diretta - anno corrente,2
+01/11/2011,07,Liguria,0701,A.R.S.S.U. Regione Liguria,8,Posti a sedere in mense a gestione diretta - anno corrente,480
+01/11/2011,07,Liguria,0701,A.R.S.S.U. Regione Liguria,9,Mense attive a gestione indiretta - anno corrente,4
+01/11/2011,07,Liguria,0701,A.R.S.S.U. Regione Liguria,10,Posti a sedere in mense a gestione indiretta - anno corrente,625
+01/11/2011,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,6,Posti alloggio in residenze - anno corrente,3047
+01/11/2011,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,9,Mense attive a gestione indiretta - anno corrente,10
+01/11/2011,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,10,Posti a sedere in mense a gestione indiretta - anno corrente,1790
+01/11/2011,09,Toscana,0900,ARDSU Toscana,6,Posti alloggio in residenze - anno corrente,4237
+01/11/2011,09,Toscana,0900,ARDSU Toscana,7,Mense attive a gestione diretta - anno corrente,7
+01/11/2011,09,Toscana,0900,ARDSU Toscana,8,Posti a sedere in mense a gestione diretta - anno corrente,2812
+01/11/2011,09,Toscana,0900,ARDSU Toscana,9,Mense attive a gestione indiretta - anno corrente,6
+01/11/2011,09,Toscana,0900,ARDSU Toscana,10,Posti a sedere in mense a gestione indiretta - anno corrente,1310
+01/11/2011,10,Umbria,1001,Agenzia per il DSU dell'Umbria,6,Posti alloggio in residenze - anno corrente,1332
+01/11/2011,10,Umbria,1001,Agenzia per il DSU dell'Umbria,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,10,Umbria,1001,Agenzia per il DSU dell'Umbria,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,10,Umbria,1001,Agenzia per il DSU dell'Umbria,9,Mense attive a gestione indiretta - anno corrente,7
+01/11/2011,10,Umbria,1001,Agenzia per il DSU dell'Umbria,10,Posti a sedere in mense a gestione indiretta - anno corrente,1290
+01/11/2011,11,Marche,1101,ERSU di Ancona,6,Posti alloggio in residenze - anno corrente,501
+01/11/2011,11,Marche,1101,ERSU di Ancona,7,Mense attive a gestione diretta - anno corrente,2
+01/11/2011,11,Marche,1101,ERSU di Ancona,8,Posti a sedere in mense a gestione diretta - anno corrente,470
+01/11/2011,11,Marche,1101,ERSU di Ancona,9,Mense attive a gestione indiretta - anno corrente,1
+01/11/2011,11,Marche,1101,ERSU di Ancona,10,Posti a sedere in mense a gestione indiretta - anno corrente,120
+01/11/2011,11,Marche,1102,ERSU di Urbino,6,Posti alloggio in residenze - anno corrente,1591
+01/11/2011,11,Marche,1102,ERSU di Urbino,7,Mense attive a gestione diretta - anno corrente,2
+01/11/2011,11,Marche,1102,ERSU di Urbino,8,Posti a sedere in mense a gestione diretta - anno corrente,704
+01/11/2011,11,Marche,1102,ERSU di Urbino,9,Mense attive a gestione indiretta - anno corrente,1
+01/11/2011,11,Marche,1102,ERSU di Urbino,10,Posti a sedere in mense a gestione indiretta - anno corrente,180
+01/11/2011,11,Marche,1103,ERSU di Macerata,6,Posti alloggio in residenze - anno corrente,481
+01/11/2011,11,Marche,1103,ERSU di Macerata,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,11,Marche,1103,ERSU di Macerata,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,11,Marche,1103,ERSU di Macerata,9,Mense attive a gestione indiretta - anno corrente,3
+01/11/2011,11,Marche,1103,ERSU di Macerata,10,Posti a sedere in mense a gestione indiretta - anno corrente,568
+01/11/2011,11,Marche,1104,ERSU di Camerino,6,Posti alloggio in residenze - anno corrente,895
+01/11/2011,11,Marche,1104,ERSU di Camerino,7,Mense attive a gestione diretta - anno corrente,2
+01/11/2011,11,Marche,1104,ERSU di Camerino,8,Posti a sedere in mense a gestione diretta - anno corrente,518
+01/11/2011,11,Marche,1104,ERSU di Camerino,9,Mense attive a gestione indiretta - anno corrente,4
+01/11/2011,11,Marche,1104,ERSU di Camerino,10,Posti a sedere in mense a gestione indiretta - anno corrente,-2
+01/11/2011,12,Lazio,1200,LAZIODISU,6,Posti alloggio in residenze - anno corrente,2267
+01/11/2011,12,Lazio,1200,LAZIODISU,7,Mense attive a gestione diretta - anno corrente,1
+01/11/2011,12,Lazio,1200,LAZIODISU,8,Posti a sedere in mense a gestione diretta - anno corrente,544
+01/11/2011,12,Lazio,1200,LAZIODISU,9,Mense attive a gestione indiretta - anno corrente,16
+01/11/2011,12,Lazio,1200,LAZIODISU,10,Posti a sedere in mense a gestione indiretta - anno corrente,2717
+01/11/2011,12,Lazio,1205,Universit… LUMSA - Ufficio Diritto allo Studio,6,Posti alloggio in residenze - anno corrente,31
+01/11/2011,12,Lazio,1205,Universit… LUMSA - Ufficio Diritto allo Studio,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,12,Lazio,1205,Universit… LUMSA - Ufficio Diritto allo Studio,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,12,Lazio,1205,Universit… LUMSA - Ufficio Diritto allo Studio,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,12,Lazio,1205,Universit… LUMSA - Ufficio Diritto allo Studio,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,12,Lazio,1206,Universit… LUISS - Diritto allo studio,6,Posti alloggio in residenze - anno corrente,11
+01/11/2011,12,Lazio,1206,Universit… LUISS - Diritto allo studio,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,12,Lazio,1206,Universit… LUISS - Diritto allo studio,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,12,Lazio,1206,Universit… LUISS - Diritto allo studio,9,Mense attive a gestione indiretta - anno corrente,2
+01/11/2011,12,Lazio,1206,Universit… LUISS - Diritto allo studio,10,Posti a sedere in mense a gestione indiretta - anno corrente,370
+01/11/2011,12,Lazio,1207,"Universit… degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",6,Posti alloggio in residenze - anno corrente,18
+01/11/2011,12,Lazio,1207,"Universit… degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,12,Lazio,1207,"Universit… degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,12,Lazio,1207,"Universit… degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",9,Mense attive a gestione indiretta - anno corrente,1
+01/11/2011,12,Lazio,1207,"Universit… degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",10,Posti a sedere in mense a gestione indiretta - anno corrente,180
+01/11/2011,12,Lazio,1209,"Universit… ''Campus Bio-Medico"" - Ufficio Diritto allo Studio",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,12,Lazio,1209,"Universit… ''Campus Bio-Medico"" - Ufficio Diritto allo Studio",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,12,Lazio,1209,"Universit… ''Campus Bio-Medico"" - Ufficio Diritto allo Studio",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,12,Lazio,1209,"Universit… ''Campus Bio-Medico"" - Ufficio Diritto allo Studio",9,Mense attive a gestione indiretta - anno corrente,3
+01/11/2011,12,Lazio,1209,"Universit… ''Campus Bio-Medico"" - Ufficio Diritto allo Studio",10,Posti a sedere in mense a gestione indiretta - anno corrente,521
+01/11/2011,12,Lazio,1213,LUSPIO - Ufficio Diritto allo Studio,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,12,Lazio,1213,LUSPIO - Ufficio Diritto allo Studio,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,12,Lazio,1213,LUSPIO - Ufficio Diritto allo Studio,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,12,Lazio,1213,LUSPIO - Ufficio Diritto allo Studio,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,12,Lazio,1213,LUSPIO - Ufficio Diritto allo Studio,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,13,Abruzzo,1301,ADSU di L'Aquila,6,Posti alloggio in residenze - anno corrente,237
+01/11/2011,13,Abruzzo,1301,ADSU di L'Aquila,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,13,Abruzzo,1301,ADSU di L'Aquila,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,13,Abruzzo,1301,ADSU di L'Aquila,9,Mense attive a gestione indiretta - anno corrente,3
+01/11/2011,13,Abruzzo,1301,ADSU di L'Aquila,10,Posti a sedere in mense a gestione indiretta - anno corrente,300
+01/11/2011,13,Abruzzo,1302,ADSU di Teramo,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,13,Abruzzo,1302,ADSU di Teramo,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,13,Abruzzo,1302,ADSU di Teramo,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,13,Abruzzo,1302,ADSU di Teramo,9,Mense attive a gestione indiretta - anno corrente,3
+01/11/2011,13,Abruzzo,1302,ADSU di Teramo,10,Posti a sedere in mense a gestione indiretta - anno corrente,200
+01/11/2011,13,Abruzzo,1303,ADSU di Chieti,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,13,Abruzzo,1303,ADSU di Chieti,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,13,Abruzzo,1303,ADSU di Chieti,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,13,Abruzzo,1303,ADSU di Chieti,9,Mense attive a gestione indiretta - anno corrente,2
+01/11/2011,13,Abruzzo,1303,ADSU di Chieti,10,Posti a sedere in mense a gestione indiretta - anno corrente,752
+01/11/2011,14,Molise,1401,ESU del Molise,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,14,Molise,1401,ESU del Molise,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,14,Molise,1401,ESU del Molise,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,14,Molise,1401,ESU del Molise,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,14,Molise,1401,ESU del Molise,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",6,Posti alloggio in residenze - anno corrente,209
+01/11/2011,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,15,Campania,1502,ADISU della Seconda Universit… degli Studi di Napoli,6,Posti alloggio in residenze - anno corrente,10
+01/11/2011,15,Campania,1502,ADISU della Seconda Universit… degli Studi di Napoli,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,15,Campania,1502,ADISU della Seconda Universit… degli Studi di Napoli,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,15,Campania,1502,ADISU della Seconda Universit… degli Studi di Napoli,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,15,Campania,1502,ADISU della Seconda Universit… degli Studi di Napoli,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,15,Campania,1503,EDISU di Salerno,6,Posti alloggio in residenze - anno corrente,282
+01/11/2011,15,Campania,1503,EDISU di Salerno,7,Mense attive a gestione diretta - anno corrente,1
+01/11/2011,15,Campania,1503,EDISU di Salerno,8,Posti a sedere in mense a gestione diretta - anno corrente,1610
+01/11/2011,15,Campania,1503,EDISU di Salerno,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,15,Campania,1503,EDISU di Salerno,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,15,Campania,1504,ADISU dell'Universit… del Sannio,6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,15,Campania,1504,ADISU dell'Universit… del Sannio,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,15,Campania,1504,ADISU dell'Universit… del Sannio,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,15,Campania,1504,ADISU dell'Universit… del Sannio,9,Mense attive a gestione indiretta - anno corrente,1
+01/11/2011,15,Campania,1504,ADISU dell'Universit… del Sannio,10,Posti a sedere in mense a gestione indiretta - anno corrente,120
+01/11/2011,15,Campania,1506,"ADISU Universit… degli studi di Napoli ''Parthenope""",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,15,Campania,1506,"ADISU Universit… degli studi di Napoli ''Parthenope""",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,15,Campania,1506,"ADISU Universit… degli studi di Napoli ''Parthenope""",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,15,Campania,1506,"ADISU Universit… degli studi di Napoli ''Parthenope""",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,15,Campania,1506,"ADISU Universit… degli studi di Napoli ''Parthenope""",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,15,Campania,1507,"ADISU ''L'Orientale""",6,Posti alloggio in residenze - anno corrente,0
+01/11/2011,15,Campania,1507,"ADISU ''L'Orientale""",7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,15,Campania,1507,"ADISU ''L'Orientale""",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,15,Campania,1507,"ADISU ''L'Orientale""",9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,15,Campania,1507,"ADISU ''L'Orientale""",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,6,Posti alloggio in residenze - anno corrente,40
+01/11/2011,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,16,Puglia,1600,ADISU Puglia,6,Posti alloggio in residenze - anno corrente,1440
+01/11/2011,16,Puglia,1600,ADISU Puglia,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,16,Puglia,1600,ADISU Puglia,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,16,Puglia,1600,ADISU Puglia,9,Mense attive a gestione indiretta - anno corrente,13
+01/11/2011,16,Puglia,1600,ADISU Puglia,10,Posti a sedere in mense a gestione indiretta - anno corrente,2368
+01/11/2011,17,Basilicata,1701,ARDSU della Basilicata,6,Posti alloggio in residenze - anno corrente,100
+01/11/2011,17,Basilicata,1701,ARDSU della Basilicata,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,17,Basilicata,1701,ARDSU della Basilicata,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,17,Basilicata,1701,ARDSU della Basilicata,9,Mense attive a gestione indiretta - anno corrente,3
+01/11/2011,17,Basilicata,1701,ARDSU della Basilicata,10,Posti a sedere in mense a gestione indiretta - anno corrente,230
+01/11/2011,18,Calabria,1801,Universit… Mediterranea di Reggio Calabria - Ar.Di.S. Mediterranea,6,Posti alloggio in residenze - anno corrente,104
+01/11/2011,18,Calabria,1801,Universit… Mediterranea di Reggio Calabria - Ar.Di.S. Mediterranea,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,18,Calabria,1801,Universit… Mediterranea di Reggio Calabria - Ar.Di.S. Mediterranea,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,18,Calabria,1801,Universit… Mediterranea di Reggio Calabria - Ar.Di.S. Mediterranea,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,18,Calabria,1801,Universit… Mediterranea di Reggio Calabria - Ar.Di.S. Mediterranea,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,18,Calabria,1802,Centro residenziale dell'Universit… degli studi della Calabria,6,Posti alloggio in residenze - anno corrente,2224
+01/11/2011,18,Calabria,1802,Centro residenziale dell'Universit… degli studi della Calabria,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,18,Calabria,1802,Centro residenziale dell'Universit… degli studi della Calabria,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,18,Calabria,1802,Centro residenziale dell'Universit… degli studi della Calabria,9,Mense attive a gestione indiretta - anno corrente,3
+01/11/2011,18,Calabria,1802,Centro residenziale dell'Universit… degli studi della Calabria,10,Posti a sedere in mense a gestione indiretta - anno corrente,1216
+01/11/2011,18,Calabria,1803,ARDIS Catanzaro,6,Posti alloggio in residenze - anno corrente,169
+01/11/2011,18,Calabria,1803,ARDIS Catanzaro,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,18,Calabria,1803,ARDIS Catanzaro,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,18,Calabria,1803,ARDIS Catanzaro,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,18,Calabria,1803,ARDIS Catanzaro,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,19,Sicilia,1901,ERSU Palermo,6,Posti alloggio in residenze - anno corrente,750
+01/11/2011,19,Sicilia,1901,ERSU Palermo,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,19,Sicilia,1901,ERSU Palermo,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,19,Sicilia,1901,ERSU Palermo,9,Mense attive a gestione indiretta - anno corrente,7
+01/11/2011,19,Sicilia,1901,ERSU Palermo,10,Posti a sedere in mense a gestione indiretta - anno corrente,1170
+01/11/2011,19,Sicilia,1902,ERSU Messina,6,Posti alloggio in residenze - anno corrente,192
+01/11/2011,19,Sicilia,1902,ERSU Messina,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,19,Sicilia,1902,ERSU Messina,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,19,Sicilia,1902,ERSU Messina,9,Mense attive a gestione indiretta - anno corrente,4
+01/11/2011,19,Sicilia,1902,ERSU Messina,10,Posti a sedere in mense a gestione indiretta - anno corrente,1294
+01/11/2011,19,Sicilia,1903,ERSU Catania,6,Posti alloggio in residenze - anno corrente,788
+01/11/2011,19,Sicilia,1903,ERSU Catania,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,19,Sicilia,1903,ERSU Catania,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,19,Sicilia,1903,ERSU Catania,9,Mense attive a gestione indiretta - anno corrente,2
+01/11/2011,19,Sicilia,1903,ERSU Catania,10,Posti a sedere in mense a gestione indiretta - anno corrente,400
+01/11/2011,19,Sicilia,1904,ERSU di Enna,6,Posti alloggio in residenze - anno corrente,100
+01/11/2011,19,Sicilia,1904,ERSU di Enna,7,Mense attive a gestione diretta - anno corrente,0
+01/11/2011,19,Sicilia,1904,ERSU di Enna,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2011,19,Sicilia,1904,ERSU di Enna,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,19,Sicilia,1904,ERSU di Enna,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2011,20,Sardegna,2001,ERSU di Cagliari,6,Posti alloggio in residenze - anno corrente,891
+01/11/2011,20,Sardegna,2001,ERSU di Cagliari,7,Mense attive a gestione diretta - anno corrente,2
+01/11/2011,20,Sardegna,2001,ERSU di Cagliari,8,Posti a sedere in mense a gestione diretta - anno corrente,660
+01/11/2011,20,Sardegna,2001,ERSU di Cagliari,9,Mense attive a gestione indiretta - anno corrente,2
+01/11/2011,20,Sardegna,2001,ERSU di Cagliari,10,Posti a sedere in mense a gestione indiretta - anno corrente,404
+01/11/2011,20,Sardegna,2002,ERSU di Sassari,6,Posti alloggio in residenze - anno corrente,567
+01/11/2011,20,Sardegna,2002,ERSU di Sassari,7,Mense attive a gestione diretta - anno corrente,2
+01/11/2011,20,Sardegna,2002,ERSU di Sassari,8,Posti a sedere in mense a gestione diretta - anno corrente,600
+01/11/2011,20,Sardegna,2002,ERSU di Sassari,9,Mense attive a gestione indiretta - anno corrente,0
+01/11/2011,20,Sardegna,2002,ERSU di Sassari,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,

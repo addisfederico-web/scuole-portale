@@ -1,0 +1,337 @@
+ANNO_SOLARE,CODICE_REGIONE,NOME_REGIONE,CODICE_TIPOLOGIA_PERSONALE,DESCRIZIONE_TIPOLOGIA_PERSONALE,NUMERO
+2022,01,Piemonte,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,01,Piemonte,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,01,Piemonte,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,01,Piemonte,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,01,Piemonte,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,01,Piemonte,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,01,Piemonte,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,01,Piemonte,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,01,Piemonte,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,01,Piemonte,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,01,Piemonte,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,01,Piemonte,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,01,Piemonte,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,01,Piemonte,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,01,Piemonte,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,01,Piemonte,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,02,Valle d'Aosta,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,02,Valle d'Aosta,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,02,Valle d'Aosta,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,02,Valle d'Aosta,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,02,Valle d'Aosta,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,02,Valle d'Aosta,116,Dipendente dalla Regione a tempo determinato femmina - numero,1
+2022,02,Valle d'Aosta,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,02,Valle d'Aosta,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,1
+2022,02,Valle d'Aosta,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,02,Valle d'Aosta,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,02,Valle d'Aosta,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,02,Valle d'Aosta,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,02,Valle d'Aosta,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,02,Valle d'Aosta,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,02,Valle d'Aosta,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,02,Valle d'Aosta,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,03,Lombardia,111,Dipendente dall'Ente a tempo determinato maschio - numero,40
+2022,03,Lombardia,112,Dipendente dall'Ente a tempo determinato femmina - numero,63
+2022,03,Lombardia,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,152
+2022,03,Lombardia,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,245
+2022,03,Lombardia,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,03,Lombardia,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,03,Lombardia,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,03,Lombardia,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,03,Lombardia,119,Dipendente dall'ateneo a tempo determinato maschio - numero,3
+2022,03,Lombardia,120,Dipendente dall'ateneo a tempo determinato femmina - numero,11
+2022,03,Lombardia,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,25
+2022,03,Lombardia,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,86
+2022,03,Lombardia,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,03,Lombardia,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,03,Lombardia,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,03,Lombardia,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,0421,Trentino Alto Adige - Bolzano,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,0421,Trentino Alto Adige - Bolzano,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,0421,Trentino Alto Adige - Bolzano,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,0421,Trentino Alto Adige - Bolzano,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,0421,Trentino Alto Adige - Bolzano,115,Dipendente dalla Regione a tempo determinato maschio - numero,1
+2022,0421,Trentino Alto Adige - Bolzano,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,0421,Trentino Alto Adige - Bolzano,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,3
+2022,0421,Trentino Alto Adige - Bolzano,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,0421,Trentino Alto Adige - Bolzano,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,0421,Trentino Alto Adige - Bolzano,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,0421,Trentino Alto Adige - Bolzano,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,0421,Trentino Alto Adige - Bolzano,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,0421,Trentino Alto Adige - Bolzano,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,0421,Trentino Alto Adige - Bolzano,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,0421,Trentino Alto Adige - Bolzano,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,0421,Trentino Alto Adige - Bolzano,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,0422,Trentino Alto Adige - Trento,111,Dipendente dall'Ente a tempo determinato maschio - numero,1
+2022,0422,Trentino Alto Adige - Trento,112,Dipendente dall'Ente a tempo determinato femmina - numero,9
+2022,0422,Trentino Alto Adige - Trento,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,8
+2022,0422,Trentino Alto Adige - Trento,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,75
+2022,0422,Trentino Alto Adige - Trento,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,0422,Trentino Alto Adige - Trento,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,0422,Trentino Alto Adige - Trento,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,0422,Trentino Alto Adige - Trento,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,0422,Trentino Alto Adige - Trento,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,0422,Trentino Alto Adige - Trento,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,0422,Trentino Alto Adige - Trento,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,0422,Trentino Alto Adige - Trento,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,0422,Trentino Alto Adige - Trento,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,0422,Trentino Alto Adige - Trento,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,0422,Trentino Alto Adige - Trento,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,0422,Trentino Alto Adige - Trento,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,05,Veneto,111,Dipendente dall'Ente a tempo determinato maschio - numero,4
+2022,05,Veneto,112,Dipendente dall'Ente a tempo determinato femmina - numero,6
+2022,05,Veneto,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,41
+2022,05,Veneto,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,20
+2022,05,Veneto,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,05,Veneto,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,05,Veneto,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,05,Veneto,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,05,Veneto,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,05,Veneto,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,05,Veneto,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,05,Veneto,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,05,Veneto,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,05,Veneto,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,05,Veneto,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,05,Veneto,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,06,Friuli-Venezia Giulia,111,Dipendente dall'Ente a tempo determinato maschio - numero,3
+2022,06,Friuli-Venezia Giulia,112,Dipendente dall'Ente a tempo determinato femmina - numero,1
+2022,06,Friuli-Venezia Giulia,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,12
+2022,06,Friuli-Venezia Giulia,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,12
+2022,06,Friuli-Venezia Giulia,115,Dipendente dalla Regione a tempo determinato maschio - numero,3
+2022,06,Friuli-Venezia Giulia,116,Dipendente dalla Regione a tempo determinato femmina - numero,1
+2022,06,Friuli-Venezia Giulia,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,12
+2022,06,Friuli-Venezia Giulia,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,12
+2022,06,Friuli-Venezia Giulia,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,06,Friuli-Venezia Giulia,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,06,Friuli-Venezia Giulia,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,06,Friuli-Venezia Giulia,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,06,Friuli-Venezia Giulia,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,06,Friuli-Venezia Giulia,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,06,Friuli-Venezia Giulia,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,06,Friuli-Venezia Giulia,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,07,Liguria,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,07,Liguria,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,07,Liguria,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,07,Liguria,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,07,Liguria,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,07,Liguria,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,07,Liguria,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,07,Liguria,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,07,Liguria,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,07,Liguria,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,07,Liguria,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,07,Liguria,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,07,Liguria,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,07,Liguria,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,07,Liguria,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,07,Liguria,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,08,Emilia-Romagna,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,08,Emilia-Romagna,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,08,Emilia-Romagna,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,08,Emilia-Romagna,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,08,Emilia-Romagna,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,08,Emilia-Romagna,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,08,Emilia-Romagna,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,08,Emilia-Romagna,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,08,Emilia-Romagna,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,08,Emilia-Romagna,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,08,Emilia-Romagna,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,08,Emilia-Romagna,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,08,Emilia-Romagna,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,08,Emilia-Romagna,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,08,Emilia-Romagna,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,08,Emilia-Romagna,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,09,Toscana,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,09,Toscana,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,09,Toscana,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,09,Toscana,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,09,Toscana,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,09,Toscana,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,09,Toscana,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,09,Toscana,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,09,Toscana,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,09,Toscana,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,09,Toscana,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,09,Toscana,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,09,Toscana,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,09,Toscana,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,09,Toscana,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,09,Toscana,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,10,Umbria,111,Dipendente dall'Ente a tempo determinato maschio - numero,1
+2022,10,Umbria,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,10,Umbria,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,12
+2022,10,Umbria,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,10,Umbria,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,10,Umbria,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,10,Umbria,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,10,Umbria,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,10,Umbria,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,10,Umbria,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,10,Umbria,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,10,Umbria,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,10,Umbria,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,10,Umbria,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,10,Umbria,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,10,Umbria,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,11,Marche,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,11,Marche,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,11,Marche,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,11,Marche,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,11,Marche,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,11,Marche,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,11,Marche,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,11,Marche,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,11,Marche,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,11,Marche,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,11,Marche,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,11,Marche,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,11,Marche,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,11,Marche,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,11,Marche,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,11,Marche,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,12,Lazio,111,Dipendente dall'Ente a tempo determinato maschio - numero,15
+2022,12,Lazio,112,Dipendente dall'Ente a tempo determinato femmina - numero,19
+2022,12,Lazio,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,68
+2022,12,Lazio,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,81
+2022,12,Lazio,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,12,Lazio,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,12,Lazio,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,12,Lazio,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,12,Lazio,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,12,Lazio,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,12,Lazio,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,12,Lazio,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,12,Lazio,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,12,Lazio,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,12,Lazio,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,12,Lazio,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,13,Abruzzo,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,13,Abruzzo,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,13,Abruzzo,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,13,Abruzzo,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,13,Abruzzo,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,13,Abruzzo,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,13,Abruzzo,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,13,Abruzzo,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,13,Abruzzo,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,13,Abruzzo,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,13,Abruzzo,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,13,Abruzzo,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,13,Abruzzo,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,1
+2022,13,Abruzzo,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,13,Abruzzo,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,9
+2022,13,Abruzzo,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,14,Molise,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,14,Molise,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,14,Molise,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,14,Molise,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,14,Molise,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,14,Molise,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,14,Molise,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,14,Molise,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,14,Molise,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,14,Molise,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,14,Molise,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,14,Molise,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,14,Molise,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,14,Molise,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,14,Molise,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,14,Molise,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,15,Campania,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,15,Campania,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,15,Campania,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,15,Campania,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,15,Campania,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,15,Campania,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,15,Campania,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,15,Campania,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,15,Campania,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,15,Campania,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,15,Campania,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,15,Campania,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,15,Campania,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,15,Campania,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,15,Campania,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,15,Campania,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,16,Puglia,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,16,Puglia,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,16,Puglia,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,16,Puglia,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,16,Puglia,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,16,Puglia,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,16,Puglia,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,16,Puglia,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,16,Puglia,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,16,Puglia,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,16,Puglia,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,16,Puglia,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,16,Puglia,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,16,Puglia,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,16,Puglia,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,16,Puglia,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,17,Basilicata,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,17,Basilicata,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,17,Basilicata,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,17,Basilicata,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,17,Basilicata,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,17,Basilicata,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,17,Basilicata,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,17,Basilicata,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,17,Basilicata,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,17,Basilicata,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,17,Basilicata,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,17,Basilicata,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,17,Basilicata,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,17,Basilicata,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,17,Basilicata,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,17,Basilicata,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,18,Calabria,111,Dipendente dall'Ente a tempo determinato maschio - numero,1
+2022,18,Calabria,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,18,Calabria,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,4
+2022,18,Calabria,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,18,Calabria,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,18,Calabria,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,18,Calabria,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,18,Calabria,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,18,Calabria,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,18,Calabria,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,18,Calabria,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,18,Calabria,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,18,Calabria,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,18,Calabria,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,18,Calabria,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,18,Calabria,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,19,Sicilia,111,Dipendente dall'Ente a tempo determinato maschio - numero,0
+2022,19,Sicilia,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,19,Sicilia,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,0
+2022,19,Sicilia,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,19,Sicilia,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,19,Sicilia,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,19,Sicilia,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,19,Sicilia,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,19,Sicilia,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,19,Sicilia,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,19,Sicilia,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,19,Sicilia,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,19,Sicilia,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,19,Sicilia,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,19,Sicilia,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,19,Sicilia,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0
+2022,20,Sardegna,111,Dipendente dall'Ente a tempo determinato maschio - numero,1
+2022,20,Sardegna,112,Dipendente dall'Ente a tempo determinato femmina - numero,0
+2022,20,Sardegna,113,Dipendente dall'Ente a tempo determinato maschio - mesi lavorati,12
+2022,20,Sardegna,114,Dipendente dall'Ente a tempo determinato femmina - mesi lavorati,0
+2022,20,Sardegna,115,Dipendente dalla Regione a tempo determinato maschio - numero,0
+2022,20,Sardegna,116,Dipendente dalla Regione a tempo determinato femmina - numero,0
+2022,20,Sardegna,117,Dipendente dalla Regione a tempo determinato maschio - mesi lavorati,0
+2022,20,Sardegna,118,Dipendente dalla Regione a tempo determinato femmina - mesi lavorati,0
+2022,20,Sardegna,119,Dipendente dall'ateneo a tempo determinato maschio - numero,0
+2022,20,Sardegna,120,Dipendente dall'ateneo a tempo determinato femmina - numero,0
+2022,20,Sardegna,121,Dipendente dall'ateneo a tempo determinato maschio - mesi lavorati,0
+2022,20,Sardegna,122,Dipendente dall'ateneo a tempo determinato femmina - mesi lavorati,0
+2022,20,Sardegna,123,Dipendente da altro Ente Pubblico a tempo determinato maschio - numero,0
+2022,20,Sardegna,124,Dipendente da altro Ente Pubblico a tempo determinato femmina - numero,0
+2022,20,Sardegna,125,Dipendente da altro Ente Pubblico a tempo determinato maschio - mesi lavorati,0
+2022,20,Sardegna,126,Dipendente da altro Ente Pubblico a tempo determinato femmina - mesi lavorati,0

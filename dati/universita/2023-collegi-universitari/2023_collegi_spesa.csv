@@ -1,0 +1,430 @@
+ANNO_SOLARE,TIPOLOGIA_COLLEGIO,CODICE_COLLEGIO,NOME_COLLEGIO,TIPOLOGIA_ISTITUTO,CODICE_SPESA,DESCRIZIONE_SPESA,SPESA_LAUREA,SPESA_DOTTORATO,SPESA_SPECIALIZZAZIONE
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,16500,0,0
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,3196856,219279,15388
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S   ,5,Mobilità internazionale - Spesa per contributi concessi,16600,2400,0
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,148999,0,0
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,7000,0,0
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,87678,0,0
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,23082,,
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,871251,0,0
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,1783056,11715,64389
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S   ,5,Mobilità internazionale - Spesa per contributi concessi,11670,0,0
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,4300,0,0
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,26500,0,0
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,0313,"Almo Collegio ''Borromeo""",S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,111024,0,0
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,1415556,541242,124902
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S   ,5,Mobilità internazionale - Spesa per contributi concessi,11390,0,0
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,4640,0,0
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,1460,0,0
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,0316,Collegio universitario Ghislieri,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,"431556,882",143000,0
+2022,CLR,0316,Collegio universitario Ghislieri,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,"1772756,06","58243,887",0
+2022,CLR,0316,Collegio universitario Ghislieri,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,0316,Collegio universitario Ghislieri,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,0316,Collegio universitario Ghislieri,S   ,5,Mobilità internazionale - Spesa per contributi concessi,21405,450,0
+2022,CLR,0316,Collegio universitario Ghislieri,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,0316,Collegio universitario Ghislieri,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,"21931,25",0,0
+2022,CLR,0316,Collegio universitario Ghislieri,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,7400,0,0
+2022,CLR,0316,Collegio universitario Ghislieri,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,83,0
+2022,CLR,0316,Collegio universitario Ghislieri,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,0316,Collegio universitario Ghislieri,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,4050,"30301,6",0
+2022,CLR,0316,Collegio universitario Ghislieri,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,0316,Collegio universitario Ghislieri,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,0316,Collegio universitario Ghislieri,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,0316,Collegio universitario Ghislieri,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,0316,Collegio universitario Ghislieri,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,0316,Collegio universitario Ghislieri,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,0316,Collegio universitario Ghislieri,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,0316,Collegio universitario Ghislieri,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,0316,Collegio universitario Ghislieri,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,0316,Collegio universitario Ghislieri,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,0316,Collegio universitario Ghislieri,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,376000,0,0
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,509630,50320,0
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,0,0
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,7100,0,0
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,4800,0,0
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,169950,10450,25900
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,0,0
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,0,0
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,13850,,
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,0318,Fondazione Collegio delle Università Milanesi,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,0,0
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,64575,18675,0
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,800,0,0
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,0,0
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,0,0
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,0346,Collegio Universitario Lucchini di Brescia,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CS,0349,Collegio Cairoli di Pavia,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,69687,2403,0
+2022,CS,0349,Collegio Cairoli di Pavia,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,"12471,3",9766,0
+2022,CS,0349,Collegio Cairoli di Pavia,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CS,0349,Collegio Cairoli di Pavia,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CS,0349,Collegio Cairoli di Pavia,S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,0,0
+2022,CS,0349,Collegio Cairoli di Pavia,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CS,0349,Collegio Cairoli di Pavia,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,7200,0,0
+2022,CS,0349,Collegio Cairoli di Pavia,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,1450,0,0
+2022,CS,0349,Collegio Cairoli di Pavia,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CS,0349,Collegio Cairoli di Pavia,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,7250,0,0
+2022,CS,0349,Collegio Cairoli di Pavia,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,1990,0,0
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,0,0
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,3114000,2400,0
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S   ,5,Mobilità internazionale - Spesa per contributi concessi,21950,0,0
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,10840,0,0
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,0,0
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,0508,"Collegio universitario ''don Nicola Mazza""",S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,169787,0,0
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,"6972334,27",0,0
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,0,0
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,0,0
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,"145319,07",,
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,31363,62727,0
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,345754,0,0
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,4934,0
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,86347,0
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,10120,,
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,0806,Fondazione Collegio San Carlo di Modena,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CS,0904,Scuola normale superiore,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,"1557062,418","84918,02182",0
+2022,CS,0904,Scuola normale superiore,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,0,0
+2022,CS,0904,Scuola normale superiore,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,227200,"1088262,22",0
+2022,CS,0904,Scuola normale superiore,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CS,0904,Scuola normale superiore,S   ,5,Mobilità internazionale - Spesa per contributi concessi,"48192,08",313675,0
+2022,CS,0904,Scuola normale superiore,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,"4899,86","5100,05",0
+2022,CS,0904,Scuola normale superiore,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,68895,37980,0
+2022,CS,0904,Scuola normale superiore,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CS,0904,Scuola normale superiore,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CS,0904,Scuola normale superiore,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CS,0904,Scuola normale superiore,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,"377505,13",0,0
+2022,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,"1593456,48",0,0
+2022,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,0,0
+2022,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,29200,162800,0
+2022,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,S   ,5,Mobilità internazionale - Spesa per contributi concessi,115976,205346,0
+2022,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,3500
+2022,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,15200,0,0
+2022,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,223722,306450,0
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,186000,0,0
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,0,0
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,0,0
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,2000,0,0
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,0,0
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,11625,,
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,1002,Collegio della Sapienza - Fondazione ONAOSI di Perugia,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,443517,42921,9538
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,0,0
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,0,0
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,0,0
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,11372,,
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,1211,Associazione Cuir ,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,0,0
+2022,CLR,1211,Associazione Cuir ,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,882683,0,0
+2022,CLR,1211,Associazione Cuir ,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,1211,Associazione Cuir ,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,1211,Associazione Cuir ,S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,0,0
+2022,CLR,1211,Associazione Cuir ,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,1211,Associazione Cuir ,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,1211,Associazione Cuir ,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,1211,Associazione Cuir ,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,1211,Associazione Cuir ,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,1211,Associazione Cuir ,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,0,0
+2022,CLR,1211,Associazione Cuir ,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,1211,Associazione Cuir ,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,1211,Associazione Cuir ,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,1211,Associazione Cuir ,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,1211,Associazione Cuir ,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,1211,Associazione Cuir ,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,1211,Associazione Cuir ,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,1211,Associazione Cuir ,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,1211,Associazione Cuir ,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,1211,Associazione Cuir ,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,1211,Associazione Cuir ,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,1212,Fondazione Rui - ROMA,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,"43561,34",0,0
+2022,CLR,1212,Fondazione Rui - ROMA,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,"4054435,18","19223,82",6182
+2022,CLR,1212,Fondazione Rui - ROMA,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,1212,Fondazione Rui - ROMA,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,1212,Fondazione Rui - ROMA,S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,0,0
+2022,CLR,1212,Fondazione Rui - ROMA,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,1212,Fondazione Rui - ROMA,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,1212,Fondazione Rui - ROMA,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,1212,Fondazione Rui - ROMA,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,1212,Fondazione Rui - ROMA,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,1212,Fondazione Rui - ROMA,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,0,0
+2022,CLR,1212,Fondazione Rui - ROMA,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,1212,Fondazione Rui - ROMA,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,1212,Fondazione Rui - ROMA,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,1212,Fondazione Rui - ROMA,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,1212,Fondazione Rui - ROMA,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,1212,Fondazione Rui - ROMA,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,1212,Fondazione Rui - ROMA,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,1212,Fondazione Rui - ROMA,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,1212,Fondazione Rui - ROMA,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,1212,Fondazione Rui - ROMA,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,1212,Fondazione Rui - ROMA,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,439090,0,0
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,0,0
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S   ,5,Mobilità internazionale - Spesa per contributi concessi,3623,0,0
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,0,0
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,1214,Collegio Universitario Pozzani di Roma,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,0,0
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,269000,3000,7000
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,0,0
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,0,0
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,1508,Ipe - Istituto per ricerche ed attività educative,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,1905,Associazione ARCES,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,24270,0,0
+2022,CLR,1905,Associazione ARCES,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,"158397,75",480,0
+2022,CLR,1905,Associazione ARCES,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,1905,Associazione ARCES,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,1905,Associazione ARCES,S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,0,0
+2022,CLR,1905,Associazione ARCES,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,0,0
+2022,CLR,1905,Associazione ARCES,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,1905,Associazione ARCES,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,1905,Associazione ARCES,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,1905,Associazione ARCES,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,1905,Associazione ARCES,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,0,0
+2022,CLR,1905,Associazione ARCES,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,1905,Associazione ARCES,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,"17318,5",,
+2022,CLR,1905,Associazione ARCES,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,1905,Associazione ARCES,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,1905,Associazione ARCES,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,1905,Associazione ARCES,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,1905,Associazione ARCES,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,1905,Associazione ARCES,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,1905,Associazione ARCES,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,1905,Associazione ARCES,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,1905,Associazione ARCES,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S   ,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,0,0
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S   ,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,88670,1350,800
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S   ,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,0,0
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S   ,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,0,0
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S   ,5,Mobilità internazionale - Spesa per contributi concessi,0,0,0
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S   ,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,2910,0,0
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S   ,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,0,0
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S   ,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,0,0
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S   ,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,0,0
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S   ,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,0,0
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S   ,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,0,0
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S_AF,1,Posti alloggio e contributi-alloggio - Spesa per posti alloggio assegnati gratuitamente,0,,
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S_AF,2,Posti alloggio e contributi-alloggio - Spesa per posti alloggio a tariffa agevolata,0,,
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S_AF,3,Posti alloggio e contributi-alloggio - Spesa per contributi assegnati per alloggio esterno,0,,
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S_AF,4,Prestiti di onore e altri prestiti agevolati - Spesa per prestiti concessi,0,,
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S_AF,5,Mobilità internazionale - Spesa per contributi concessi,0,,
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S_AF,6,Interventi a favore di studenti in situazione di disabilità - Spesa per interventi concessi,0,,
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S_AF,7,Attività di collaborazione a tempo parziale - Spesa per attività di collaborazione a tempo parziale,0,,
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S_AF,8,Altri interventi di tipo finanziario - Spesa per premi per il conseguimento del titolo,0,,
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S_AF,9,Altri interventi di tipo finanziario - Spesa per contributi finanziari per il trasporto,0,,
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S_AF,10,Altri interventi di tipo finanziario - Spesa per contributi straordinari,0,,
+2022,CLR,2003,College Universitario Sant’Efisio di Cagliari,S_AF,11,Altri interventi di tipo finanziario - Spesa per altri sussidi concessi,0,,

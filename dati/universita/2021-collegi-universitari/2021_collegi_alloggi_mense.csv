@@ -1,0 +1,81 @@
+DATA,TIPOLOGIA_COLLEGIO,CODICE_COLLEGIO,NOME_COLLEGIO,CODICE_SERVIZIO,DESCRIZIONE_SERVIZIO,NUMERO
+01/11/2021,0102,CLR,"Collegio universitario di Torino ''Renato Einaudi""",4,Posti alloggio in residenze - anno corrente,720
+01/11/2021,0102,CLR,"Collegio universitario di Torino ''Renato Einaudi""",5,Mense attive a gestione diretta - anno corrente,0
+01/11/2021,0102,CLR,"Collegio universitario di Torino ''Renato Einaudi""",6,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2021,0102,CLR,"Collegio universitario di Torino ''Renato Einaudi""",7,Mense attive a gestione indiretta - anno corrente,0
+01/11/2021,0102,CLR,"Collegio universitario di Torino ''Renato Einaudi""",8,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2021,0313,CLR,"Almo Collegio ''Borromeo""",4,Posti alloggio in residenze - anno corrente,208
+01/11/2021,0313,CLR,"Almo Collegio ''Borromeo""",5,Mense attive a gestione diretta - anno corrente,2
+01/11/2021,0313,CLR,"Almo Collegio ''Borromeo""",6,Posti a sedere in mense a gestione diretta - anno corrente,233
+01/11/2021,0313,CLR,"Almo Collegio ''Borromeo""",7,Mense attive a gestione indiretta - anno corrente,0
+01/11/2021,0313,CLR,"Almo Collegio ''Borromeo""",8,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2021,0314,CLR,Collegio Nuovo - Fondazione Sandra e Enea Mattei,4,Posti alloggio in residenze - anno corrente,165
+01/11/2021,0314,CLR,Collegio Nuovo - Fondazione Sandra e Enea Mattei,5,Mense attive a gestione diretta - anno corrente,1
+01/11/2021,0314,CLR,Collegio Nuovo - Fondazione Sandra e Enea Mattei,6,Posti a sedere in mense a gestione diretta - anno corrente,130
+01/11/2021,0314,CLR,Collegio Nuovo - Fondazione Sandra e Enea Mattei,7,Mense attive a gestione indiretta - anno corrente,0
+01/11/2021,0314,CLR,Collegio Nuovo - Fondazione Sandra e Enea Mattei,8,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2021,0316,CLR,Collegio universitario Ghislieri,4,Posti alloggio in residenze - anno corrente,245
+01/11/2021,0316,CLR,Collegio universitario Ghislieri,5,Mense attive a gestione diretta - anno corrente,0
+01/11/2021,0316,CLR,Collegio universitario Ghislieri,6,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2021,0316,CLR,Collegio universitario Ghislieri,7,Mense attive a gestione indiretta - anno corrente,1
+01/11/2021,0316,CLR,Collegio universitario Ghislieri,8,Posti a sedere in mense a gestione indiretta - anno corrente,200
+01/11/2021,0317,CLR,"Collegio universitario ''S. Caterina da Siena""",4,Posti alloggio in residenze - anno corrente,127
+01/11/2021,0317,CLR,"Collegio universitario ''S. Caterina da Siena""",5,Mense attive a gestione diretta - anno corrente,0
+01/11/2021,0317,CLR,"Collegio universitario ''S. Caterina da Siena""",6,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2021,0317,CLR,"Collegio universitario ''S. Caterina da Siena""",7,Mense attive a gestione indiretta - anno corrente,1
+01/11/2021,0317,CLR,"Collegio universitario ''S. Caterina da Siena""",8,Posti a sedere in mense a gestione indiretta - anno corrente,100
+01/11/2021,0318,CLR,Fondazione Collegio delle Università Milanesi,4,Posti alloggio in residenze - anno corrente,171
+01/11/2021,0318,CLR,Fondazione Collegio delle Università Milanesi,5,Mense attive a gestione diretta - anno corrente,0
+01/11/2021,0318,CLR,Fondazione Collegio delle Università Milanesi,6,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2021,0318,CLR,Fondazione Collegio delle Università Milanesi,7,Mense attive a gestione indiretta - anno corrente,1
+01/11/2021,0318,CLR,Fondazione Collegio delle Università Milanesi,8,Posti a sedere in mense a gestione indiretta - anno corrente,150
+01/11/2021,0346,CLR,Collegio Universitario Lucchini di Brescia,4,Posti alloggio in residenze - anno corrente,54
+01/11/2021,0346,CLR,Collegio Universitario Lucchini di Brescia,5,Mense attive a gestione diretta - anno corrente,0
+01/11/2021,0346,CLR,Collegio Universitario Lucchini di Brescia,6,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2021,0346,CLR,Collegio Universitario Lucchini di Brescia,7,Mense attive a gestione indiretta - anno corrente,0
+01/11/2021,0346,CLR,Collegio Universitario Lucchini di Brescia,8,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2021,0508,CLR,"Collegio universitario ''don Nicola Mazza""",4,Posti alloggio in residenze - anno corrente,450
+01/11/2021,0508,CLR,"Collegio universitario ''don Nicola Mazza""",5,Mense attive a gestione diretta - anno corrente,0
+01/11/2021,0508,CLR,"Collegio universitario ''don Nicola Mazza""",6,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2021,0508,CLR,"Collegio universitario ''don Nicola Mazza""",7,Mense attive a gestione indiretta - anno corrente,6
+01/11/2021,0508,CLR,"Collegio universitario ''don Nicola Mazza""",8,Posti a sedere in mense a gestione indiretta - anno corrente,400
+01/11/2021,0805,CLR,Fondazione Ceur - Centro europeo università e ricerca,4,Posti alloggio in residenze - anno corrente,1173
+01/11/2021,0805,CLR,Fondazione Ceur - Centro europeo università e ricerca,5,Mense attive a gestione diretta - anno corrente,0
+01/11/2021,0805,CLR,Fondazione Ceur - Centro europeo università e ricerca,6,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2021,0805,CLR,Fondazione Ceur - Centro europeo università e ricerca,7,Mense attive a gestione indiretta - anno corrente,9
+01/11/2021,0805,CLR,Fondazione Ceur - Centro europeo università e ricerca,8,Posti a sedere in mense a gestione indiretta - anno corrente,762
+01/11/2021,0806,CLR,Fondazione Collegio San Carlo di Modena,4,Posti alloggio in residenze - anno corrente,106
+01/11/2021,0806,CLR,Fondazione Collegio San Carlo di Modena,5,Mense attive a gestione diretta - anno corrente,0
+01/11/2021,0806,CLR,Fondazione Collegio San Carlo di Modena,6,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2021,0806,CLR,Fondazione Collegio San Carlo di Modena,7,Mense attive a gestione indiretta - anno corrente,1
+01/11/2021,0806,CLR,Fondazione Collegio San Carlo di Modena,8,Posti a sedere in mense a gestione indiretta - anno corrente,110
+01/11/2021,1210,CLR,"Fondazione  ''Comunità  Domenico Tardini""",4,Posti alloggio in residenze - anno corrente,169
+01/11/2021,1210,CLR,"Fondazione  ''Comunità  Domenico Tardini""",5,Mense attive a gestione diretta - anno corrente,0
+01/11/2021,1210,CLR,"Fondazione  ''Comunità  Domenico Tardini""",6,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2021,1210,CLR,"Fondazione  ''Comunità  Domenico Tardini""",7,Mense attive a gestione indiretta - anno corrente,1
+01/11/2021,1210,CLR,"Fondazione  ''Comunità  Domenico Tardini""",8,Posti a sedere in mense a gestione indiretta - anno corrente,100
+01/11/2021,1211,CLR,Associazione Cuir ,4,Posti alloggio in residenze - anno corrente,99
+01/11/2021,1211,CLR,Associazione Cuir ,5,Mense attive a gestione diretta - anno corrente,1
+01/11/2021,1211,CLR,Associazione Cuir ,6,Posti a sedere in mense a gestione diretta - anno corrente,99
+01/11/2021,1211,CLR,Associazione Cuir ,7,Mense attive a gestione indiretta - anno corrente,0
+01/11/2021,1211,CLR,Associazione Cuir ,8,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2021,1212,CLR,Fondazione Rui - ROMA,4,Posti alloggio in residenze - anno corrente,515
+01/11/2021,1212,CLR,Fondazione Rui - ROMA,5,Mense attive a gestione diretta - anno corrente,12
+01/11/2021,1212,CLR,Fondazione Rui - ROMA,6,Posti a sedere in mense a gestione diretta - anno corrente,530
+01/11/2021,1212,CLR,Fondazione Rui - ROMA,7,Mense attive a gestione indiretta - anno corrente,0
+01/11/2021,1212,CLR,Fondazione Rui - ROMA,8,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2021,1214,CLR,Collegio Universitario Pozzani di Roma,4,Posti alloggio in residenze - anno corrente,77
+01/11/2021,1214,CLR,Collegio Universitario Pozzani di Roma,5,Mense attive a gestione diretta - anno corrente,0
+01/11/2021,1214,CLR,Collegio Universitario Pozzani di Roma,6,Posti a sedere in mense a gestione diretta - anno corrente,0
+01/11/2021,1214,CLR,Collegio Universitario Pozzani di Roma,7,Mense attive a gestione indiretta - anno corrente,1
+01/11/2021,1214,CLR,Collegio Universitario Pozzani di Roma,8,Posti a sedere in mense a gestione indiretta - anno corrente,78
+01/11/2021,1508,CLR,Ipe - Istituto per ricerche ed attività educative,4,Posti alloggio in residenze - anno corrente,140
+01/11/2021,1508,CLR,Ipe - Istituto per ricerche ed attività educative,5,Mense attive a gestione diretta - anno corrente,3
+01/11/2021,1508,CLR,Ipe - Istituto per ricerche ed attività educative,6,Posti a sedere in mense a gestione diretta - anno corrente,140
+01/11/2021,1508,CLR,Ipe - Istituto per ricerche ed attività educative,7,Mense attive a gestione indiretta - anno corrente,0
+01/11/2021,1508,CLR,Ipe - Istituto per ricerche ed attività educative,8,Posti a sedere in mense a gestione indiretta - anno corrente,0
+01/11/2021,1905,CLR,Associazione ARCES,4,Posti alloggio in residenze - anno corrente,48
+01/11/2021,1905,CLR,Associazione ARCES,5,Mense attive a gestione diretta - anno corrente,2
+01/11/2021,1905,CLR,Associazione ARCES,6,Posti a sedere in mense a gestione diretta - anno corrente,65
+01/11/2021,1905,CLR,Associazione ARCES,7,Mense attive a gestione indiretta - anno corrente,0
+01/11/2021,1905,CLR,Associazione ARCES,8,Posti a sedere in mense a gestione indiretta - anno corrente,0

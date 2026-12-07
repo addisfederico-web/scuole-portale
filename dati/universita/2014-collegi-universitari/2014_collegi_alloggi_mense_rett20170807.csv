@@ -1,0 +1,81 @@
+DATA,TIPOLOGIA_COLLEGIO,CODICE_COLLEGIO,NOME_COLLEGIO,CODICE_SERVIZIO,DESCRIZIONE_SERVIZIO,NUMERO
+01/11/2014,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",4,Posti alloggio in residenze,767
+01/11/2014,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",5,Mense attive a gestione diretta,0
+01/11/2014,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",6,Posti a sedere in mense a gestione diretta,0
+01/11/2014,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",7,Mense attive a gestione indiretta,0
+01/11/2014,CLR,0102,"Collegio universitario di Torino ''Renato Einaudi""",8,Posti a sedere in mense a gestione indiretta,0
+01/11/2014,CLR,0313,"Almo Collegio ''Borromeo""",4,Posti alloggio in residenze,208
+01/11/2014,CLR,0313,"Almo Collegio ''Borromeo""",5,Mense attive a gestione diretta,2
+01/11/2014,CLR,0313,"Almo Collegio ''Borromeo""",6,Posti a sedere in mense a gestione diretta,233
+01/11/2014,CLR,0313,"Almo Collegio ''Borromeo""",7,Mense attive a gestione indiretta,0
+01/11/2014,CLR,0313,"Almo Collegio ''Borromeo""",8,Posti a sedere in mense a gestione indiretta,0
+01/11/2014,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,4,Posti alloggio in residenze,165
+01/11/2014,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,5,Mense attive a gestione diretta,1
+01/11/2014,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,6,Posti a sedere in mense a gestione diretta,130
+01/11/2014,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,7,Mense attive a gestione indiretta,0
+01/11/2014,CLR,0314,Collegio Nuovo - Fondazione Sandra e Enea Mattei,8,Posti a sedere in mense a gestione indiretta,0
+01/11/2014,CLR,0316,Collegio universitario Ghislieri,4,Posti alloggio in residenze,245
+01/11/2014,CLR,0316,Collegio universitario Ghislieri,5,Mense attive a gestione diretta,1
+01/11/2014,CLR,0316,Collegio universitario Ghislieri,6,Posti a sedere in mense a gestione diretta,200
+01/11/2014,CLR,0316,Collegio universitario Ghislieri,7,Mense attive a gestione indiretta,0
+01/11/2014,CLR,0316,Collegio universitario Ghislieri,8,Posti a sedere in mense a gestione indiretta,0
+01/11/2014,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",4,Posti alloggio in residenze,132
+01/11/2014,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",5,Mense attive a gestione diretta,0
+01/11/2014,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",6,Posti a sedere in mense a gestione diretta,0
+01/11/2014,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",7,Mense attive a gestione indiretta,1
+01/11/2014,CLR,0317,"Collegio universitario ''S. Caterina da Siena""",8,Posti a sedere in mense a gestione indiretta,100
+01/11/2014,CLR,0318,Fondazione Collegio delle Università Milanesi,4,Posti alloggio in residenze,188
+01/11/2014,CLR,0318,Fondazione Collegio delle Università Milanesi,5,Mense attive a gestione diretta,0
+01/11/2014,CLR,0318,Fondazione Collegio delle Università Milanesi,6,Posti a sedere in mense a gestione diretta,0
+01/11/2014,CLR,0318,Fondazione Collegio delle Università Milanesi,7,Mense attive a gestione indiretta,1
+01/11/2014,CLR,0318,Fondazione Collegio delle Università Milanesi,8,Posti a sedere in mense a gestione indiretta,150
+01/11/2014,CLR,0508,"Collegio universitario ''don Nicola Mazza""",4,Posti alloggio in residenze,506
+01/11/2014,CLR,0508,"Collegio universitario ''don Nicola Mazza""",5,Mense attive a gestione diretta,0
+01/11/2014,CLR,0508,"Collegio universitario ''don Nicola Mazza""",6,Posti a sedere in mense a gestione diretta,0
+01/11/2014,CLR,0508,"Collegio universitario ''don Nicola Mazza""",7,Mense attive a gestione indiretta,5
+01/11/2014,CLR,0508,"Collegio universitario ''don Nicola Mazza""",8,Posti a sedere in mense a gestione indiretta,450
+01/11/2014,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,4,Posti alloggio in residenze,893
+01/11/2014,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,5,Mense attive a gestione diretta,0
+01/11/2014,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,6,Posti a sedere in mense a gestione diretta,0
+01/11/2014,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,7,Mense attive a gestione indiretta,6
+01/11/2014,CLR,0805,Fondazione Ceur - Centro europeo università e ricerca,8,Posti a sedere in mense a gestione indiretta,620
+01/11/2014,CLR,0806,Fondazione Collegio San Carlo di Modena,4,Posti alloggio in residenze,94
+01/11/2014,CLR,0806,Fondazione Collegio San Carlo di Modena,5,Mense attive a gestione diretta,0
+01/11/2014,CLR,0806,Fondazione Collegio San Carlo di Modena,6,Posti a sedere in mense a gestione diretta,0
+01/11/2014,CLR,0806,Fondazione Collegio San Carlo di Modena,7,Mense attive a gestione indiretta,1
+01/11/2014,CLR,0806,Fondazione Collegio San Carlo di Modena,8,Posti a sedere in mense a gestione indiretta,94
+01/11/2014,CS,0904,Scuola normale superiore,4,Posti alloggio in residenze,330
+01/11/2014,CS,0904,Scuola normale superiore,5,Mense attive a gestione diretta,1
+01/11/2014,CS,0904,Scuola normale superiore,6,Posti a sedere in mense a gestione diretta,350
+01/11/2014,CS,0904,Scuola normale superiore,7,Mense attive a gestione indiretta,0
+01/11/2014,CS,0904,Scuola normale superiore,8,Posti a sedere in mense a gestione indiretta,0
+01/11/2014,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,4,Posti alloggio in residenze,268
+01/11/2014,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,5,Mense attive a gestione diretta,0
+01/11/2014,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,6,Posti a sedere in mense a gestione diretta,0
+01/11/2014,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,7,Mense attive a gestione indiretta,3
+01/11/2014,CS,0905,Scuola Superiore di studi universitari e di perfezionamento Sant'Anna,8,Posti a sedere in mense a gestione indiretta,775
+01/11/2014,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",4,Posti alloggio in residenze,185
+01/11/2014,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",5,Mense attive a gestione diretta,1
+01/11/2014,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",6,Posti a sedere in mense a gestione diretta,120
+01/11/2014,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",7,Mense attive a gestione indiretta,0
+01/11/2014,CLR,1210,"Fondazione  ''Comunità  Domenico Tardini""",8,Posti a sedere in mense a gestione indiretta,0
+01/11/2014,CLR,1211,Associazione Cuir ,4,Posti alloggio in residenze,99
+01/11/2014,CLR,1211,Associazione Cuir ,5,Mense attive a gestione diretta,1
+01/11/2014,CLR,1211,Associazione Cuir ,6,Posti a sedere in mense a gestione diretta,99
+01/11/2014,CLR,1211,Associazione Cuir ,7,Mense attive a gestione indiretta,0
+01/11/2014,CLR,1211,Associazione Cuir ,8,Posti a sedere in mense a gestione indiretta,0
+01/11/2014,CLR,1212,Fondazione Rui - ROMA,4,Posti alloggio in residenze,534
+01/11/2014,CLR,1212,Fondazione Rui - ROMA,5,Mense attive a gestione diretta,14
+01/11/2014,CLR,1212,Fondazione Rui - ROMA,6,Posti a sedere in mense a gestione diretta,534
+01/11/2014,CLR,1212,Fondazione Rui - ROMA,7,Mense attive a gestione indiretta,0
+01/11/2014,CLR,1212,Fondazione Rui - ROMA,8,Posti a sedere in mense a gestione indiretta,0
+01/11/2014,CLR,1508,Ipe - Istituto per ricerche ed attività educative,4,Posti alloggio in residenze,140
+01/11/2014,CLR,1508,Ipe - Istituto per ricerche ed attività educative,5,Mense attive a gestione diretta,3
+01/11/2014,CLR,1508,Ipe - Istituto per ricerche ed attività educative,6,Posti a sedere in mense a gestione diretta,140
+01/11/2014,CLR,1508,Ipe - Istituto per ricerche ed attività educative,7,Mense attive a gestione indiretta,0
+01/11/2014,CLR,1508,Ipe - Istituto per ricerche ed attività educative,8,Posti a sedere in mense a gestione indiretta,0
+01/11/2014,CLR,1905,Assocazione ARCES,4,Posti alloggio in residenze,144
+01/11/2014,CLR,1905,Assocazione ARCES,5,Mense attive a gestione diretta,3
+01/11/2014,CLR,1905,Assocazione ARCES,6,Posti a sedere in mense a gestione diretta,200
+01/11/2014,CLR,1905,Assocazione ARCES,7,Mense attive a gestione indiretta,0
+01/11/2014,CLR,1905,Assocazione ARCES,8,Posti a sedere in mense a gestione indiretta,0

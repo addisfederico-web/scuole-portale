@@ -1,0 +1,640 @@
+DATA,CODICE_REGIONE,NOME_REGIONE,CODICE_ENTE,NOME_ENTE,CODICE_SERVIZIO,DESCRIZIONE_SERVIZIO,NUMERO
+1/11/17,01,Piemonte,0101,EDISU del Piemonte,1,Posti alloggio in residenze - anno corrente,2452
+1/11/17,01,Piemonte,0101,EDISU del Piemonte,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),2115
+1/11/17,01,Piemonte,0101,EDISU del Piemonte,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,01,Piemonte,0101,EDISU del Piemonte,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,01,Piemonte,0101,EDISU del Piemonte,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,337
+1/11/17,01,Piemonte,0101,EDISU del Piemonte,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,01,Piemonte,0101,EDISU del Piemonte,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,01,Piemonte,0101,EDISU del Piemonte,9,Mense attive a gestione indiretta - anno corrente,8
+1/11/17,01,Piemonte,0101,EDISU del Piemonte,10,Posti a sedere in mense a gestione indiretta - anno corrente,1330
+1/11/17,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Struttura Politiche Educative,1,Posti alloggio in residenze - anno corrente,0
+1/11/17,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Struttura Politiche Educative,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Struttura Politiche Educative,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Struttura Politiche Educative,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Struttura Politiche Educative,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Struttura Politiche Educative,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Struttura Politiche Educative,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Struttura Politiche Educative,9,Mense attive a gestione indiretta - anno corrente,1
+1/11/17,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Struttura Politiche Educative,10,Posti a sedere in mense a gestione indiretta - anno corrente,220
+1/11/17,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilità internazionale,1,Posti alloggio in residenze - anno corrente,2010
+1/11/17,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilità internazionale,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),950
+1/11/17,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilità internazionale,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,914
+1/11/17,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilità internazionale,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),110
+1/11/17,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilità internazionale,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,28
+1/11/17,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilità internazionale,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilità internazionale,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilità internazionale,9,Mense attive a gestione indiretta - anno corrente,10
+1/11/17,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilità internazionale,10,Posti a sedere in mense a gestione indiretta - anno corrente,1483
+1/11/17,03,Lombardia,0303,EDiSU di Pavia,1,Posti alloggio in residenze - anno corrente,1509
+1/11/17,03,Lombardia,0303,EDiSU di Pavia,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),589
+1/11/17,03,Lombardia,0303,EDiSU di Pavia,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,723
+1/11/17,03,Lombardia,0303,EDiSU di Pavia,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),87
+1/11/17,03,Lombardia,0303,EDiSU di Pavia,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,95
+1/11/17,03,Lombardia,0303,EDiSU di Pavia,7,Mense attive a gestione diretta - anno corrente,1
+1/11/17,03,Lombardia,0303,EDiSU di Pavia,8,Posti a sedere in mense a gestione diretta - anno corrente,300
+1/11/17,03,Lombardia,0303,EDiSU di Pavia,9,Mense attive a gestione indiretta - anno corrente,3
+1/11/17,03,Lombardia,0303,EDiSU di Pavia,10,Posti a sedere in mense a gestione indiretta - anno corrente,350
+1/11/17,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Università commerciale L.Bocconi,1,Posti alloggio in residenze - anno corrente,1767
+1/11/17,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Università commerciale L.Bocconi,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),331
+1/11/17,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Università commerciale L.Bocconi,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,1220
+1/11/17,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Università commerciale L.Bocconi,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),216
+1/11/17,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Università commerciale L.Bocconi,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Università commerciale L.Bocconi,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Università commerciale L.Bocconi,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Università commerciale L.Bocconi,9,Mense attive a gestione indiretta - anno corrente,3
+1/11/17,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Università commerciale L.Bocconi,10,Posti a sedere in mense a gestione indiretta - anno corrente,860
+1/11/17,03,Lombardia,0305,SIS - Università degli studi di Bergamo,1,Posti alloggio in residenze - anno corrente,157
+1/11/17,03,Lombardia,0305,SIS - Università degli studi di Bergamo,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),139
+1/11/17,03,Lombardia,0305,SIS - Università degli studi di Bergamo,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,11
+1/11/17,03,Lombardia,0305,SIS - Università degli studi di Bergamo,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),6
+1/11/17,03,Lombardia,0305,SIS - Università degli studi di Bergamo,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,1
+1/11/17,03,Lombardia,0305,SIS - Università degli studi di Bergamo,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0305,SIS - Università degli studi di Bergamo,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0305,SIS - Università degli studi di Bergamo,9,Mense attive a gestione indiretta - anno corrente,5
+1/11/17,03,Lombardia,0305,SIS - Università degli studi di Bergamo,10,Posti a sedere in mense a gestione indiretta - anno corrente,672
+1/11/17,03,Lombardia,0306,CEDISU  - Università degli studi di Brescia,1,Posti alloggio in residenze - anno corrente,396
+1/11/17,03,Lombardia,0306,CEDISU  - Università degli studi di Brescia,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),144
+1/11/17,03,Lombardia,0306,CEDISU  - Università degli studi di Brescia,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,125
+1/11/17,03,Lombardia,0306,CEDISU  - Università degli studi di Brescia,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),85
+1/11/17,03,Lombardia,0306,CEDISU  - Università degli studi di Brescia,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,42
+1/11/17,03,Lombardia,0306,CEDISU  - Università degli studi di Brescia,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0306,CEDISU  - Università degli studi di Brescia,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0306,CEDISU  - Università degli studi di Brescia,9,Mense attive a gestione indiretta - anno corrente,1
+1/11/17,03,Lombardia,0306,CEDISU  - Università degli studi di Brescia,10,Posti a sedere in mense a gestione indiretta - anno corrente,458
+1/11/17,03,Lombardia,0307,Fondazione EDUCatt di Milano,1,Posti alloggio in residenze - anno corrente,1515
+1/11/17,03,Lombardia,0307,Fondazione EDUCatt di Milano,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),449
+1/11/17,03,Lombardia,0307,Fondazione EDUCatt di Milano,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,920
+1/11/17,03,Lombardia,0307,Fondazione EDUCatt di Milano,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),47
+1/11/17,03,Lombardia,0307,Fondazione EDUCatt di Milano,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,99
+1/11/17,03,Lombardia,0307,Fondazione EDUCatt di Milano,7,Mense attive a gestione diretta - anno corrente,7
+1/11/17,03,Lombardia,0307,Fondazione EDUCatt di Milano,8,Posti a sedere in mense a gestione diretta - anno corrente,1132
+1/11/17,03,Lombardia,0307,Fondazione EDUCatt di Milano,9,Mense attive a gestione indiretta - anno corrente,7
+1/11/17,03,Lombardia,0307,Fondazione EDUCatt di Milano,10,Posti a sedere in mense a gestione indiretta - anno corrente,1052
+1/11/17,03,Lombardia,0308,"Università Carlo Cattaneo, Ufficio diritto allo studio",1,Posti alloggio in residenze - anno corrente,20
+1/11/17,03,Lombardia,0308,"Università Carlo Cattaneo, Ufficio diritto allo studio",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),20
+1/11/17,03,Lombardia,0308,"Università Carlo Cattaneo, Ufficio diritto allo studio",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0308,"Università Carlo Cattaneo, Ufficio diritto allo studio",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0308,"Università Carlo Cattaneo, Ufficio diritto allo studio",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0308,"Università Carlo Cattaneo, Ufficio diritto allo studio",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0308,"Università Carlo Cattaneo, Ufficio diritto allo studio",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0308,"Università Carlo Cattaneo, Ufficio diritto allo studio",9,Mense attive a gestione indiretta - anno corrente,1
+1/11/17,03,Lombardia,0308,"Università Carlo Cattaneo, Ufficio diritto allo studio",10,Posti a sedere in mense a gestione indiretta - anno corrente,550
+1/11/17,03,Lombardia,0309,Ufficio per il DSU - Libera Università di Lingue e Comunicazione (IULM),1,Posti alloggio in residenze - anno corrente,240
+1/11/17,03,Lombardia,0309,Ufficio per il DSU - Libera Università di Lingue e Comunicazione (IULM),2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),106
+1/11/17,03,Lombardia,0309,Ufficio per il DSU - Libera Università di Lingue e Comunicazione (IULM),4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,90
+1/11/17,03,Lombardia,0309,Ufficio per il DSU - Libera Università di Lingue e Comunicazione (IULM),5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),14
+1/11/17,03,Lombardia,0309,Ufficio per il DSU - Libera Università di Lingue e Comunicazione (IULM),6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,30
+1/11/17,03,Lombardia,0309,Ufficio per il DSU - Libera Università di Lingue e Comunicazione (IULM),7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0309,Ufficio per il DSU - Libera Università di Lingue e Comunicazione (IULM),8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0309,Ufficio per il DSU - Libera Università di Lingue e Comunicazione (IULM),9,Mense attive a gestione indiretta - anno corrente,1
+1/11/17,03,Lombardia,0309,Ufficio per il DSU - Libera Università di Lingue e Comunicazione (IULM),10,Posti a sedere in mense a gestione indiretta - anno corrente,280
+1/11/17,03,Lombardia,0311,"Università ''Vita-Salute"" San Raffaele",1,Posti alloggio in residenze - anno corrente,35
+1/11/17,03,Lombardia,0311,"Università ''Vita-Salute"" San Raffaele",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),28
+1/11/17,03,Lombardia,0311,"Università ''Vita-Salute"" San Raffaele",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0311,"Università ''Vita-Salute"" San Raffaele",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0311,"Università ''Vita-Salute"" San Raffaele",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0311,"Università ''Vita-Salute"" San Raffaele",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0311,"Università ''Vita-Salute"" San Raffaele",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0311,"Università ''Vita-Salute"" San Raffaele",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0311,"Università ''Vita-Salute"" San Raffaele",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",1,Posti alloggio in residenze - anno corrente,38
+1/11/17,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),38
+1/11/17,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",9,Mense attive a gestione indiretta - anno corrente,2
+1/11/17,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",10,Posti a sedere in mense a gestione indiretta - anno corrente,660
+1/11/17,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,9,Mense attive a gestione indiretta - anno corrente,1
+1/11/17,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,10,Posti a sedere in mense a gestione indiretta - anno corrente,200
+1/11/17,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0330,"Ufficio per il DSU - ''Scuole Civiche"" di Milano",1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0330,"Ufficio per il DSU - ''Scuole Civiche"" di Milano",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0330,"Ufficio per il DSU - ''Scuole Civiche"" di Milano",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0330,"Ufficio per il DSU - ''Scuole Civiche"" di Milano",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0330,"Ufficio per il DSU - ''Scuole Civiche"" di Milano",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0330,"Ufficio per il DSU - ''Scuole Civiche"" di Milano",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0330,"Ufficio per il DSU - ''Scuole Civiche"" di Milano",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0330,"Ufficio per il DSU - ''Scuole Civiche"" di Milano",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0330,"Ufficio per il DSU - ''Scuole Civiche"" di Milano",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0335,Ufficio per il DSU - Istituto Europeo del Design (IED),1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0335,Ufficio per il DSU - Istituto Europeo del Design (IED),2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0335,Ufficio per il DSU - Istituto Europeo del Design (IED),4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0335,Ufficio per il DSU - Istituto Europeo del Design (IED),5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0335,Ufficio per il DSU - Istituto Europeo del Design (IED),6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0335,Ufficio per il DSU - Istituto Europeo del Design (IED),7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0335,Ufficio per il DSU - Istituto Europeo del Design (IED),8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0335,Ufficio per il DSU - Istituto Europeo del Design (IED),9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0335,Ufficio per il DSU - Istituto Europeo del Design (IED),10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0336,Ufficio per il DSU - Humanitas University di Rozzano (MI),1,Posti alloggio in residenze - anno corrente,0
+1/11/17,03,Lombardia,0336,Ufficio per il DSU - Humanitas University di Rozzano (MI),2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,03,Lombardia,0336,Ufficio per il DSU - Humanitas University di Rozzano (MI),4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,03,Lombardia,0336,Ufficio per il DSU - Humanitas University di Rozzano (MI),5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,03,Lombardia,0336,Ufficio per il DSU - Humanitas University di Rozzano (MI),6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,03,Lombardia,0336,Ufficio per il DSU - Humanitas University di Rozzano (MI),7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0336,Ufficio per il DSU - Humanitas University di Rozzano (MI),8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0336,Ufficio per il DSU - Humanitas University di Rozzano (MI),9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0336,Ufficio per il DSU - Humanitas University di Rozzano (MI),10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,03,Lombardia,0337,Ufficio per il DSU -Università degli studi di Milano,1,Posti alloggio in residenze - anno corrente,705
+1/11/17,03,Lombardia,0337,Ufficio per il DSU -Università degli studi di Milano,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),428
+1/11/17,03,Lombardia,0337,Ufficio per il DSU -Università degli studi di Milano,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,12
+1/11/17,03,Lombardia,0337,Ufficio per il DSU -Università degli studi di Milano,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),180
+1/11/17,03,Lombardia,0337,Ufficio per il DSU -Università degli studi di Milano,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,85
+1/11/17,03,Lombardia,0337,Ufficio per il DSU -Università degli studi di Milano,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0337,Ufficio per il DSU -Università degli studi di Milano,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0337,Ufficio per il DSU -Università degli studi di Milano,9,Mense attive a gestione indiretta - anno corrente,4
+1/11/17,03,Lombardia,0337,Ufficio per il DSU -Università degli studi di Milano,10,Posti a sedere in mense a gestione indiretta - anno corrente,934
+1/11/17,03,Lombardia,0338,Ufficio per il DSU -Università degli studi di Milano-Bicocca,1,Posti alloggio in residenze - anno corrente,694
+1/11/17,03,Lombardia,0338,Ufficio per il DSU -Università degli studi di Milano-Bicocca,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),415
+1/11/17,03,Lombardia,0338,Ufficio per il DSU -Università degli studi di Milano-Bicocca,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,17
+1/11/17,03,Lombardia,0338,Ufficio per il DSU -Università degli studi di Milano-Bicocca,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),63
+1/11/17,03,Lombardia,0338,Ufficio per il DSU -Università degli studi di Milano-Bicocca,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,199
+1/11/17,03,Lombardia,0338,Ufficio per il DSU -Università degli studi di Milano-Bicocca,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0338,Ufficio per il DSU -Università degli studi di Milano-Bicocca,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,03,Lombardia,0338,Ufficio per il DSU -Università degli studi di Milano-Bicocca,9,Mense attive a gestione indiretta - anno corrente,4
+1/11/17,03,Lombardia,0338,Ufficio per il DSU -Università degli studi di Milano-Bicocca,10,Posti a sedere in mense a gestione indiretta - anno corrente,780
+1/11/17,03,Lombardia,0339,Ufficio per il DSU -Università degli Studi dell'Insubria,1,Posti alloggio in residenze - anno corrente,146
+1/11/17,03,Lombardia,0339,Ufficio per il DSU -Università degli Studi dell'Insubria,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),35
+1/11/17,03,Lombardia,0339,Ufficio per il DSU -Università degli Studi dell'Insubria,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,79
+1/11/17,03,Lombardia,0339,Ufficio per il DSU -Università degli Studi dell'Insubria,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),22
+1/11/17,03,Lombardia,0339,Ufficio per il DSU -Università degli Studi dell'Insubria,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,10
+1/11/17,03,Lombardia,0339,Ufficio per il DSU -Università degli Studi dell'Insubria,7,Mense attive a gestione diretta - anno corrente,2
+1/11/17,03,Lombardia,0339,Ufficio per il DSU -Università degli Studi dell'Insubria,8,Posti a sedere in mense a gestione diretta - anno corrente,220
+1/11/17,03,Lombardia,0339,Ufficio per il DSU -Università degli Studi dell'Insubria,9,Mense attive a gestione indiretta - anno corrente,8
+1/11/17,03,Lombardia,0339,Ufficio per il DSU -Università degli Studi dell'Insubria,10,Posti a sedere in mense a gestione indiretta - anno corrente,490
+1/11/17,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Università e la Ricerca Scientifica",1,Posti alloggio in residenze - anno corrente,634
+1/11/17,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Università e la Ricerca Scientifica",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),289
+1/11/17,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Università e la Ricerca Scientifica",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,345
+1/11/17,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Università e la Ricerca Scientifica",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Università e la Ricerca Scientifica",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Università e la Ricerca Scientifica",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Università e la Ricerca Scientifica",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Università e la Ricerca Scientifica",9,Mense attive a gestione indiretta - anno corrente,4
+1/11/17,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Università e la Ricerca Scientifica",10,Posti a sedere in mense a gestione indiretta - anno corrente,990
+1/11/17,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,1,Posti alloggio in residenze - anno corrente,1352
+1/11/17,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),719
+1/11/17,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,349
+1/11/17,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),182
+1/11/17,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,102
+1/11/17,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,9,Mense attive a gestione indiretta - anno corrente,8
+1/11/17,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,10,Posti a sedere in mense a gestione indiretta - anno corrente,1222
+1/11/17,05,Veneto,0501,ESU di Venezia,1,Posti alloggio in residenze - anno corrente,578
+1/11/17,05,Veneto,0501,ESU di Venezia,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),343
+1/11/17,05,Veneto,0501,ESU di Venezia,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,22
+1/11/17,05,Veneto,0501,ESU di Venezia,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),200
+1/11/17,05,Veneto,0501,ESU di Venezia,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,5
+1/11/17,05,Veneto,0501,ESU di Venezia,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,05,Veneto,0501,ESU di Venezia,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,05,Veneto,0501,ESU di Venezia,9,Mense attive a gestione indiretta - anno corrente,1
+1/11/17,05,Veneto,0501,ESU di Venezia,10,Posti a sedere in mense a gestione indiretta - anno corrente,230
+1/11/17,05,Veneto,0503,ESU di Padova,1,Posti alloggio in residenze - anno corrente,1417
+1/11/17,05,Veneto,0503,ESU di Padova,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),730
+1/11/17,05,Veneto,0503,ESU di Padova,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,267
+1/11/17,05,Veneto,0503,ESU di Padova,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),360
+1/11/17,05,Veneto,0503,ESU di Padova,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,60
+1/11/17,05,Veneto,0503,ESU di Padova,7,Mense attive a gestione diretta - anno corrente,3
+1/11/17,05,Veneto,0503,ESU di Padova,8,Posti a sedere in mense a gestione diretta - anno corrente,1384
+1/11/17,05,Veneto,0503,ESU di Padova,9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,05,Veneto,0503,ESU di Padova,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,05,Veneto,0505,ESU di Verona,1,Posti alloggio in residenze - anno corrente,429
+1/11/17,05,Veneto,0505,ESU di Verona,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),260
+1/11/17,05,Veneto,0505,ESU di Verona,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,75
+1/11/17,05,Veneto,0505,ESU di Verona,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),71
+1/11/17,05,Veneto,0505,ESU di Verona,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,23
+1/11/17,05,Veneto,0505,ESU di Verona,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,05,Veneto,0505,ESU di Verona,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,05,Veneto,0505,ESU di Verona,9,Mense attive a gestione indiretta - anno corrente,7
+1/11/17,05,Veneto,0505,ESU di Verona,10,Posti a sedere in mense a gestione indiretta - anno corrente,1800
+1/11/17,06,Friuli-Venezia Giulia,0600,ARDISS Friuli Venezia Giulia,1,Posti alloggio in residenze - anno corrente,931
+1/11/17,06,Friuli-Venezia Giulia,0600,ARDISS Friuli Venezia Giulia,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),699
+1/11/17,06,Friuli-Venezia Giulia,0600,ARDISS Friuli Venezia Giulia,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,223
+1/11/17,06,Friuli-Venezia Giulia,0600,ARDISS Friuli Venezia Giulia,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),9
+1/11/17,06,Friuli-Venezia Giulia,0600,ARDISS Friuli Venezia Giulia,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,06,Friuli-Venezia Giulia,0600,ARDISS Friuli Venezia Giulia,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,06,Friuli-Venezia Giulia,0600,ARDISS Friuli Venezia Giulia,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,06,Friuli-Venezia Giulia,0600,ARDISS Friuli Venezia Giulia,9,Mense attive a gestione indiretta - anno corrente,4
+1/11/17,06,Friuli-Venezia Giulia,0600,ARDISS Friuli Venezia Giulia,10,Posti a sedere in mense a gestione indiretta - anno corrente,1238
+1/11/17,07,Liguria,0701,ALFA LIGURIA,1,Posti alloggio in residenze - anno corrente,909
+1/11/17,07,Liguria,0701,ALFA LIGURIA,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),740
+1/11/17,07,Liguria,0701,ALFA LIGURIA,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,108
+1/11/17,07,Liguria,0701,ALFA LIGURIA,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),30
+1/11/17,07,Liguria,0701,ALFA LIGURIA,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,31
+1/11/17,07,Liguria,0701,ALFA LIGURIA,7,Mense attive a gestione diretta - anno corrente,1
+1/11/17,07,Liguria,0701,ALFA LIGURIA,8,Posti a sedere in mense a gestione diretta - anno corrente,270
+1/11/17,07,Liguria,0701,ALFA LIGURIA,9,Mense attive a gestione indiretta - anno corrente,4
+1/11/17,07,Liguria,0701,ALFA LIGURIA,10,Posti a sedere in mense a gestione indiretta - anno corrente,350
+1/11/17,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,1,Posti alloggio in residenze - anno corrente,3504
+1/11/17,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),3221
+1/11/17,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,283
+1/11/17,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,9,Mense attive a gestione indiretta - anno corrente,13
+1/11/17,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,10,Posti a sedere in mense a gestione indiretta - anno corrente,2216
+1/11/17,09,Toscana,0900,ARDSU Toscana,1,Posti alloggio in residenze - anno corrente,4642
+1/11/17,09,Toscana,0900,ARDSU Toscana,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),4417
+1/11/17,09,Toscana,0900,ARDSU Toscana,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,48
+1/11/17,09,Toscana,0900,ARDSU Toscana,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),113
+1/11/17,09,Toscana,0900,ARDSU Toscana,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,64
+1/11/17,09,Toscana,0900,ARDSU Toscana,7,Mense attive a gestione diretta - anno corrente,9
+1/11/17,09,Toscana,0900,ARDSU Toscana,8,Posti a sedere in mense a gestione diretta - anno corrente,3206
+1/11/17,09,Toscana,0900,ARDSU Toscana,9,Mense attive a gestione indiretta - anno corrente,25
+1/11/17,09,Toscana,0900,ARDSU Toscana,10,Posti a sedere in mense a gestione indiretta - anno corrente,3301
+1/11/17,10,Umbria,1001,Agenzia per il DSU dell'Umbria,1,Posti alloggio in residenze - anno corrente,1248
+1/11/17,10,Umbria,1001,Agenzia per il DSU dell'Umbria,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),871
+1/11/17,10,Umbria,1001,Agenzia per il DSU dell'Umbria,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,152
+1/11/17,10,Umbria,1001,Agenzia per il DSU dell'Umbria,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),200
+1/11/17,10,Umbria,1001,Agenzia per il DSU dell'Umbria,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,25
+1/11/17,10,Umbria,1001,Agenzia per il DSU dell'Umbria,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,10,Umbria,1001,Agenzia per il DSU dell'Umbria,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,10,Umbria,1001,Agenzia per il DSU dell'Umbria,9,Mense attive a gestione indiretta - anno corrente,12
+1/11/17,10,Umbria,1001,Agenzia per il DSU dell'Umbria,10,Posti a sedere in mense a gestione indiretta - anno corrente,1600
+1/11/17,11,Marche,1101,ERSU di Ancona,1,Posti alloggio in residenze - anno corrente,406
+1/11/17,11,Marche,1101,ERSU di Ancona,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),246
+1/11/17,11,Marche,1101,ERSU di Ancona,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,138
+1/11/17,11,Marche,1101,ERSU di Ancona,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),22
+1/11/17,11,Marche,1101,ERSU di Ancona,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,11,Marche,1101,ERSU di Ancona,7,Mense attive a gestione diretta - anno corrente,2
+1/11/17,11,Marche,1101,ERSU di Ancona,8,Posti a sedere in mense a gestione diretta - anno corrente,470
+1/11/17,11,Marche,1101,ERSU di Ancona,9,Mense attive a gestione indiretta - anno corrente,2
+1/11/17,11,Marche,1101,ERSU di Ancona,10,Posti a sedere in mense a gestione indiretta - anno corrente,208
+1/11/17,11,Marche,1102,ERSU di Urbino,1,Posti alloggio in residenze - anno corrente,1425
+1/11/17,11,Marche,1102,ERSU di Urbino,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),1175
+1/11/17,11,Marche,1102,ERSU di Urbino,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,11,Marche,1102,ERSU di Urbino,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),80
+1/11/17,11,Marche,1102,ERSU di Urbino,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,170
+1/11/17,11,Marche,1102,ERSU di Urbino,7,Mense attive a gestione diretta - anno corrente,2
+1/11/17,11,Marche,1102,ERSU di Urbino,8,Posti a sedere in mense a gestione diretta - anno corrente,700
+1/11/17,11,Marche,1102,ERSU di Urbino,9,Mense attive a gestione indiretta - anno corrente,1
+1/11/17,11,Marche,1102,ERSU di Urbino,10,Posti a sedere in mense a gestione indiretta - anno corrente,180
+1/11/17,11,Marche,1103,ERSU di Macerata,1,Posti alloggio in residenze - anno corrente,394
+1/11/17,11,Marche,1103,ERSU di Macerata,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),345
+1/11/17,11,Marche,1103,ERSU di Macerata,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,2
+1/11/17,11,Marche,1103,ERSU di Macerata,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,11,Marche,1103,ERSU di Macerata,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,11,Marche,1103,ERSU di Macerata,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,11,Marche,1103,ERSU di Macerata,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,11,Marche,1103,ERSU di Macerata,9,Mense attive a gestione indiretta - anno corrente,2
+1/11/17,11,Marche,1103,ERSU di Macerata,10,Posti a sedere in mense a gestione indiretta - anno corrente,460
+1/11/17,11,Marche,1104,ERSU di Camerino,1,Posti alloggio in residenze - anno corrente,697
+1/11/17,11,Marche,1104,ERSU di Camerino,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),504
+1/11/17,11,Marche,1104,ERSU di Camerino,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,158
+1/11/17,11,Marche,1104,ERSU di Camerino,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),17
+1/11/17,11,Marche,1104,ERSU di Camerino,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,18
+1/11/17,11,Marche,1104,ERSU di Camerino,7,Mense attive a gestione diretta - anno corrente,2
+1/11/17,11,Marche,1104,ERSU di Camerino,8,Posti a sedere in mense a gestione diretta - anno corrente,518
+1/11/17,11,Marche,1104,ERSU di Camerino,9,Mense attive a gestione indiretta - anno corrente,3
+1/11/17,11,Marche,1104,ERSU di Camerino,10,Posti a sedere in mense a gestione indiretta - anno corrente,150
+1/11/17,12,Lazio,1200,LAZIODISU,1,Posti alloggio in residenze - anno corrente,2515
+1/11/17,12,Lazio,1200,LAZIODISU,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),2375
+1/11/17,12,Lazio,1200,LAZIODISU,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,112
+1/11/17,12,Lazio,1200,LAZIODISU,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),22
+1/11/17,12,Lazio,1200,LAZIODISU,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,6
+1/11/17,12,Lazio,1200,LAZIODISU,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,12,Lazio,1200,LAZIODISU,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,12,Lazio,1200,LAZIODISU,9,Mense attive a gestione indiretta - anno corrente,14
+1/11/17,12,Lazio,1200,LAZIODISU,10,Posti a sedere in mense a gestione indiretta - anno corrente,2628
+1/11/17,12,Lazio,1207,"Università degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",1,Posti alloggio in residenze - anno corrente,0
+1/11/17,12,Lazio,1207,"Università degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,12,Lazio,1207,"Università degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,12,Lazio,1207,"Università degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,12,Lazio,1207,"Università degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,12,Lazio,1207,"Università degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,12,Lazio,1207,"Università degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,12,Lazio,1207,"Università degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,12,Lazio,1207,"Università degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,13,Abruzzo,1301,ADSU di L'Aquila,1,Posti alloggio in residenze - anno corrente,371
+1/11/17,13,Abruzzo,1301,ADSU di L'Aquila,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),332
+1/11/17,13,Abruzzo,1301,ADSU di L'Aquila,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,25
+1/11/17,13,Abruzzo,1301,ADSU di L'Aquila,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,13,Abruzzo,1301,ADSU di L'Aquila,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,14
+1/11/17,13,Abruzzo,1301,ADSU di L'Aquila,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,13,Abruzzo,1301,ADSU di L'Aquila,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,13,Abruzzo,1301,ADSU di L'Aquila,9,Mense attive a gestione indiretta - anno corrente,3
+1/11/17,13,Abruzzo,1301,ADSU di L'Aquila,10,Posti a sedere in mense a gestione indiretta - anno corrente,562
+1/11/17,13,Abruzzo,1302,ADSU di Teramo,1,Posti alloggio in residenze - anno corrente,0
+1/11/17,13,Abruzzo,1302,ADSU di Teramo,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,13,Abruzzo,1302,ADSU di Teramo,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,13,Abruzzo,1302,ADSU di Teramo,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,13,Abruzzo,1302,ADSU di Teramo,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,13,Abruzzo,1302,ADSU di Teramo,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,13,Abruzzo,1302,ADSU di Teramo,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,13,Abruzzo,1302,ADSU di Teramo,9,Mense attive a gestione indiretta - anno corrente,2
+1/11/17,13,Abruzzo,1302,ADSU di Teramo,10,Posti a sedere in mense a gestione indiretta - anno corrente,180
+1/11/17,13,Abruzzo,1303,ADSU di Chieti,1,Posti alloggio in residenze - anno corrente,265
+1/11/17,13,Abruzzo,1303,ADSU di Chieti,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),95
+1/11/17,13,Abruzzo,1303,ADSU di Chieti,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,13,Abruzzo,1303,ADSU di Chieti,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),14
+1/11/17,13,Abruzzo,1303,ADSU di Chieti,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,13,Abruzzo,1303,ADSU di Chieti,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,13,Abruzzo,1303,ADSU di Chieti,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,13,Abruzzo,1303,ADSU di Chieti,9,Mense attive a gestione indiretta - anno corrente,4
+1/11/17,13,Abruzzo,1303,ADSU di Chieti,10,Posti a sedere in mense a gestione indiretta - anno corrente,700
+1/11/17,14,Molise,1401,ESU del Molise,1,Posti alloggio in residenze - anno corrente,0
+1/11/17,14,Molise,1401,ESU del Molise,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,14,Molise,1401,ESU del Molise,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,14,Molise,1401,ESU del Molise,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,14,Molise,1401,ESU del Molise,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,14,Molise,1401,ESU del Molise,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,14,Molise,1401,ESU del Molise,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,14,Molise,1401,ESU del Molise,9,Mense attive a gestione indiretta - anno corrente,7
+1/11/17,14,Molise,1401,ESU del Molise,10,Posti a sedere in mense a gestione indiretta - anno corrente,350
+1/11/17,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",1,Posti alloggio in residenze - anno corrente,365
+1/11/17,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),91
+1/11/17,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,49
+1/11/17,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,15,Campania,1502,ADISU della Seconda Università degli Studi di Napoli,1,Posti alloggio in residenze - anno corrente,0
+1/11/17,15,Campania,1502,ADISU della Seconda Università degli Studi di Napoli,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,15,Campania,1502,ADISU della Seconda Università degli Studi di Napoli,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,15,Campania,1502,ADISU della Seconda Università degli Studi di Napoli,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,15,Campania,1502,ADISU della Seconda Università degli Studi di Napoli,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,15,Campania,1502,ADISU della Seconda Università degli Studi di Napoli,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1502,ADISU della Seconda Università degli Studi di Napoli,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1502,ADISU della Seconda Università degli Studi di Napoli,9,Mense attive a gestione indiretta - anno corrente,7
+1/11/17,15,Campania,1502,ADISU della Seconda Università degli Studi di Napoli,10,Posti a sedere in mense a gestione indiretta - anno corrente,250
+1/11/17,15,Campania,1503,ADISU di Salerno,1,Posti alloggio in residenze - anno corrente,628
+1/11/17,15,Campania,1503,ADISU di Salerno,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),244
+1/11/17,15,Campania,1503,ADISU di Salerno,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,310
+1/11/17,15,Campania,1503,ADISU di Salerno,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),50
+1/11/17,15,Campania,1503,ADISU di Salerno,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,24
+1/11/17,15,Campania,1503,ADISU di Salerno,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1503,ADISU di Salerno,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1503,ADISU di Salerno,9,Mense attive a gestione indiretta - anno corrente,2
+1/11/17,15,Campania,1503,ADISU di Salerno,10,Posti a sedere in mense a gestione indiretta - anno corrente,1300
+1/11/17,15,Campania,1504,ADISU Benevento dell'Università del Sannio,1,Posti alloggio in residenze - anno corrente,0
+1/11/17,15,Campania,1504,ADISU Benevento dell'Università del Sannio,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,15,Campania,1504,ADISU Benevento dell'Università del Sannio,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,15,Campania,1504,ADISU Benevento dell'Università del Sannio,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,15,Campania,1504,ADISU Benevento dell'Università del Sannio,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,15,Campania,1504,ADISU Benevento dell'Università del Sannio,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1504,ADISU Benevento dell'Università del Sannio,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1504,ADISU Benevento dell'Università del Sannio,9,Mense attive a gestione indiretta - anno corrente,2
+1/11/17,15,Campania,1504,ADISU Benevento dell'Università del Sannio,10,Posti a sedere in mense a gestione indiretta - anno corrente,180
+1/11/17,15,Campania,1506,"ADISU Università degli studi di Napoli ''Parthenope""",1,Posti alloggio in residenze - anno corrente,144
+1/11/17,15,Campania,1506,"ADISU Università degli studi di Napoli ''Parthenope""",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),45
+1/11/17,15,Campania,1506,"ADISU Università degli studi di Napoli ''Parthenope""",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,64
+1/11/17,15,Campania,1506,"ADISU Università degli studi di Napoli ''Parthenope""",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,15,Campania,1506,"ADISU Università degli studi di Napoli ''Parthenope""",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,15,Campania,1506,"ADISU Università degli studi di Napoli ''Parthenope""",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1506,"ADISU Università degli studi di Napoli ''Parthenope""",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1506,"ADISU Università degli studi di Napoli ''Parthenope""",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,15,Campania,1506,"ADISU Università degli studi di Napoli ''Parthenope""",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,15,Campania,1507,"ADISU ''L'Orientale""",1,Posti alloggio in residenze - anno corrente,114
+1/11/17,15,Campania,1507,"ADISU ''L'Orientale""",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),104
+1/11/17,15,Campania,1507,"ADISU ''L'Orientale""",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,15,Campania,1507,"ADISU ''L'Orientale""",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,15,Campania,1507,"ADISU ''L'Orientale""",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,15,Campania,1507,"ADISU ''L'Orientale""",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1507,"ADISU ''L'Orientale""",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1507,"ADISU ''L'Orientale""",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,15,Campania,1507,"ADISU ''L'Orientale""",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,1,Posti alloggio in residenze - anno corrente,40
+1/11/17,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),8
+1/11/17,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,16,Puglia,1600,ADISU Puglia,1,Posti alloggio in residenze - anno corrente,1877
+1/11/17,16,Puglia,1600,ADISU Puglia,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),1864
+1/11/17,16,Puglia,1600,ADISU Puglia,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,7
+1/11/17,16,Puglia,1600,ADISU Puglia,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),4
+1/11/17,16,Puglia,1600,ADISU Puglia,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,2
+1/11/17,16,Puglia,1600,ADISU Puglia,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,16,Puglia,1600,ADISU Puglia,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,16,Puglia,1600,ADISU Puglia,9,Mense attive a gestione indiretta - anno corrente,20
+1/11/17,16,Puglia,1600,ADISU Puglia,10,Posti a sedere in mense a gestione indiretta - anno corrente,2066
+1/11/17,17,Basilicata,1701,ARDSU della Basilicata,1,Posti alloggio in residenze - anno corrente,115
+1/11/17,17,Basilicata,1701,ARDSU della Basilicata,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),50
+1/11/17,17,Basilicata,1701,ARDSU della Basilicata,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,17
+1/11/17,17,Basilicata,1701,ARDSU della Basilicata,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),17
+1/11/17,17,Basilicata,1701,ARDSU della Basilicata,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,1
+1/11/17,17,Basilicata,1701,ARDSU della Basilicata,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,17,Basilicata,1701,ARDSU della Basilicata,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,17,Basilicata,1701,ARDSU della Basilicata,9,Mense attive a gestione indiretta - anno corrente,3
+1/11/17,17,Basilicata,1701,ARDSU della Basilicata,10,Posti a sedere in mense a gestione indiretta - anno corrente,300
+1/11/17,18,Calabria,1801,Università Mediterranea di Reggio Calabria - Serv. Speciale DSU,1,Posti alloggio in residenze - anno corrente,92
+1/11/17,18,Calabria,1801,Università Mediterranea di Reggio Calabria - Serv. Speciale DSU,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),86
+1/11/17,18,Calabria,1801,Università Mediterranea di Reggio Calabria - Serv. Speciale DSU,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,18,Calabria,1801,Università Mediterranea di Reggio Calabria - Serv. Speciale DSU,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,18,Calabria,1801,Università Mediterranea di Reggio Calabria - Serv. Speciale DSU,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,6
+1/11/17,18,Calabria,1801,Università Mediterranea di Reggio Calabria - Serv. Speciale DSU,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,18,Calabria,1801,Università Mediterranea di Reggio Calabria - Serv. Speciale DSU,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,18,Calabria,1801,Università Mediterranea di Reggio Calabria - Serv. Speciale DSU,9,Mense attive a gestione indiretta - anno corrente,3
+1/11/17,18,Calabria,1801,Università Mediterranea di Reggio Calabria - Serv. Speciale DSU,10,Posti a sedere in mense a gestione indiretta - anno corrente,200
+1/11/17,18,Calabria,1802,Centro residenziale dell'Università degli studi della Calabria,1,Posti alloggio in residenze - anno corrente,1795
+1/11/17,18,Calabria,1802,Centro residenziale dell'Università degli studi della Calabria,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),1273
+1/11/17,18,Calabria,1802,Centro residenziale dell'Università degli studi della Calabria,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,118
+1/11/17,18,Calabria,1802,Centro residenziale dell'Università degli studi della Calabria,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),60
+1/11/17,18,Calabria,1802,Centro residenziale dell'Università degli studi della Calabria,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,108
+1/11/17,18,Calabria,1802,Centro residenziale dell'Università degli studi della Calabria,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,18,Calabria,1802,Centro residenziale dell'Università degli studi della Calabria,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,18,Calabria,1802,Centro residenziale dell'Università degli studi della Calabria,9,Mense attive a gestione indiretta - anno corrente,4
+1/11/17,18,Calabria,1802,Centro residenziale dell'Università degli studi della Calabria,10,Posti a sedere in mense a gestione indiretta - anno corrente,1290
+1/11/17,18,Calabria,1804,"Università per stranieri ""Dante Alighieri"" di Reggio Calabria - DSU",1,Posti alloggio in residenze - anno corrente,0
+1/11/17,18,Calabria,1804,"Università per stranieri ""Dante Alighieri"" di Reggio Calabria - DSU",2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),0
+1/11/17,18,Calabria,1804,"Università per stranieri ""Dante Alighieri"" di Reggio Calabria - DSU",4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,18,Calabria,1804,"Università per stranieri ""Dante Alighieri"" di Reggio Calabria - DSU",5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,18,Calabria,1804,"Università per stranieri ""Dante Alighieri"" di Reggio Calabria - DSU",6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,18,Calabria,1804,"Università per stranieri ""Dante Alighieri"" di Reggio Calabria - DSU",7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,18,Calabria,1804,"Università per stranieri ""Dante Alighieri"" di Reggio Calabria - DSU",8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,18,Calabria,1804,"Università per stranieri ""Dante Alighieri"" di Reggio Calabria - DSU",9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,18,Calabria,1804,"Università per stranieri ""Dante Alighieri"" di Reggio Calabria - DSU",10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,18,Calabria,1805,Fondazione UMG - Catanzaro,1,Posti alloggio in residenze - anno corrente,240
+1/11/17,18,Calabria,1805,Fondazione UMG - Catanzaro,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),213
+1/11/17,18,Calabria,1805,Fondazione UMG - Catanzaro,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,18,Calabria,1805,Fondazione UMG - Catanzaro,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),6
+1/11/17,18,Calabria,1805,Fondazione UMG - Catanzaro,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,21
+1/11/17,18,Calabria,1805,Fondazione UMG - Catanzaro,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,18,Calabria,1805,Fondazione UMG - Catanzaro,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,18,Calabria,1805,Fondazione UMG - Catanzaro,9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,18,Calabria,1805,Fondazione UMG - Catanzaro,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+1/11/17,19,Sicilia,1901,ERSU Palermo,1,Posti alloggio in residenze - anno corrente,745
+1/11/17,19,Sicilia,1901,ERSU Palermo,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),659
+1/11/17,19,Sicilia,1901,ERSU Palermo,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,68
+1/11/17,19,Sicilia,1901,ERSU Palermo,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,19,Sicilia,1901,ERSU Palermo,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,18
+1/11/17,19,Sicilia,1901,ERSU Palermo,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,19,Sicilia,1901,ERSU Palermo,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,19,Sicilia,1901,ERSU Palermo,9,Mense attive a gestione indiretta - anno corrente,3
+1/11/17,19,Sicilia,1901,ERSU Palermo,10,Posti a sedere in mense a gestione indiretta - anno corrente,880
+1/11/17,19,Sicilia,1902,ERSU Messina,1,Posti alloggio in residenze - anno corrente,275
+1/11/17,19,Sicilia,1902,ERSU Messina,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),275
+1/11/17,19,Sicilia,1902,ERSU Messina,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,19,Sicilia,1902,ERSU Messina,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,19,Sicilia,1902,ERSU Messina,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,19,Sicilia,1902,ERSU Messina,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,19,Sicilia,1902,ERSU Messina,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,19,Sicilia,1902,ERSU Messina,9,Mense attive a gestione indiretta - anno corrente,4
+1/11/17,19,Sicilia,1902,ERSU Messina,10,Posti a sedere in mense a gestione indiretta - anno corrente,1294
+1/11/17,19,Sicilia,1903,ERSU Catania,1,Posti alloggio in residenze - anno corrente,723
+1/11/17,19,Sicilia,1903,ERSU Catania,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),675
+1/11/17,19,Sicilia,1903,ERSU Catania,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,19,Sicilia,1903,ERSU Catania,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),25
+1/11/17,19,Sicilia,1903,ERSU Catania,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,23
+1/11/17,19,Sicilia,1903,ERSU Catania,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,19,Sicilia,1903,ERSU Catania,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,19,Sicilia,1903,ERSU Catania,9,Mense attive a gestione indiretta - anno corrente,3
+1/11/17,19,Sicilia,1903,ERSU Catania,10,Posti a sedere in mense a gestione indiretta - anno corrente,586
+1/11/17,19,Sicilia,1904,ERSU di Enna,1,Posti alloggio in residenze - anno corrente,72
+1/11/17,19,Sicilia,1904,ERSU di Enna,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),72
+1/11/17,19,Sicilia,1904,ERSU di Enna,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,0
+1/11/17,19,Sicilia,1904,ERSU di Enna,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,19,Sicilia,1904,ERSU di Enna,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,19,Sicilia,1904,ERSU di Enna,7,Mense attive a gestione diretta - anno corrente,0
+1/11/17,19,Sicilia,1904,ERSU di Enna,8,Posti a sedere in mense a gestione diretta - anno corrente,0
+1/11/17,19,Sicilia,1904,ERSU di Enna,9,Mense attive a gestione indiretta - anno corrente,4
+1/11/17,19,Sicilia,1904,ERSU di Enna,10,Posti a sedere in mense a gestione indiretta - anno corrente,220
+1/11/17,20,Sardegna,2001,ERSU di Cagliari,1,Posti alloggio in residenze - anno corrente,612
+1/11/17,20,Sardegna,2001,ERSU di Cagliari,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),604
+1/11/17,20,Sardegna,2001,ERSU di Cagliari,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,8
+1/11/17,20,Sardegna,2001,ERSU di Cagliari,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),0
+1/11/17,20,Sardegna,2001,ERSU di Cagliari,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,20,Sardegna,2001,ERSU di Cagliari,7,Mense attive a gestione diretta - anno corrente,2
+1/11/17,20,Sardegna,2001,ERSU di Cagliari,8,Posti a sedere in mense a gestione diretta - anno corrente,592
+1/11/17,20,Sardegna,2001,ERSU di Cagliari,9,Mense attive a gestione indiretta - anno corrente,2
+1/11/17,20,Sardegna,2001,ERSU di Cagliari,10,Posti a sedere in mense a gestione indiretta - anno corrente,560
+1/11/17,20,Sardegna,2002,ERSU di Sassari,1,Posti alloggio in residenze - anno corrente,550
+1/11/17,20,Sardegna,2002,ERSU di Sassari,2a,Posti alloggio in residenze - di cui assegnati a studenti idonei (borsisti e non borsisti),501
+1/11/17,20,Sardegna,2002,ERSU di Sassari,4,Posti alloggio in residenze - anno corrente - di cui assegnati a studenti non idonei,36
+1/11/17,20,Sardegna,2002,ERSU di Sassari,5,Posti alloggio in residenze - anno corrente - di cui riservati a studenti in mobilità (es. Erasmus),13
+1/11/17,20,Sardegna,2002,ERSU di Sassari,6,Posti alloggio in residenze - anno corrente - di cui riservati ad uso foresteria,0
+1/11/17,20,Sardegna,2002,ERSU di Sassari,7,Mense attive a gestione diretta - anno corrente,2
+1/11/17,20,Sardegna,2002,ERSU di Sassari,8,Posti a sedere in mense a gestione diretta - anno corrente,600
+1/11/17,20,Sardegna,2002,ERSU di Sassari,9,Mense attive a gestione indiretta - anno corrente,0
+1/11/17,20,Sardegna,2002,ERSU di Sassari,10,Posti a sedere in mense a gestione indiretta - anno corrente,0
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,

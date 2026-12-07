@@ -1,0 +1,281 @@
+ANNO_SOLARE,CODICE_REGIONE,NOME_REGIONE,CODICE_ENTE,NOME_ENTE,CODICE_TIPOLOGIA,DESCRIZIONE_TIPOLOGIA,NUMERO
+2010,01,Piemonte,0101,EDISU del Piemonte,11,Pasti erogati in mense a gestione diretta,0
+2010,01,Piemonte,0101,EDISU del Piemonte,12,Pasti erogati in mense a gestione indiretta,556840
+2010,01,Piemonte,0101,EDISU del Piemonte,13,Pasti erogati in servizi di ristorazione convenzionati,141988
+2010,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Direzione Politiche Educative,11,Pasti erogati in mense a gestione diretta,0
+2010,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Direzione Politiche Educative,12,Pasti erogati in mense a gestione indiretta,2828
+2010,02,Valle d'Aosta,0201,Regione Autonoma Valle d'Aosta - Direzione Politiche Educative,13,Pasti erogati in servizi di ristorazione convenzionati,7604
+2010,03,Lombardia,0300,C.I.Di.S di Milano,11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0300,C.I.Di.S di Milano,12,Pasti erogati in mense a gestione indiretta,91258
+2010,03,Lombardia,0300,C.I.Di.S di Milano,13,Pasti erogati in servizi di ristorazione convenzionati,390758
+2010,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilit… internazionale,11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilit… internazionale,12,Pasti erogati in mense a gestione indiretta,74940
+2010,03,Lombardia,0302,Politecnico di Milano - Servizio DSU e mobilit… internazionale,13,Pasti erogati in servizi di ristorazione convenzionati,252503
+2010,03,Lombardia,0303,EDiSU di Pavia,11,Pasti erogati in mense a gestione diretta,292211
+2010,03,Lombardia,0303,EDiSU di Pavia,12,Pasti erogati in mense a gestione indiretta,53048
+2010,03,Lombardia,0303,EDiSU di Pavia,13,Pasti erogati in servizi di ristorazione convenzionati,139555
+2010,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Universit… commerciale L.Bocconi,11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Universit… commerciale L.Bocconi,12,Pasti erogati in mense a gestione indiretta,215214
+2010,03,Lombardia,0304,ISU Bocconi - Centro per il DSU - Universit… commerciale L.Bocconi,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0305,SIS - Universit… degli studi di Bergamo,11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0305,SIS - Universit… degli studi di Bergamo,12,Pasti erogati in mense a gestione indiretta,162439
+2010,03,Lombardia,0305,SIS - Universit… degli studi di Bergamo,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0306,CEDISU  - Universit… degli studi di Brescia,11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0306,CEDISU  - Universit… degli studi di Brescia,12,Pasti erogati in mense a gestione indiretta,137891
+2010,03,Lombardia,0306,CEDISU  - Universit… degli studi di Brescia,13,Pasti erogati in servizi di ristorazione convenzionati,216843
+2010,03,Lombardia,0307,Fondazione EDUCatt di Milano,11,Pasti erogati in mense a gestione diretta,456573
+2010,03,Lombardia,0307,Fondazione EDUCatt di Milano,12,Pasti erogati in mense a gestione indiretta,140074
+2010,03,Lombardia,0307,Fondazione EDUCatt di Milano,13,Pasti erogati in servizi di ristorazione convenzionati,245189
+2010,03,Lombardia,0308,"Universit… Carlo Cattaneo, Ufficio diritto allo studio",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0308,"Universit… Carlo Cattaneo, Ufficio diritto allo studio",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0308,"Universit… Carlo Cattaneo, Ufficio diritto allo studio",13,Pasti erogati in servizi di ristorazione convenzionati,2810
+2010,03,Lombardia,0311,"Universit… ''Vita-salute"" San Raffaele",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0311,"Universit… ''Vita-salute"" San Raffaele",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0311,"Universit… ''Vita-salute"" San Raffaele",13,Pasti erogati in servizi di ristorazione convenzionati,17655
+2010,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0320,"Ufficio per il DSU - Accademia di Belle Arti ''BRERA"" di Milano",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0321,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Milano",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0322,"Ufficio per il DSU - Conservatorio ''Giuseppe Verdi"" di Como",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0323,"Ufficio per il DSU - Conservatorio ''Luca Marenzio"" di Brescia",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0324,"Ufficio per il DSU - Accademia ''Carrara"" di Bergamo",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0325,"Ufficio per il DSU - Accademia ''Santagiulia"" di Brescia",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0326,Ufficio per il DSU - Libera Accademia di Belle Arti di Brescia,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0327,"Ufficio per il DSU - Accademia ''Aldo Galli"" di Como",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,12,Pasti erogati in mense a gestione indiretta,20000
+2010,03,Lombardia,0328,Ufficio per il DSU - Nuova Accademia di Belle Arti di Milano,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0329,Ufficio per il DSU - Accademia A.C.M.E di Milano,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0330,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Scuole Civiche"" di Milano",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0330,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Scuole Civiche"" di Milano",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0330,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Scuole Civiche"" di Milano",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0331,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Societ… Umanitaria"" di Milano",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0331,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Societ… Umanitaria"" di Milano",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0331,"Ufficio per il DSU - Scuola Superiore per Mediatori Linguistici ''Societ… Umanitaria"" di Milano",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0332,Ufficio per il DSU - Istituto Universitario in Scienze della Mediazione linguistica di Varese,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0333,"Ufficio per il DSU - Istituto Superiore di Studi Musicali ''F. Vittadini"" di Pavia",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",11,Pasti erogati in mense a gestione diretta,0
+2010,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",12,Pasti erogati in mense a gestione indiretta,0
+2010,03,Lombardia,0334,"Ufficio per il DSU - Istituto Musicale Pareggiato ''Gaetano Donizetti"" di Bergamo",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Universit… e la Ricerca Scientifica",11,Pasti erogati in mense a gestione diretta,0
+2010,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Universit… e la Ricerca Scientifica",12,Pasti erogati in mense a gestione indiretta,162108
+2010,04,Trentino-Alto Adige,0421,"Prov. aut. Bolzano, Rip. DSU, Uff. per il DSU, l'Universit… e la Ricerca Scientifica",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,11,Pasti erogati in mense a gestione diretta,0
+2010,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,12,Pasti erogati in mense a gestione indiretta,530329
+2010,04,Trentino-Alto Adige,0422,Opera Universitaria di Trento,13,Pasti erogati in servizi di ristorazione convenzionati,68036
+2010,05,Veneto,0501,ESU di Venezia,11,Pasti erogati in mense a gestione diretta,0
+2010,05,Veneto,0501,ESU di Venezia,12,Pasti erogati in mense a gestione indiretta,156000
+2010,05,Veneto,0501,ESU di Venezia,13,Pasti erogati in servizi di ristorazione convenzionati,59000
+2010,05,Veneto,0502,Universit… di Venezia C… Foscari - Ufficio DSU,11,Pasti erogati in mense a gestione diretta,0
+2010,05,Veneto,0502,Universit… di Venezia C… Foscari - Ufficio DSU,12,Pasti erogati in mense a gestione indiretta,0
+2010,05,Veneto,0502,Universit… di Venezia C… Foscari - Ufficio DSU,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,05,Veneto,0503,ESU di Padova,11,Pasti erogati in mense a gestione diretta,1007246
+2010,05,Veneto,0503,ESU di Padova,12,Pasti erogati in mense a gestione indiretta,0
+2010,05,Veneto,0503,ESU di Padova,13,Pasti erogati in servizi di ristorazione convenzionati,369657
+2010,05,Veneto,0504,Universit… di Padova - Ufficio DSU,11,Pasti erogati in mense a gestione diretta,0
+2010,05,Veneto,0504,Universit… di Padova - Ufficio DSU,12,Pasti erogati in mense a gestione indiretta,0
+2010,05,Veneto,0504,Universit… di Padova - Ufficio DSU,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,05,Veneto,0505,ESU di Verona,11,Pasti erogati in mense a gestione diretta,0
+2010,05,Veneto,0505,ESU di Verona,12,Pasti erogati in mense a gestione indiretta,336750
+2010,05,Veneto,0505,ESU di Verona,13,Pasti erogati in servizi di ristorazione convenzionati,5115
+2010,05,Veneto,0506,Universit… di Verona - Ufficio DSU,11,Pasti erogati in mense a gestione diretta,0
+2010,05,Veneto,0506,Universit… di Verona - Ufficio DSU,12,Pasti erogati in mense a gestione indiretta,0
+2010,05,Veneto,0506,Universit… di Verona - Ufficio DSU,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,05,Veneto,0507,Universit… Iuav di Venezia - Ufficio DSU,11,Pasti erogati in mense a gestione diretta,0
+2010,05,Veneto,0507,Universit… Iuav di Venezia - Ufficio DSU,12,Pasti erogati in mense a gestione indiretta,0
+2010,05,Veneto,0507,Universit… Iuav di Venezia - Ufficio DSU,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,06,Friuli-Venezia Giulia,0601,ERDISU di Trieste,11,Pasti erogati in mense a gestione diretta,0
+2010,06,Friuli-Venezia Giulia,0601,ERDISU di Trieste,12,Pasti erogati in mense a gestione indiretta,562561
+2010,06,Friuli-Venezia Giulia,0601,ERDISU di Trieste,13,Pasti erogati in servizi di ristorazione convenzionati,96616
+2010,06,Friuli-Venezia Giulia,0602,ERDISU di Udine,11,Pasti erogati in mense a gestione diretta,0
+2010,06,Friuli-Venezia Giulia,0602,ERDISU di Udine,12,Pasti erogati in mense a gestione indiretta,151989
+2010,06,Friuli-Venezia Giulia,0602,ERDISU di Udine,13,Pasti erogati in servizi di ristorazione convenzionati,216118
+2010,07,Liguria,0701,A.R.S.S.U. Regione Liguria,11,Pasti erogati in mense a gestione diretta,235095
+2010,07,Liguria,0701,A.R.S.S.U. Regione Liguria,12,Pasti erogati in mense a gestione indiretta,89262
+2010,07,Liguria,0701,A.R.S.S.U. Regione Liguria,13,Pasti erogati in servizi di ristorazione convenzionati,229889
+2010,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,11,Pasti erogati in mense a gestione diretta,0
+2010,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,12,Pasti erogati in mense a gestione indiretta,973460
+2010,08,Emilia-Romagna,0800,ER.GO - Emilia Romagna,13,Pasti erogati in servizi di ristorazione convenzionati,609142
+2010,09,Toscana,0900,ARDSU Toscana,11,Pasti erogati in mense a gestione diretta,2228247
+2010,09,Toscana,0900,ARDSU Toscana,12,Pasti erogati in mense a gestione indiretta,1127124
+2010,09,Toscana,0900,ARDSU Toscana,13,Pasti erogati in servizi di ristorazione convenzionati,730632
+2010,10,Umbria,1001,Agenzia per il DSU dell'Umbria,11,Pasti erogati in mense a gestione diretta,0
+2010,10,Umbria,1001,Agenzia per il DSU dell'Umbria,12,Pasti erogati in mense a gestione indiretta,584565
+2010,10,Umbria,1001,Agenzia per il DSU dell'Umbria,13,Pasti erogati in servizi di ristorazione convenzionati,45735
+2010,11,Marche,1101,ERSU di Ancona,11,Pasti erogati in mense a gestione diretta,200800
+2010,11,Marche,1101,ERSU di Ancona,12,Pasti erogati in mense a gestione indiretta,89148
+2010,11,Marche,1101,ERSU di Ancona,13,Pasti erogati in servizi di ristorazione convenzionati,30692
+2010,11,Marche,1102,ERSU di Urbino,11,Pasti erogati in mense a gestione diretta,417862
+2010,11,Marche,1102,ERSU di Urbino,12,Pasti erogati in mense a gestione indiretta,0
+2010,11,Marche,1102,ERSU di Urbino,13,Pasti erogati in servizi di ristorazione convenzionati,14362
+2010,11,Marche,1103,ERSU di Macerata,11,Pasti erogati in mense a gestione diretta,0
+2010,11,Marche,1103,ERSU di Macerata,12,Pasti erogati in mense a gestione indiretta,143389
+2010,11,Marche,1103,ERSU di Macerata,13,Pasti erogati in servizi di ristorazione convenzionati,27962
+2010,11,Marche,1104,ERSU di Camerino,11,Pasti erogati in mense a gestione diretta,146526
+2010,11,Marche,1104,ERSU di Camerino,12,Pasti erogati in mense a gestione indiretta,27683
+2010,11,Marche,1104,ERSU di Camerino,13,Pasti erogati in servizi di ristorazione convenzionati,957
+2010,12,Lazio,1200,LAZIODISU,11,Pasti erogati in mense a gestione diretta,405487
+2010,12,Lazio,1200,LAZIODISU,12,Pasti erogati in mense a gestione indiretta,724718
+2010,12,Lazio,1200,LAZIODISU,13,Pasti erogati in servizi di ristorazione convenzionati,38879
+2010,12,Lazio,1205,Universit… LUMSA - Ufficio Diritto allo Studio,11,Pasti erogati in mense a gestione diretta,0
+2010,12,Lazio,1205,Universit… LUMSA - Ufficio Diritto allo Studio,12,Pasti erogati in mense a gestione indiretta,0
+2010,12,Lazio,1205,Universit… LUMSA - Ufficio Diritto allo Studio,13,Pasti erogati in servizi di ristorazione convenzionati,21510
+2010,12,Lazio,1206,Universit… LUISS - Diritto allo studio,11,Pasti erogati in mense a gestione diretta,0
+2010,12,Lazio,1206,Universit… LUISS - Diritto allo studio,12,Pasti erogati in mense a gestione indiretta,82769
+2010,12,Lazio,1206,Universit… LUISS - Diritto allo studio,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,12,Lazio,1207,"Universit… degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",11,Pasti erogati in mense a gestione diretta,0
+2010,12,Lazio,1207,"Universit… degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",12,Pasti erogati in mense a gestione indiretta,30645
+2010,12,Lazio,1207,"Universit… degli Studi di Roma ''FORO ITALICO"" - Ufficio Diritto allo studio",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,12,Lazio,1209,"Universit… ''Campus Bio-Medico"" - Ufficio Diritto allo Studio",11,Pasti erogati in mense a gestione diretta,0
+2010,12,Lazio,1209,"Universit… ''Campus Bio-Medico"" - Ufficio Diritto allo Studio",12,Pasti erogati in mense a gestione indiretta,78035
+2010,12,Lazio,1209,"Universit… ''Campus Bio-Medico"" - Ufficio Diritto allo Studio",13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,12,Lazio,1213,LUSPIO - Ufficio Diritto allo Studio,11,Pasti erogati in mense a gestione diretta,0
+2010,12,Lazio,1213,LUSPIO - Ufficio Diritto allo Studio,12,Pasti erogati in mense a gestione indiretta,0
+2010,12,Lazio,1213,LUSPIO - Ufficio Diritto allo Studio,13,Pasti erogati in servizi di ristorazione convenzionati,15500
+2010,13,Abruzzo,1301,ADSU di L'Aquila,11,Pasti erogati in mense a gestione diretta,0
+2010,13,Abruzzo,1301,ADSU di L'Aquila,12,Pasti erogati in mense a gestione indiretta,125963
+2010,13,Abruzzo,1301,ADSU di L'Aquila,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,13,Abruzzo,1302,ADSU di Teramo,11,Pasti erogati in mense a gestione diretta,0
+2010,13,Abruzzo,1302,ADSU di Teramo,12,Pasti erogati in mense a gestione indiretta,43982
+2010,13,Abruzzo,1302,ADSU di Teramo,13,Pasti erogati in servizi di ristorazione convenzionati,16532
+2010,13,Abruzzo,1303,ADSU di Chieti,11,Pasti erogati in mense a gestione diretta,0
+2010,13,Abruzzo,1303,ADSU di Chieti,12,Pasti erogati in mense a gestione indiretta,211965
+2010,13,Abruzzo,1303,ADSU di Chieti,13,Pasti erogati in servizi di ristorazione convenzionati,13651
+2010,14,Molise,1401,ESU del Molise,11,Pasti erogati in mense a gestione diretta,0
+2010,14,Molise,1401,ESU del Molise,12,Pasti erogati in mense a gestione indiretta,0
+2010,14,Molise,1401,ESU del Molise,13,Pasti erogati in servizi di ristorazione convenzionati,44668
+2010,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",11,Pasti erogati in mense a gestione diretta,0
+2010,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",12,Pasti erogati in mense a gestione indiretta,0
+2010,15,Campania,1501,"A.Di.S.U. Ateneo ''Federico II""",13,Pasti erogati in servizi di ristorazione convenzionati,525541
+2010,15,Campania,1502,ADISU della Seconda Universit… degli Studi di Napoli,11,Pasti erogati in mense a gestione diretta,0
+2010,15,Campania,1502,ADISU della Seconda Universit… degli Studi di Napoli,12,Pasti erogati in mense a gestione indiretta,0
+2010,15,Campania,1502,ADISU della Seconda Universit… degli Studi di Napoli,13,Pasti erogati in servizi di ristorazione convenzionati,184197
+2010,15,Campania,1503,EDISU di Salerno,11,Pasti erogati in mense a gestione diretta,344350
+2010,15,Campania,1503,EDISU di Salerno,12,Pasti erogati in mense a gestione indiretta,0
+2010,15,Campania,1503,EDISU di Salerno,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,15,Campania,1504,ADISU dell'Universit… del Sannio,11,Pasti erogati in mense a gestione diretta,0
+2010,15,Campania,1504,ADISU dell'Universit… del Sannio,12,Pasti erogati in mense a gestione indiretta,28239
+2010,15,Campania,1504,ADISU dell'Universit… del Sannio,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,15,Campania,1506,"ADISU Universit… degli studi di Napoli ''Parthenope""",11,Pasti erogati in mense a gestione diretta,0
+2010,15,Campania,1506,"ADISU Universit… degli studi di Napoli ''Parthenope""",12,Pasti erogati in mense a gestione indiretta,0
+2010,15,Campania,1506,"ADISU Universit… degli studi di Napoli ''Parthenope""",13,Pasti erogati in servizi di ristorazione convenzionati,25983
+2010,15,Campania,1507,"ADISU ''L'Orientale""",11,Pasti erogati in mense a gestione diretta,0
+2010,15,Campania,1507,"ADISU ''L'Orientale""",12,Pasti erogati in mense a gestione indiretta,0
+2010,15,Campania,1507,"ADISU ''L'Orientale""",13,Pasti erogati in servizi di ristorazione convenzionati,64122
+2010,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,11,Pasti erogati in mense a gestione diretta,0
+2010,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,12,Pasti erogati in mense a gestione indiretta,0
+2010,15,Campania,1509,A.Di.S.U. Suor Orsola Benincasa,13,Pasti erogati in servizi di ristorazione convenzionati,40290
+2010,16,Puglia,1600,ADISU Puglia,11,Pasti erogati in mense a gestione diretta,0
+2010,16,Puglia,1600,ADISU Puglia,12,Pasti erogati in mense a gestione indiretta,478128
+2010,16,Puglia,1600,ADISU Puglia,13,Pasti erogati in servizi di ristorazione convenzionati,32311
+2010,17,Basilicata,1701,ARDSU della Basilicata,11,Pasti erogati in mense a gestione diretta,0
+2010,17,Basilicata,1701,ARDSU della Basilicata,12,Pasti erogati in mense a gestione indiretta,93500
+2010,17,Basilicata,1701,ARDSU della Basilicata,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,18,Calabria,1801,Universit… Mediterranea di Reggio Calabria - Ar.Di.S. Mediterranea,11,Pasti erogati in mense a gestione diretta,0
+2010,18,Calabria,1801,Universit… Mediterranea di Reggio Calabria - Ar.Di.S. Mediterranea,12,Pasti erogati in mense a gestione indiretta,0
+2010,18,Calabria,1801,Universit… Mediterranea di Reggio Calabria - Ar.Di.S. Mediterranea,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,18,Calabria,1802,Centro residenziale dell'Universit… degli studi della Calabria,11,Pasti erogati in mense a gestione diretta,0
+2010,18,Calabria,1802,Centro residenziale dell'Universit… degli studi della Calabria,12,Pasti erogati in mense a gestione indiretta,694119
+2010,18,Calabria,1802,Centro residenziale dell'Universit… degli studi della Calabria,13,Pasti erogati in servizi di ristorazione convenzionati,20829
+2010,18,Calabria,1803,ARDIS Catanzaro,11,Pasti erogati in mense a gestione diretta,0
+2010,18,Calabria,1803,ARDIS Catanzaro,12,Pasti erogati in mense a gestione indiretta,0
+2010,18,Calabria,1803,ARDIS Catanzaro,13,Pasti erogati in servizi di ristorazione convenzionati,150000
+2010,19,Sicilia,1901,ERSU Palermo,11,Pasti erogati in mense a gestione diretta,0
+2010,19,Sicilia,1901,ERSU Palermo,12,Pasti erogati in mense a gestione indiretta,657063
+2010,19,Sicilia,1901,ERSU Palermo,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,19,Sicilia,1902,ERSU Messina,11,Pasti erogati in mense a gestione diretta,0
+2010,19,Sicilia,1902,ERSU Messina,12,Pasti erogati in mense a gestione indiretta,157035
+2010,19,Sicilia,1902,ERSU Messina,13,Pasti erogati in servizi di ristorazione convenzionati,0
+2010,19,Sicilia,1903,ERSU Catania,11,Pasti erogati in mense a gestione diretta,0
+2010,19,Sicilia,1903,ERSU Catania,12,Pasti erogati in mense a gestione indiretta,243159
+2010,19,Sicilia,1903,ERSU Catania,13,Pasti erogati in servizi di ristorazione convenzionati,137894
+2010,19,Sicilia,1904,ERSU di Enna,11,Pasti erogati in mense a gestione diretta,0
+2010,19,Sicilia,1904,ERSU di Enna,12,Pasti erogati in mense a gestione indiretta,0
+2010,19,Sicilia,1904,ERSU di Enna,13,Pasti erogati in servizi di ristorazione convenzionati,74310
+2010,20,Sardegna,2001,ERSU di Cagliari,11,Pasti erogati in mense a gestione diretta,250445
+2010,20,Sardegna,2001,ERSU di Cagliari,12,Pasti erogati in mense a gestione indiretta,210446
+2010,20,Sardegna,2001,ERSU di Cagliari,13,Pasti erogati in servizi di ristorazione convenzionati,11033
+2010,20,Sardegna,2002,ERSU di Sassari,11,Pasti erogati in mense a gestione diretta,228276
+2010,20,Sardegna,2002,ERSU di Sassari,12,Pasti erogati in mense a gestione indiretta,0
+2010,20,Sardegna,2002,ERSU di Sassari,13,Pasti erogati in servizi di ristorazione convenzionati,40222
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
