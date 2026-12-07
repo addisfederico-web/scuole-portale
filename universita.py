@@ -36,15 +36,17 @@ MAX_NON_COMPRESSO = 20_000_000
 # proxy pubblici italiani (il portale blocca i collegamenti dall'estero). Il traffico verso il portale è HTTPS
 # con verifica del certificato: il proxy fa solo da tunnel cifrato e non può leggere né alterare i file.
 PROXY_IT = "https://raw.githubusercontent.com/proxyscrape/free-proxy-list/main/proxies/countries/it/data.json"
+# elenco proxifly (aggiornato ogni 5 minuti, decine di migliaia di proxy verificati)
+PROXY_IT_PROXIFLY = "https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/countries/IT/data.txt"
 PROXY_IT_LIVE = ("https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&proxy_format=protocolipport"
                  "&format=text&country=it&timeout=10000")
-MAX_PROXY_DA_PROVARE = 40
+MAX_PROXY_DA_PROVARE = 80
 
 sessione = requests.Session()
 sessione.headers["User-Agent"] = "scuole-portale (GitHub Actions)"
 
 
-def raggiungibile(timeout=20):
+def raggiungibile(timeout=(6, 20)):
     try:
         r = sessione.get(f"{API}/package_list", timeout=timeout)
         return r.status_code == 200 and r.json().get("success")
@@ -58,6 +60,15 @@ def trova_proxy():
         print("Portale raggiungibile direttamente")
         return True
     elenco, visti = [], set()
+    try:  # proxifly
+        for riga in requests.get(PROXY_IT_PROXIFLY, timeout=60).text.split():
+            proto, _, resto = riga.strip().partition("://")
+            ip, _, porta = resto.partition(":")
+            if ip and porta.isdigit():
+                elenco.append({"protocol": proto, "ip": ip, "port": porta, "country_code": "IT"})
+        print(f"proxifly: {len(elenco)} proxy italiani")
+    except requests.RequestException as e:
+        print(f"Elenco proxifly non disponibile: {e}")
     try:  # elenco aggiornato ogni minuto
         for riga in requests.get(PROXY_IT_LIVE, timeout=60).text.split():
             proto, _, resto = riga.strip().partition("://")
@@ -69,7 +80,7 @@ def trova_proxy():
     try:  # copia su GitHub, aggiornata ogni 5 minuti, con affidabilità e latenza
         statico = [p for p in requests.get(PROXY_IT, timeout=60).json() if p.get("country_code", "").upper() == "IT"]
         statico.sort(key=lambda p: (-(p.get("uptime_percent") or 0), p.get("latency_ms") or 9999))
-        elenco = statico + elenco
+        elenco = elenco + statico
     except (requests.RequestException, ValueError) as e:
         print(f"Elenco proxy su GitHub non disponibile: {e}")
     elenco = [p for p in elenco if (p["ip"], str(p["port"])) not in visti and not visti.add((p["ip"], str(p["port"])))]
