@@ -31,7 +31,7 @@ CARTELLA = os.path.join("dati", "universita")
 STATO = os.path.join(CARTELLA, "stato.json")
 # dataset da includere (parole nel nome o nel titolo)
 TEMI = re.compile(r"iscritt|immatricolat|laureat|atene|cors|sed[ei]|offerta|residenz|alloggi|fuori.?sede|"
-                  r"provenienz|internazional|dottor|docent", re.I)
+                  r"provenienz|internazional|dottor|docent|collegi|diritto.allo.studio|dsu", re.I)
 MAX_NON_COMPRESSO = 20_000_000
 # proxy pubblici italiani (il portale blocca i collegamenti dall'estero). Il traffico verso il portale è HTTPS
 # con verifica del certificato: il proxy fa solo da tunnel cifrato e non può leggere né alterare i file.

@@ -23,6 +23,7 @@ Studenti universitari dal portale Ustat del Ministero dell'Università e della R
 | File | Contenuto |
 |---|---|
 | `dati/universita/iscritti/*.csv` | I file del dataset "Iscritti" così come pubblicati, in UTF-8 con virgola (`.csv.gz` oltre 20 MB): iscritti per anno, ateneo, gruppo e classe di corso, tipo di corso, anno di nascita, **comune di residenza** (dal 2010/11), corso di studi con **comune sede** (dal 2010/11), provenienza (residenza e scuola superiore) per sede del corso, studenti internazionali per paese e ateneo, fuori corso |
+| `dati/universita/<dataset>/*.csv` | Gli altri dataset del portale: immatricolati, laureati, iscritti AFAM (conservatori, accademie), tasse e contributi degli atenei, **collegi universitari** e **diritto allo studio regionale** (posti alloggio, borse) per anno |
 | `dati/universita/iscritti_comuni_sede.csv` | Per anno accademico e comune sede dei corsi: iscritti totali, **iscritti in presenza** (senza le università telematiche, che hanno la sede legale in un comune ma studenti a distanza in tutta Italia), iscritti alle telematiche, donne, numero di corsi, atenei presenti |
 | `dati/universita/stato.json` | File elaborati con righe, colonne e fonte |
 
