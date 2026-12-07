@@ -1,0 +1,312 @@
+{
+ "iscritti/01_iscrittixanno.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 28,
+  "colonne": [
+   "AnnoA",
+   "Iscritti_F",
+   "Iscritti_M",
+   "Iscritti",
+   "fonte dati",
+   "Note",
+   "",
+   ""
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/01bis_iscrittixdimensioneateneo.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 25,
+  "colonne": [
+   "AnnoA",
+   "DimensioneAteneo",
+   "numeroAtenei"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/02_iscrittixateneo.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 4362,
+  "colonne": [
+   "AnnoA",
+   "AteneoNOME",
+   "AteneoCOD",
+   "SESSO",
+   "Iscritti"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/03_iscrittixgruppo.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 751,
+  "colonne": [
+   "AnnoA",
+   "GruppoCOD",
+   "GruppoNOME",
+   "SESSO",
+   "Iscritti"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/04_iscrittixtipocorso.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 377,
+  "colonne": [
+   "AnnoA",
+   "CorsoTIPO",
+   "SESSO",
+   "Isc"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/05_iscrittixclasse.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 12141,
+  "colonne": [
+   "AnnoA",
+   "ClasseNUMERO",
+   "ClasseNOME",
+   "SESSO",
+   "Isc"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/06_iscrittixannonascita.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 546,
+  "colonne": [
+   "AnnoA",
+   "AnnoNascita",
+   "SESSO",
+   "Iscritti"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/07_iscrittixresidenza.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 255642,
+  "colonne": [
+   "AnnoA",
+   "RegioneRES",
+   "ProvinciaRES",
+   "CODIstatProv",
+   "CODIstatComune",
+   "ComuneRES",
+   "SESSO",
+   "Iscritti"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/08_iscrittiinternazionalixanno.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 16,
+  "colonne": [
+   "AnnoA",
+   "Iscritti_Internazionali_F",
+   "Iscritti_Internazionali_M",
+   "Iscritti_Internazionali",
+   "fonte dati",
+   ""
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/09_iscrittiinternazionalixpaese.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 2987,
+  "colonne": [
+   "AnnoA",
+   "Continente",
+   "Diploma_Paese",
+   "Iscritti_Internazionali"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/10_iscrittiinternazionalixateneo.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 1450,
+  "colonne": [
+   "AnnoA",
+   "AteneoNOME",
+   "AteneoCOD",
+   "Iscritti_Internazionali"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/11_iscrittiinternazionalixclasse.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 6490,
+  "colonne": [
+   "AnnoA",
+   "ClasseNOME",
+   "ClasseNUMERO",
+   "SESSO",
+   "Isc_D"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/12_iscrittixannocorso.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 214,
+  "colonne": [
+   "AnnoA",
+   "CorsoTIPO",
+   "AnnoCorso",
+   "Iscritti"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/13_iscrittixcorso.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 93041,
+  "colonne": [
+   "AnnoA",
+   "AteneoCOD",
+   "AteneoNOME",
+   "ClasseNUMERO",
+   "CorsoNOME",
+   "SedeP",
+   "SedeC",
+   "GruppoCODICE",
+   "Sesso",
+   "Iscritti"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/13bis_iscrittixcorso_.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 40410,
+  "colonne": [
+   "AnnoA",
+   "AteneoCOD",
+   "AteneoNOME",
+   "ClasseNUMERO",
+   "CorsoNOME",
+   "SedeP",
+   "SedeC",
+   "GruppoCODICE",
+   "Sesso",
+   "Isc"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/13ter_iscrittixcorso.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 104226,
+  "colonne": [
+   "AnnoA",
+   "AteneoCOD",
+   "AteneoNOME",
+   "ClasseNUMERO",
+   "CorsoNOME",
+   "SedeP",
+   "SedeC",
+   "GruppoCODICE",
+   "Sesso",
+   "Isc"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/14a_iscrittixresidenzasedecorsogruppo.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 305682,
+  "colonne": [
+   "AnnoA",
+   "AteneoCOD",
+   "AteneoNOME",
+   "SedeP",
+   "ResidenzaR",
+   "ResidenzaP",
+   "GruppoCODICE",
+   "Iscritti"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/14b_iscrittixresidenzasedecorsoclasse.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 161036,
+  "colonne": [
+   "AnnoA",
+   "ClasseNUMERO",
+   "SedeR",
+   "ResidenzaR",
+   "Iscritti"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/14c_iscrittixsedescuolasecondariasedecorso.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 116884,
+  "colonne": [
+   "AnnoA",
+   "IstatProvD",
+   "ProvinciaSedeDiploma",
+   "IstatProvC",
+   "provcorso",
+   "SESSO",
+   "Isc"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/14d_iscrittixdiplomagruppo.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 95418,
+  "colonne": [
+   "AnnoA",
+   "ProvinciaSedeDiploma",
+   "ProvinciaSedeCorso",
+   "GruppoNOME",
+   "Isc"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/15_iscrittiinternazionalixpaeseateneo.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 28448,
+  "colonne": [
+   "AnnoA",
+   "AteneoNOME",
+   "AteneoCOD",
+   "Diploma_Paese",
+   "Continente",
+   "CODIstatPaese",
+   "Iscritti_Internazionali"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/18_iscrittixgruppoateneo.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 38864,
+  "colonne": [
+   "AnnoA",
+   "AteneoNOME",
+   "AteneoCOD",
+   "Nome Gruppo Disciplinare",
+   "SESSO",
+   "Isc"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/19_iscrittixfuoricorso.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 120,
+  "colonne": [
+   "AnnoA",
+   "CorsoTIPO",
+   "SESSO",
+   "Isc_FC"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ },
+ "iscritti/20_iscrittiinternazionalixateneogruppo.csv": {
+  "modificato": "scaricato a mano",
+  "righe": 46968,
+  "colonne": [
+   "AnnoA",
+   "AteneoNOME",
+   "AteneoCOD",
+   "GruppoNOME",
+   "Iscritti_Internazionali"
+  ],
+  "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"
+ }
+}

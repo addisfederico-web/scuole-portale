@@ -5,7 +5,13 @@ Scarica dal catalogo CKAN https://dati-ustat.mur.gov.it tutti i file CSV dei dat
 e li salva in dati/universita/<dataset>/<file>.csv (gzip se superano 20 MB). Riscarica un file solo se il
 Ministero lo ha modificato (data di ultima modifica in dati/universita/stato.json).
 
-Uso: python universita.py [--solo-elenco]
+Il portale non risponde ai collegamenti dall'estero (anche dai server di GitHub): in quel caso i CSV si scaricano
+a mano dall'Italia e si elaborano con --da-cartella CARTELLA (stessa conversione, dataset "iscritti").
+
+Dopo ogni aggiornamento ricalcola dati/universita/iscritti_comuni_sede.csv: iscritti per comune sede del corso
+e anno accademico (dai file "iscritti per corso di studi", che hanno il codice Istat del comune sede).
+
+Uso: python universita.py [--solo-elenco] [--da-cartella CARTELLA]
 """
 
 import argparse
@@ -61,17 +67,118 @@ def testo_csv(contenuto):
     return contenuto.decode("utf-8", errors="replace")
 
 
+def salva_csv(contenuto, percorso):
+    """Converte un CSV del Ministero (cp1252, punto e virgola) in UTF-8 con virgola; gzip oltre 20 MB."""
+    testo = testo_csv(contenuto)
+    prima = testo.splitlines()[0] if testo else ""
+    sep = ";" if prima.count(";") > prima.count(",") else ","
+    righe = list(csv.reader(io.StringIO(testo), delimiter=sep))
+    if len(righe) < 2:
+        return None
+    os.makedirs(os.path.dirname(percorso), exist_ok=True)
+    buf = io.StringIO()
+    csv.writer(buf, lineterminator="\n").writerows(righe)
+    dati = buf.getvalue().encode("utf-8")
+    for vecchio in (percorso, percorso + ".gz"):
+        if os.path.exists(vecchio):
+            os.remove(vecchio)
+    if len(dati) > MAX_NON_COMPRESSO:
+        with gzip.GzipFile(percorso + ".gz", "wb", mtime=0) as f:
+            f.write(dati)
+    else:
+        with open(percorso, "wb") as f:
+            f.write(dati)
+    return righe
+
+
+def leggi_salvato(percorso):
+    if os.path.exists(percorso + ".gz"):
+        with gzip.open(percorso + ".gz", "rt", encoding="utf-8") as f:
+            return list(csv.DictReader(f))
+    if os.path.exists(percorso):
+        with open(percorso, encoding="utf-8") as f:
+            return list(csv.DictReader(f))
+    return []
+
+
+def riepilogo_sedi():
+    """Iscritti per comune sede del corso e anno accademico, dai file per corso di studi."""
+    cartella = os.path.join(CARTELLA, "iscritti")
+    tot = {}
+    for nome in sorted(os.listdir(cartella)) if os.path.isdir(cartella) else []:
+        if not re.match(r"13(bis|ter)?_iscrittixcorso", nome):
+            continue
+        for r in leggi_salvato(os.path.join(cartella, nome.removesuffix(".gz"))):
+            sede = (r.get("SedeC") or "").strip()
+            if not sede.isdigit():
+                continue
+            chiave = (r["AnnoA"], sede.zfill(6))
+            v = tot.setdefault(chiave, {"iscritti": 0, "donne": 0, "telematiche": 0, "corsi": set(), "atenei": set()})
+            n = int(float(r.get("Iscritti") or r.get("Isc") or 0))
+            v["iscritti"] += n
+            if "telematic" in (r.get("AteneoNOME") or "").lower():
+                v["telematiche"] += n
+            if (r.get("Sesso") or "").upper().startswith("F"):
+                v["donne"] += n
+            v["corsi"].add((r.get("AteneoCOD"), r.get("CorsoNOME")))
+            v["atenei"].add(r.get("AteneoNOME", ""))
+    if not tot:
+        print("Riepilogo sedi: nessun file per corso di studi")
+        return
+    with open(os.path.join(CARTELLA, "iscritti_comuni_sede.csv"), "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        # le università telematiche hanno la sede legale in un comune ma studenti a distanza in tutta Italia:
+        # per la domanda di alloggi conta "iscritti_in_presenza"
+        w.writerow(["anno_accademico", "codice_istat_sede", "iscritti", "iscritti_in_presenza", "iscritti_telematiche",
+                    "iscritte_donne", "corsi", "atenei"])
+        for (anno, cod), v in sorted(tot.items()):
+            w.writerow([anno, cod, v["iscritti"], v["iscritti"] - v["telematiche"], v["telematiche"], v["donne"],
+                        len(v["corsi"]), "; ".join(sorted(a.strip() for a in v["atenei"] if a))])
+    print(f"Riepilogo sedi: {len(tot)} righe (anno, comune sede)")
+
+
+def da_cartella(cartella):
+    """Elabora i CSV scaricati a mano (dataset iscritti)."""
+    stato = json.load(open(STATO, encoding="utf-8")) if os.path.exists(STATO) else {}
+    n = 0
+    for nome in sorted(os.listdir(cartella)):
+        if not nome.lower().endswith(".csv") or "(" in nome:
+            continue
+        with open(os.path.join(cartella, nome), "rb") as f:
+            contenuto = f.read()
+        file = re.sub(r"[^A-Za-z0-9._-]+", "_", nome)
+        righe = salva_csv(contenuto, os.path.join(CARTELLA, "iscritti", file))
+        if righe:
+            stato[f"iscritti/{file}"] = {"modificato": "scaricato a mano", "righe": len(righe) - 1,
+                                        "colonne": righe[0], "fonte": "https://dati-ustat.mur.gov.it/dataset/iscritti"}
+            n += 1
+            print(f"  {file}: {len(righe) - 1} righe")
+    with open(STATO, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(stato.items())), f, ensure_ascii=False, indent=1)
+    print(f"{n} file elaborati")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--solo-elenco", action="store_true")
+    ap.add_argument("--da-cartella")
     args = ap.parse_args()
+    if args.da_cartella:
+        da_cartella(args.da_cartella)
+        riepilogo_sedi()
+        return
 
     stato = {}
     if os.path.exists(STATO):
         with open(STATO, encoding="utf-8") as f:
             stato = json.load(f)
 
-    pacchetti = api("package_list")
+    try:
+        pacchetti = api("package_list")
+    except requests.RequestException as e:
+        # il portale non accetta collegamenti dall'estero: si aggiorna a mano con --da-cartella
+        print(f"Portale Ustat non raggiungibile ({e.__class__.__name__}): dati invariati")
+        return
     print(f"{len(pacchetti)} dataset nel catalogo")
     scelti = []
     for nome in pacchetti:
@@ -104,26 +211,10 @@ def main():
             except requests.RequestException as e:
                 print(f"    non scaricato: {e}")
                 continue
-            testo = testo_csv(risposta.content)
-            prima = testo.splitlines()[0] if testo else ""
-            sep = ";" if prima.count(";") > prima.count(",") else ","
-            righe = list(csv.reader(io.StringIO(testo), delimiter=sep))
-            if len(righe) < 2:
+            righe = salva_csv(risposta.content, percorso)
+            if not righe:
                 print("    file vuoto, saltato")
                 continue
-            os.makedirs(os.path.dirname(percorso), exist_ok=True)
-            buf = io.StringIO()
-            csv.writer(buf, lineterminator="\n").writerows(righe)  # sempre UTF-8 con virgola
-            dati = buf.getvalue().encode("utf-8")
-            for vecchio in (percorso, percorso + ".gz"):
-                if os.path.exists(vecchio):
-                    os.remove(vecchio)
-            if len(dati) > MAX_NON_COMPRESSO:
-                with gzip.open(percorso + ".gz", "wb", mtime=0) as f:
-                    f.write(dati)
-            else:
-                with open(percorso, "wb") as f:
-                    f.write(dati)
             stato[chiave] = {"modificato": modifica, "righe": len(righe) - 1, "colonne": righe[0],
                              "fonte": r["url"], "titolo": r.get("name", "")}
             nuovi += 1
@@ -133,6 +224,7 @@ def main():
         os.makedirs(CARTELLA, exist_ok=True)
         with open(STATO, "w", encoding="utf-8") as f:
             json.dump(dict(sorted(stato.items())), f, ensure_ascii=False, indent=1)
+        riepilogo_sedi()
     print(f"File nuovi o aggiornati: {nuovi}")
 
 
